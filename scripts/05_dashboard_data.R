@@ -53,19 +53,7 @@ households <- list.files(sampling("households"), full.names = TRUE) |>
 
 # --- Boundaries -----------------------------------------------------------------
 
-boundaries_dir <- function() {
-  b <- cfg$open_data$boundaries
-  if (file.exists(here::here(b$local_dir, "nga_admin2_em.shp"))) return(here::here(b$local_dir))
-  dir <- here::here(b$dir)
-  if (!file.exists(file.path(dir, "nga_admin2_em.shp"))) {
-    dir.create(dirname(here::here(b$zip)), recursive = TRUE, showWarnings = FALSE)
-    options(timeout = 3600)
-    download.file(b$url, here::here(b$zip), mode = "wb", quiet = TRUE)
-    unzip(here::here(b$zip), exdir = dir)
-  }
-  dir
-}
-bdir <- boundaries_dir()
+bdir <- boundaries_dir(cfg$open_data$boundaries)
 read_cod <- function(file) st_read(file.path(bdir, file), quiet = TRUE) |> st_make_valid()
 
 # Simplified for the web map: a few hundred metres of detail is invisible at LGA zoom
@@ -77,7 +65,7 @@ write_geo <- function(x, name) {
            layer_options = c("RFC7946=YES", "COORDINATE_PRECISION=5"))
 }
 
-lga_utm <- read_cod("nga_admin2_em.shp") |>
+lga_utm <- read_cod("nga_admin2.shp") |>
   filter(adm1_name %in% states) |>
   select(adm1_pcode, adm1_name, adm2_pcode, adm2_name) |>
   st_transform(UTM)
@@ -107,9 +95,9 @@ for (pc in unique(clusters$adm2_pcode)) {
   clusters$adm3_name[i] <- w$wardname[st_nearest_feature(cluster_pts[i, ], w)]
 }
 
-write_geo(read_cod("nga_admin0_em.shp") |> select(adm0_pcode) |> simplify(500), "admin0.geojson")
+write_geo(read_cod("nga_admin0.shp") |> select(adm0_pcode) |> simplify(500), "admin0.geojson")
 # states outside the assessment are drawn grey, so they need no name
-write_geo(read_cod("nga_admin1_em.shp") |>
+write_geo(read_cod("nga_admin1.shp") |>
             transmute(adm1_pcode, adm1_name = if_else(adm1_name %in% states, adm1_name, NA_character_)) |>
             simplify(300), "admin1.geojson")
 write_geo(simplify(lga_utm), "admin2.geojson")

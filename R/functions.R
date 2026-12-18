@@ -13,6 +13,38 @@ read_config <- function(path = here::here("config.yml")) {
 
 out_path <- function(cfg, ...) here::here(cfg$outputs$dir, ...)
 
+file_sha256 <- function(path) digest::digest(file = path, algo = "sha256")
+
+# Folder with the COD-AB shapefiles for the dashboard maps. A sibling msna-sampling checkout's
+# download is used if there is one. Otherwise the pinned zip is downloaded (from msna-sampling's
+# GitHub release), checked against its SHA-256, and extracted again whenever it changes.
+boundaries_dir <- function(b, root = here::here()) {
+  local_dir <- file.path(root, b$local_dir)
+  if (file.exists(file.path(local_dir, "nga_admin2.shp"))) return(local_dir)
+  zip <- file.path(root, b$zip)
+  dir <- file.path(root, b$dir)
+  if (!file.exists(zip) || file_sha256(zip) != b$sha256) {
+    dir.create(dirname(zip), recursive = TRUE, showWarnings = FALSE)
+    old <- options(timeout = 3600)
+    on.exit(options(old), add = TRUE)
+    utils::download.file(b$url, zip, mode = "wb", quiet = TRUE)
+    got <- file_sha256(zip)
+    if (got != b$sha256) {
+      stop("SHA-256 mismatch for ", basename(zip), ":\n  expected ", b$sha256, "\n  got      ", got,
+           "\nThis is not the file the outputs were built from.", call. = FALSE)
+    }
+  }
+  marker <- file.path(dir, ".zip_sha256")
+  extracted <- file.exists(file.path(dir, "nga_admin2.shp")) && file.exists(marker) &&
+    identical(readLines(marker, warn = FALSE)[1], b$sha256)
+  if (!extracted) {
+    unlink(dir, recursive = TRUE)  # drop layers of an older zip
+    utils::unzip(zip, exdir = dir)
+    writeLines(b$sha256, marker)
+  }
+  dir
+}
+
 # Write a CSV (gzipped if the name ends in .gz) without row names. R's gzip
 # connection writes no timestamp, so the same data always gives the same file.
 write_synthetic <- function(df, name, cfg) {

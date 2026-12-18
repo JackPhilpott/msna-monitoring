@@ -2,6 +2,10 @@
 data/interim/
 data/raw/
 
+# Secrets and local settings
+.env
+.env.*
+
 # Python
 .venv/
 __pycache__/

@@ -1,311 +1,320 @@
 stratum_id,pop_type,adm1_name,adm1_pcode,adm2_name,adm2_pcode,partner,N_hh,n_psu,census,clusters,households_target
-idp_NG002002,idp,Adamawa,NG002,Fufore,NG002002,Partner B,442,4,FALSE,14,84
-idp_NG002003,idp,Adamawa,NG002,Ganye,NG002003,Partner A,145,1,FALSE,11,66
-idp_NG002004,idp,Adamawa,NG002,Gombi,NG002004,Partner B,824,4,FALSE,15,90
-idp_NG002005,idp,Adamawa,NG002,Girei,NG002005,Partner B,479,2,FALSE,14,84
-idp_NG002006,idp,Adamawa,NG002,Guyuk,NG002006,Partner A,1244,4,FALSE,16,96
-idp_NG002007,idp,Adamawa,NG002,Hong,NG002007,Partner B,621,2,FALSE,15,90
-idp_NG002008,idp,Adamawa,NG002,Jada,NG002008,Partner B,210,2,FALSE,12,72
-idp_NG002012,idp,Adamawa,NG002,Mayo-Belwa,NG002012,Partner A,607,4,FALSE,15,90
-idp_NG002014,idp,Adamawa,NG002,Mubi North,NG002014,Partner B,1097,5,FALSE,15,90
-idp_NG002017,idp,Adamawa,NG002,Shelleng,NG002017,Partner A,860,6,FALSE,15,90
-idp_NG002018,idp,Adamawa,NG002,Song,NG002018,Partner B,121,2,FALSE,10,60
-idp_NG002020,idp,Adamawa,NG002,Yola North,NG002020,Partner B,157,2,FALSE,11,66
-idp_NG002021,idp,Adamawa,NG002,Yola South,NG002021,Partner B,1166,5,FALSE,16,96
-idp_NG007004,idp,Benue,NG007,Buruku,NG007004,Partner D,611,4,FALSE,15,90
-idp_NG007005,idp,Benue,NG007,Gboko,NG007005,Partner D,1376,3,FALSE,16,96
-idp_NG007007,idp,Benue,NG007,Gwer East,NG007007,Partner D,242,1,FALSE,12,72
-idp_NG007009,idp,Benue,NG007,Katsina-Ala,NG007009,Partner D,531,3,FALSE,14,84
-idp_NG007011,idp,Benue,NG007,Kwande,NG007011,Partner D,43,1,FALSE,6,36
-idp_NG007012,idp,Benue,NG007,Logo,NG007012,Partner D,15,1,TRUE,1,6
-idp_NG007014,idp,Benue,NG007,Obi,NG007014,Partner C,187,3,FALSE,12,72
-idp_NG007015,idp,Benue,NG007,Ogbadibo,NG007015,Partner C,201,1,FALSE,12,72
-idp_NG007016,idp,Benue,NG007,Ohimini,NG007016,Partner C,32,1,TRUE,1,6
-idp_NG007017,idp,Benue,NG007,Oju,NG007017,Partner C,35,1,TRUE,1,6
-idp_NG007019,idp,Benue,NG007,Oturkpo,NG007019,Partner C,661,1,FALSE,15,90
-idp_NG007020,idp,Benue,NG007,Tarka,NG007020,Partner D,363,1,FALSE,14,84
-idp_NG007021,idp,Benue,NG007,Ukum,NG007021,Partner D,975,2,FALSE,15,90
-idp_NG007022,idp,Benue,NG007,Ushongo,NG007022,Partner D,1342,3,FALSE,16,96
-idp_NG007023,idp,Benue,NG007,Vandeikya,NG007023,Partner D,927,4,FALSE,15,90
-idp_NG008002,idp,Borno,NG008,Askira/Uba,NG008002,Partner F,2887,4,FALSE,16,96
-idp_NG008003,idp,Borno,NG008,Bama,NG008003,Partner F,5621,2,FALSE,16,96
-idp_NG008004,idp,Borno,NG008,Bayo,NG008004,Partner E,186,1,FALSE,11,66
-idp_NG008006,idp,Borno,NG008,Chibok,NG008006,Partner E,154,1,FALSE,11,66
-idp_NG008007,idp,Borno,NG008,Damboa,NG008007,Partner E,1448,3,FALSE,16,96
-idp_NG008008,idp,Borno,NG008,Dikwa,NG008008,Partner F,639,2,FALSE,15,90
-idp_NG008009,idp,Borno,NG008,Gubio,NG008009,Partner E,306,4,FALSE,13,78
-idp_NG008010,idp,Borno,NG008,Guzamala,NG008010,Partner F,822,5,FALSE,15,90
-idp_NG008012,idp,Borno,NG008,Hawul,NG008012,Partner E,602,5,FALSE,15,90
-idp_NG008017,idp,Borno,NG008,Kukawa,NG008017,Partner F,1819,5,FALSE,16,96
-idp_NG008018,idp,Borno,NG008,Kwaya Kusar,NG008018,Partner E,159,4,FALSE,11,66
-idp_NG008019,idp,Borno,NG008,Mafa,NG008019,Partner F,62,1,FALSE,7,42
-idp_NG008020,idp,Borno,NG008,Magumeri,NG008020,Partner E,244,1,FALSE,12,72
-idp_NG008022,idp,Borno,NG008,Marte,NG008022,Partner F,536,3,FALSE,14,84
-idp_NG008023,idp,Borno,NG008,Mobbar,NG008023,Partner E,1647,2,FALSE,16,96
-idp_NG008024,idp,Borno,NG008,Monguno,NG008024,Partner F,86,1,FALSE,9,54
-idp_NG008027,idp,Borno,NG008,Shani,NG008027,Partner E,285,5,FALSE,13,78
-idp_NG019001,idp,Kaduna,NG019,Birnin-Gwari,NG019001,Partner G,286,2,FALSE,13,78
-idp_NG019002,idp,Kaduna,NG019,Chikun,NG019002,Partner G,18,1,TRUE,1,6
-idp_NG019003,idp,Kaduna,NG019,Giwa,NG019003,Partner G,961,2,FALSE,15,90
-idp_NG019004,idp,Kaduna,NG019,Igabi,NG019004,Partner G,300,3,FALSE,13,78
-idp_NG019007,idp,Kaduna,NG019,Jema'a,NG019007,Partner I,404,2,FALSE,14,84
-idp_NG019010,idp,Kaduna,NG019,Kaduna South,NG019010,Partner G,191,2,FALSE,12,72
-idp_NG019011,idp,Kaduna,NG019,Kagarko,NG019011,Partner G,282,1,FALSE,13,78
-idp_NG019012,idp,Kaduna,NG019,Kajuru,NG019012,Partner H,27,1,TRUE,1,6
-idp_NG019015,idp,Kaduna,NG019,Kubau,NG019015,Partner I,116,1,FALSE,10,60
-idp_NG019017,idp,Kaduna,NG019,Lere,NG019017,Partner I,45,1,FALSE,6,36
-idp_NG019020,idp,Kaduna,NG019,Sanga,NG019020,Partner I,859,1,FALSE,15,90
-idp_NG019021,idp,Kaduna,NG019,Soba,NG019021,Partner H,326,2,FALSE,13,78
-idp_NG019022,idp,Kaduna,NG019,Zango-Kataf,NG019022,Partner I,33,2,TRUE,2,12
-idp_NG019023,idp,Kaduna,NG019,Zaria,NG019023,Partner H,18,1,TRUE,1,6
-idp_NG021001,idp,Katsina,NG021,Bakori,NG021001,Partner J,883,3,FALSE,15,90
-idp_NG021009,idp,Katsina,NG021,Danja,NG021009,Partner K,22,1,TRUE,1,6
-idp_NG021012,idp,Katsina,NG021,Dutsin-Ma,NG021012,Partner K,250,1,FALSE,12,72
-idp_NG021015,idp,Katsina,NG021,Ingawa,NG021015,Partner L,431,2,FALSE,14,84
-idp_NG021017,idp,Katsina,NG021,Kafur,NG021017,Partner K,403,2,FALSE,14,84
-idp_NG021019,idp,Katsina,NG021,Kankara,NG021019,Partner J,124,1,FALSE,10,60
-idp_NG021020,idp,Katsina,NG021,Kankia,NG021020,Partner L,578,1,FALSE,15,90
-idp_NG021021,idp,Katsina,NG021,Katsina,NG021021,Partner K,239,1,FALSE,12,72
-idp_NG021022,idp,Katsina,NG021,Kurfi,NG021022,Partner J,220,1,FALSE,12,72
-idp_NG021025,idp,Katsina,NG021,Malumfashi,NG021025,Partner K,1309,2,FALSE,16,96
-idp_NG021026,idp,Katsina,NG021,Mani,NG021026,Partner L,84,1,FALSE,8,48
-idp_NG021028,idp,Katsina,NG021,Matazu,NG021028,Partner K,722,2,FALSE,15,90
-idp_NG021030,idp,Katsina,NG021,Rimi,NG021030,Partner L,65,1,FALSE,7,42
-idp_NG021031,idp,Katsina,NG021,Sabuwa,NG021031,Partner J,413,1,FALSE,14,84
-idp_NG021032,idp,Katsina,NG021,Safana,NG021032,Partner J,103,2,FALSE,9,54
-idp_NG022003,idp,Kebbi,NG022,Argungu,NG022003,Partner N,74,1,FALSE,8,48
-idp_NG022005,idp,Kebbi,NG022,Bagudo,NG022005,Partner M,1769,1,FALSE,16,96
-idp_NG022006,idp,Kebbi,NG022,Birnin Kebbi,NG022006,Partner M,236,2,FALSE,12,72
-idp_NG022018,idp,Kebbi,NG022,Suru,NG022018,Partner M,178,1,FALSE,11,66
-idp_NG022021,idp,Kebbi,NG022,Zuru,NG022021,Partner N,399,2,FALSE,14,84
-idp_NG026002,idp,Nasarawa,NG026,Awe,NG026002,Partner O,157,2,FALSE,11,66
-idp_NG026007,idp,Nasarawa,NG026,Kokona,NG026007,Partner O,47,1,FALSE,6,36
-idp_NG026009,idp,Nasarawa,NG026,Nasarawa,NG026009,Partner O,270,2,FALSE,13,78
-idp_NG026012,idp,Nasarawa,NG026,Toto,NG026012,Partner O,632,3,FALSE,15,90
-idp_NG032002,idp,Plateau,NG032,Bassa,NG032002,Partner P,15,1,TRUE,1,6
-idp_NG032004,idp,Plateau,NG032,Jos East,NG032004,Partner P,358,1,FALSE,13,78
-idp_NG032005,idp,Plateau,NG032,Jos North,NG032005,Partner P,283,2,FALSE,13,78
-idp_NG032006,idp,Plateau,NG032,Jos South,NG032006,Partner P,347,1,FALSE,13,78
-idp_NG032007,idp,Plateau,NG032,Kanam,NG032007,Partner P,277,2,FALSE,13,78
-idp_NG032008,idp,Plateau,NG032,Kanke,NG032008,Partner P,457,1,FALSE,14,84
-idp_NG032010,idp,Plateau,NG032,Langtang South,NG032010,Partner P,136,1,FALSE,10,60
-idp_NG032011,idp,Plateau,NG032,Mangu,NG032011,Partner P,56,1,FALSE,7,42
-idp_NG032013,idp,Plateau,NG032,Pankshin,NG032013,Partner P,836,3,FALSE,15,90
-idp_NG032016,idp,Plateau,NG032,Shendam,NG032016,Partner P,323,3,FALSE,13,78
-idp_NG032017,idp,Plateau,NG032,Wase,NG032017,Partner P,552,3,FALSE,14,84
-idp_NG034001,idp,Sokoto,NG034,Binji,NG034001,Partner Q,165,1,FALSE,11,66
-idp_NG034010,idp,Sokoto,NG034,Kebbe,NG034010,Partner Q,527,1,FALSE,14,84
-idp_NG034011,idp,Sokoto,NG034,Kware,NG034011,Partner Q,1180,2,FALSE,16,96
-idp_NG034019,idp,Sokoto,NG034,Tangaza,NG034019,Partner Q,1388,1,FALSE,16,96
-idp_NG034022,idp,Sokoto,NG034,Wurno,NG034022,Partner Q,68,1,FALSE,8,48
-idp_NG036001,idp,Yobe,NG036,Bade,NG036001,Partner R,401,3,FALSE,14,84
-idp_NG036002,idp,Yobe,NG036,Bursari,NG036002,Partner S,622,2,FALSE,15,90
-idp_NG036003,idp,Yobe,NG036,Damaturu,NG036003,Partner S,2713,5,FALSE,16,96
-idp_NG036004,idp,Yobe,NG036,Fika,NG036004,Partner R,610,4,FALSE,15,90
-idp_NG036005,idp,Yobe,NG036,Fune,NG036005,Partner S,132,4,FALSE,10,60
-idp_NG036006,idp,Yobe,NG036,Geidam,NG036006,Partner S,1113,4,FALSE,15,90
-idp_NG036007,idp,Yobe,NG036,Gujba,NG036007,Partner S,61,3,FALSE,7,42
-idp_NG036009,idp,Yobe,NG036,Jakusko,NG036009,Partner R,135,2,FALSE,10,60
-idp_NG036010,idp,Yobe,NG036,Karasuwa,NG036010,Partner R,363,3,FALSE,14,84
-idp_NG036012,idp,Yobe,NG036,Nangere,NG036012,Partner R,857,5,FALSE,15,90
-idp_NG036013,idp,Yobe,NG036,Nguru,NG036013,Partner R,23,1,TRUE,1,6
-idp_NG036014,idp,Yobe,NG036,Potiskum,NG036014,Partner R,410,3,FALSE,14,84
-idp_NG036016,idp,Yobe,NG036,Yunusari,NG036016,Partner S,660,3,FALSE,15,90
-idp_NG036017,idp,Yobe,NG036,Yusufari,NG036017,Partner R,786,4,FALSE,15,90
-idp_NG037001,idp,Zamfara,NG037,Anka,NG037001,Partner T,238,2,FALSE,12,72
-idp_NG037002,idp,Zamfara,NG037,Bakura,NG037002,Partner T,223,2,FALSE,12,72
-idp_NG037003,idp,Zamfara,NG037,Birnin Magaji,NG037003,Partner T,56,1,FALSE,7,42
-idp_NG037004,idp,Zamfara,NG037,Bukkuyum,NG037004,Partner T,186,3,FALSE,11,66
-idp_NG037005,idp,Zamfara,NG037,Bungudu,NG037005,Partner T,805,4,FALSE,15,90
-idp_NG037007,idp,Zamfara,NG037,Gusau,NG037007,Partner T,564,5,FALSE,14,84
-idp_NG037008,idp,Zamfara,NG037,Kaura Namoda,NG037008,Partner T,437,5,FALSE,14,84
-idp_NG037010,idp,Zamfara,NG037,Maru,NG037010,Partner T,412,2,FALSE,14,84
-idp_NG037011,idp,Zamfara,NG037,Shinkafi,NG037011,Partner T,81,1,FALSE,8,48
-idp_NG037012,idp,Zamfara,NG037,Talata Mafara,NG037012,Partner T,1952,3,FALSE,16,96
-idp_NG037014,idp,Zamfara,NG037,Zurmi,NG037014,Partner T,163,2,FALSE,11,66
-non_idp_NG002001,non_idp,Adamawa,NG002,Demsa,NG002001,Partner A,25942,93,FALSE,17,102
-non_idp_NG002002,non_idp,Adamawa,NG002,Fufore,NG002002,Partner B,29155,133,FALSE,17,102
-non_idp_NG002003,non_idp,Adamawa,NG002,Ganye,NG002003,Partner A,17425,68,FALSE,17,102
-non_idp_NG002004,non_idp,Adamawa,NG002,Gombi,NG002004,Partner B,73683,122,FALSE,17,102
-non_idp_NG002005,non_idp,Adamawa,NG002,Girei,NG002005,Partner B,37006,68,FALSE,17,102
-non_idp_NG002006,non_idp,Adamawa,NG002,Guyuk,NG002006,Partner A,45900,43,FALSE,17,102
-non_idp_NG002007,non_idp,Adamawa,NG002,Hong,NG002007,Partner B,26105,145,FALSE,17,102
-non_idp_NG002008,non_idp,Adamawa,NG002,Jada,NG002008,Partner B,24479,72,FALSE,17,102
-non_idp_NG002009,non_idp,Adamawa,NG002,Lamurde,NG002009,Partner A,19731,66,FALSE,17,102
-non_idp_NG002012,non_idp,Adamawa,NG002,Mayo-Belwa,NG002012,Partner A,27871,129,FALSE,17,102
-non_idp_NG002014,non_idp,Adamawa,NG002,Mubi North,NG002014,Partner B,15318,21,FALSE,17,102
-non_idp_NG002016,non_idp,Adamawa,NG002,Numan,NG002016,Partner A,22775,53,FALSE,17,102
-non_idp_NG002017,non_idp,Adamawa,NG002,Shelleng,NG002017,Partner A,69956,73,FALSE,17,102
-non_idp_NG002018,non_idp,Adamawa,NG002,Song,NG002018,Partner B,60183,209,FALSE,17,102
-non_idp_NG002019,non_idp,Adamawa,NG002,Toungo,NG002019,Partner A,5512,106,FALSE,16,96
-non_idp_NG002020,non_idp,Adamawa,NG002,Yola North,NG002020,Partner B,63257,7,FALSE,17,102
-non_idp_NG002021,non_idp,Adamawa,NG002,Yola South,NG002021,Partner B,75030,63,FALSE,17,102
-non_idp_NG007001,non_idp,Benue,NG007,Ado,NG007001,Partner C,26615,70,FALSE,17,102
-non_idp_NG007002,non_idp,Benue,NG007,Agatu,NG007002,Partner C,11329,59,FALSE,16,96
-non_idp_NG007003,non_idp,Benue,NG007,Apa,NG007003,Partner C,10838,48,FALSE,16,96
-non_idp_NG007004,non_idp,Benue,NG007,Buruku,NG007004,Partner D,62846,83,FALSE,17,102
-non_idp_NG007005,non_idp,Benue,NG007,Gboko,NG007005,Partner D,108029,85,FALSE,17,102
-non_idp_NG007007,non_idp,Benue,NG007,Gwer East,NG007007,Partner D,43816,116,FALSE,17,102
-non_idp_NG007008,non_idp,Benue,NG007,Gwer West,NG007008,Partner C,15541,77,FALSE,17,102
-non_idp_NG007009,non_idp,Benue,NG007,Katsina-Ala,NG007009,Partner D,99958,155,FALSE,17,102
-non_idp_NG007010,non_idp,Benue,NG007,Konshisha,NG007010,Partner D,60582,90,FALSE,17,102
-non_idp_NG007011,non_idp,Benue,NG007,Kwande,NG007011,Partner D,62354,97,FALSE,17,102
-non_idp_NG007012,non_idp,Benue,NG007,Logo,NG007012,Partner D,43365,97,FALSE,17,102
-non_idp_NG007014,non_idp,Benue,NG007,Obi,NG007014,Partner C,15461,34,FALSE,17,102
-non_idp_NG007015,non_idp,Benue,NG007,Ogbadibo,NG007015,Partner C,30702,40,FALSE,17,102
-non_idp_NG007016,non_idp,Benue,NG007,Ohimini,NG007016,Partner C,10681,36,FALSE,16,96
-non_idp_NG007017,non_idp,Benue,NG007,Oju,NG007017,Partner C,31431,70,FALSE,17,102
-non_idp_NG007018,non_idp,Benue,NG007,Okpokwu,NG007018,Partner C,23421,57,FALSE,17,102
-non_idp_NG007019,non_idp,Benue,NG007,Oturkpo,NG007019,Partner C,49386,80,FALSE,17,102
-non_idp_NG007020,non_idp,Benue,NG007,Tarka,NG007020,Partner D,26156,31,FALSE,17,102
-non_idp_NG007021,non_idp,Benue,NG007,Ukum,NG007021,Partner D,89093,105,FALSE,17,102
-non_idp_NG007022,non_idp,Benue,NG007,Ushongo,NG007022,Partner D,62718,86,FALSE,17,102
-non_idp_NG007023,non_idp,Benue,NG007,Vandeikya,NG007023,Partner D,73128,65,FALSE,17,102
-non_idp_NG008002,non_idp,Borno,NG008,Askira/Uba,NG008002,Partner F,21198,123,FALSE,17,102
-non_idp_NG008003,non_idp,Borno,NG008,Bama,NG008003,Partner F,36687,138,FALSE,17,102
-non_idp_NG008004,non_idp,Borno,NG008,Bayo,NG008004,Partner E,7525,30,FALSE,16,96
-non_idp_NG008006,non_idp,Borno,NG008,Chibok,NG008006,Partner E,24149,64,FALSE,17,102
-non_idp_NG008007,non_idp,Borno,NG008,Damboa,NG008007,Partner E,24988,103,FALSE,17,102
-non_idp_NG008008,non_idp,Borno,NG008,Dikwa,NG008008,Partner F,20421,103,FALSE,17,102
-non_idp_NG008009,non_idp,Borno,NG008,Gubio,NG008009,Partner E,50342,145,FALSE,17,102
-non_idp_NG008010,non_idp,Borno,NG008,Guzamala,NG008010,Partner F,34799,143,FALSE,17,102
-non_idp_NG008012,non_idp,Borno,NG008,Hawul,NG008012,Partner E,34460,111,FALSE,17,102
-non_idp_NG008016,non_idp,Borno,NG008,Konduga,NG008016,Partner F,18030,165,FALSE,17,102
-non_idp_NG008017,non_idp,Borno,NG008,Kukawa,NG008017,Partner F,24128,129,FALSE,17,102
-non_idp_NG008018,non_idp,Borno,NG008,Kwaya Kusar,NG008018,Partner E,15893,38,FALSE,17,102
-non_idp_NG008019,non_idp,Borno,NG008,Mafa,NG008019,Partner F,11260,125,FALSE,16,96
-non_idp_NG008020,non_idp,Borno,NG008,Magumeri,NG008020,Partner E,33737,116,FALSE,17,102
-non_idp_NG008022,non_idp,Borno,NG008,Marte,NG008022,Partner F,12076,79,FALSE,17,102
-non_idp_NG008023,non_idp,Borno,NG008,Mobbar,NG008023,Partner E,15527,59,FALSE,17,102
-non_idp_NG008024,non_idp,Borno,NG008,Monguno,NG008024,Partner F,16450,63,FALSE,17,102
-non_idp_NG008026,non_idp,Borno,NG008,Nganzai,NG008026,Partner F,31530,132,FALSE,17,102
-non_idp_NG008027,non_idp,Borno,NG008,Shani,NG008027,Partner E,31263,74,FALSE,17,102
-non_idp_NG019001,non_idp,Kaduna,NG019,Birnin-Gwari,NG019001,Partner G,50290,184,FALSE,17,102
-non_idp_NG019002,non_idp,Kaduna,NG019,Chikun,NG019002,Partner G,193652,57,FALSE,17,102
-non_idp_NG019003,non_idp,Kaduna,NG019,Giwa,NG019003,Partner G,63827,115,FALSE,17,102
-non_idp_NG019004,non_idp,Kaduna,NG019,Igabi,NG019004,Partner G,196820,181,FALSE,17,102
-non_idp_NG019005,non_idp,Kaduna,NG019,Ikara,NG019005,Partner I,55600,64,FALSE,17,102
-non_idp_NG019006,non_idp,Kaduna,NG019,Jaba,NG019006,Partner H,16094,28,FALSE,17,102
-non_idp_NG019007,non_idp,Kaduna,NG019,Jema'a,NG019007,Partner I,47462,75,FALSE,17,102
-non_idp_NG019008,non_idp,Kaduna,NG019,Kachia,NG019008,Partner H,46809,192,FALSE,17,102
-non_idp_NG019009,non_idp,Kaduna,NG019,Kaduna North,NG019009,Partner G,106981,8,FALSE,17,102
-non_idp_NG019010,non_idp,Kaduna,NG019,Kaduna South,NG019010,Partner G,96695,9,FALSE,17,102
-non_idp_NG019011,non_idp,Kaduna,NG019,Kagarko,NG019011,Partner G,24473,62,FALSE,17,102
-non_idp_NG019012,non_idp,Kaduna,NG019,Kajuru,NG019012,Partner H,38548,136,FALSE,17,102
-non_idp_NG019013,non_idp,Kaduna,NG019,Kaura,NG019013,Partner I,23929,21,FALSE,17,102
-non_idp_NG019014,non_idp,Kaduna,NG019,Kauru,NG019014,Partner I,52476,173,FALSE,17,102
-non_idp_NG019015,non_idp,Kaduna,NG019,Kubau,NG019015,Partner I,75546,136,FALSE,17,102
-non_idp_NG019016,non_idp,Kaduna,NG019,Kudan,NG019016,Partner H,25916,28,FALSE,17,102
-non_idp_NG019017,non_idp,Kaduna,NG019,Lere,NG019017,Partner I,85539,137,FALSE,17,102
-non_idp_NG019018,non_idp,Kaduna,NG019,Markafi,NG019018,Partner H,40963,42,FALSE,17,102
-non_idp_NG019019,non_idp,Kaduna,NG019,Sabon-Gari,NG019019,Partner H,81968,21,FALSE,17,102
-non_idp_NG019020,non_idp,Kaduna,NG019,Sanga,NG019020,Partner I,18446,59,FALSE,17,102
-non_idp_NG019021,non_idp,Kaduna,NG019,Soba,NG019021,Partner H,71223,126,FALSE,17,102
-non_idp_NG019022,non_idp,Kaduna,NG019,Zango-Kataf,NG019022,Partner I,59953,131,FALSE,17,102
-non_idp_NG019023,non_idp,Kaduna,NG019,Zaria,NG019023,Partner H,110565,31,FALSE,17,102
-non_idp_NG021001,non_idp,Katsina,NG021,Bakori,NG021001,Partner J,39086,50,FALSE,17,102
-non_idp_NG021002,non_idp,Katsina,NG021,Batagarawa,NG021002,Partner K,49689,38,FALSE,17,102
-non_idp_NG021003,non_idp,Katsina,NG021,Batsari,NG021003,Partner J,38612,50,FALSE,17,102
-non_idp_NG021005,non_idp,Katsina,NG021,Bindawa,NG021005,Partner L,34913,37,FALSE,17,102
-non_idp_NG021006,non_idp,Katsina,NG021,Charanchi,NG021006,Partner K,38274,37,FALSE,17,102
-non_idp_NG021007,non_idp,Katsina,NG021,Dan Musa,NG021007,Partner J,14003,29,FALSE,17,102
-non_idp_NG021008,non_idp,Katsina,NG021,Dandume,NG021008,Partner J,40393,36,FALSE,17,102
-non_idp_NG021009,non_idp,Katsina,NG021,Danja,NG021009,Partner K,27320,36,FALSE,17,102
-non_idp_NG021011,non_idp,Katsina,NG021,Dutsi,NG021011,Partner L,35845,26,FALSE,17,102
-non_idp_NG021012,non_idp,Katsina,NG021,Dutsin-Ma,NG021012,Partner K,48292,46,FALSE,17,102
-non_idp_NG021014,non_idp,Katsina,NG021,Funtua,NG021014,Partner J,52722,35,FALSE,17,102
-non_idp_NG021015,non_idp,Katsina,NG021,Ingawa,NG021015,Partner L,48193,53,FALSE,17,102
-non_idp_NG021017,non_idp,Katsina,NG021,Kafur,NG021017,Partner K,52603,68,FALSE,17,102
-non_idp_NG021019,non_idp,Katsina,NG021,Kankara,NG021019,Partner J,47770,46,FALSE,17,102
-non_idp_NG021020,non_idp,Katsina,NG021,Kankia,NG021020,Partner L,36164,54,FALSE,17,102
-non_idp_NG021021,non_idp,Katsina,NG021,Katsina,NG021021,Partner K,42860,6,FALSE,17,102
-non_idp_NG021022,non_idp,Katsina,NG021,Kurfi,NG021022,Partner J,32103,42,FALSE,17,102
-non_idp_NG021023,non_idp,Katsina,NG021,Kusada,NG021023,Partner L,26423,32,FALSE,17,102
-non_idp_NG021025,non_idp,Katsina,NG021,Malumfashi,NG021025,Partner K,47247,55,FALSE,17,102
-non_idp_NG021026,non_idp,Katsina,NG021,Mani,NG021026,Partner L,39980,52,FALSE,17,102
-non_idp_NG021027,non_idp,Katsina,NG021,Mashi,NG021027,Partner L,26415,28,FALSE,17,102
-non_idp_NG021028,non_idp,Katsina,NG021,Matazu,NG021028,Partner K,30618,36,FALSE,17,102
-non_idp_NG021029,non_idp,Katsina,NG021,Musawa,NG021029,Partner K,54024,55,FALSE,17,102
-non_idp_NG021030,non_idp,Katsina,NG021,Rimi,NG021030,Partner L,39734,39,FALSE,17,102
-non_idp_NG021031,non_idp,Katsina,NG021,Sabuwa,NG021031,Partner J,42424,45,FALSE,17,102
-non_idp_NG021032,non_idp,Katsina,NG021,Safana,NG021032,Partner J,46734,78,FALSE,17,102
-non_idp_NG021033,non_idp,Katsina,NG021,Sandamu,NG021033,Partner L,13995,14,FALSE,17,102
-non_idp_NG022001,non_idp,Kebbi,NG022,Aleiro,NG022001,Partner N,20695,22,FALSE,17,102
-non_idp_NG022003,non_idp,Kebbi,NG022,Argungu,NG022003,Partner N,44972,65,FALSE,17,102
-non_idp_NG022004,non_idp,Kebbi,NG022,Augie,NG022004,Partner N,16340,64,FALSE,17,102
-non_idp_NG022005,non_idp,Kebbi,NG022,Bagudo,NG022005,Partner M,43599,140,FALSE,17,102
-non_idp_NG022006,non_idp,Kebbi,NG022,Birnin Kebbi,NG022006,Partner M,108080,61,FALSE,17,102
-non_idp_NG022007,non_idp,Kebbi,NG022,Bunza,NG022007,Partner M,35242,56,FALSE,17,102
-non_idp_NG022009,non_idp,Kebbi,NG022,Fakai,NG022009,Partner N,36340,131,FALSE,17,102
-non_idp_NG022010,non_idp,Kebbi,NG022,Gwandu,NG022010,Partner N,20486,47,FALSE,17,102
-non_idp_NG022011,non_idp,Kebbi,NG022,Jega,NG022011,Partner M,46022,66,FALSE,17,102
-non_idp_NG022012,non_idp,Kebbi,NG022,Kalgo,NG022012,Partner M,19172,39,FALSE,17,102
-non_idp_NG022013,non_idp,Kebbi,NG022,Koko/Besse,NG022013,Partner M,39192,80,FALSE,17,102
-non_idp_NG022014,non_idp,Kebbi,NG022,Maiyama,NG022014,Partner M,34009,82,FALSE,17,102
-non_idp_NG022015,non_idp,Kebbi,NG022,Ngaski,NG022015,Partner N,20668,69,FALSE,17,102
-non_idp_NG022017,non_idp,Kebbi,NG022,Shanga,NG022017,Partner N,39149,133,FALSE,17,102
-non_idp_NG022018,non_idp,Kebbi,NG022,Suru,NG022018,Partner M,34040,77,FALSE,17,102
-non_idp_NG022019,non_idp,Kebbi,NG022,Wasagu/Danko,NG022019,Partner N,30575,90,FALSE,17,102
-non_idp_NG022021,non_idp,Kebbi,NG022,Zuru,NG022021,Partner N,54994,53,FALSE,17,102
-non_idp_NG026001,non_idp,Nasarawa,NG026,Akwanga,NG026001,Partner O,35492,54,FALSE,17,102
-non_idp_NG026002,non_idp,Nasarawa,NG026,Awe,NG026002,Partner O,25711,126,FALSE,17,102
-non_idp_NG026003,non_idp,Nasarawa,NG026,Doma,NG026003,Partner O,21336,84,FALSE,17,102
-non_idp_NG026006,non_idp,Nasarawa,NG026,Keffi,NG026006,Partner O,29880,6,FALSE,17,102
-non_idp_NG026007,non_idp,Nasarawa,NG026,Kokona,NG026007,Partner O,29911,125,FALSE,17,102
-non_idp_NG026009,non_idp,Nasarawa,NG026,Nasarawa,NG026009,Partner O,52052,213,FALSE,17,102
-non_idp_NG026010,non_idp,Nasarawa,NG026,Nasarawa-Eggon,NG026010,Partner O,15528,46,FALSE,17,102
-non_idp_NG026012,non_idp,Nasarawa,NG026,Toto,NG026012,Partner O,27556,120,FALSE,17,102
-non_idp_NG026013,non_idp,Nasarawa,NG026,Wamba,NG026013,Partner O,15268,56,FALSE,17,102
-non_idp_NG032002,non_idp,Plateau,NG032,Bassa,NG032002,Partner P,52340,88,FALSE,17,102
-non_idp_NG032004,non_idp,Plateau,NG032,Jos East,NG032004,Partner P,20254,61,FALSE,17,102
-non_idp_NG032005,non_idp,Plateau,NG032,Jos North,NG032005,Partner P,77159,20,FALSE,17,102
-non_idp_NG032006,non_idp,Plateau,NG032,Jos South,NG032006,Partner P,47412,10,FALSE,17,102
-non_idp_NG032007,non_idp,Plateau,NG032,Kanam,NG032007,Partner P,36224,143,FALSE,17,102
-non_idp_NG032008,non_idp,Plateau,NG032,Kanke,NG032008,Partner P,17038,40,FALSE,17,102
-non_idp_NG032010,non_idp,Plateau,NG032,Langtang South,NG032010,Partner P,25695,61,FALSE,17,102
-non_idp_NG032011,non_idp,Plateau,NG032,Mangu,NG032011,Partner P,49232,46,FALSE,17,102
-non_idp_NG032013,non_idp,Plateau,NG032,Pankshin,NG032013,Partner P,37589,39,FALSE,17,102
-non_idp_NG032014,non_idp,Plateau,NG032,Qua'an Pan,NG032014,Partner P,32984,74,FALSE,17,102
-non_idp_NG032016,non_idp,Plateau,NG032,Shendam,NG032016,Partner P,19267,78,FALSE,17,102
-non_idp_NG032017,non_idp,Plateau,NG032,Wase,NG032017,Partner P,28571,232,FALSE,17,102
-non_idp_NG034001,non_idp,Sokoto,NG034,Binji,NG034001,Partner Q,18885,46,FALSE,17,102
-non_idp_NG034006,non_idp,Sokoto,NG034,Goronyo,NG034006,Partner Q,30750,87,FALSE,17,102
-non_idp_NG034007,non_idp,Sokoto,NG034,Gudu,NG034007,Partner Q,5905,54,FALSE,16,96
-non_idp_NG034009,non_idp,Sokoto,NG034,Isa,NG034009,Partner Q,23702,89,FALSE,17,102
-non_idp_NG034010,non_idp,Sokoto,NG034,Kebbe,NG034010,Partner Q,10059,92,FALSE,16,96
-non_idp_NG034011,non_idp,Sokoto,NG034,Kware,NG034011,Partner Q,19544,23,FALSE,17,102
-non_idp_NG034012,non_idp,Sokoto,NG034,Rabah,NG034012,Partner Q,30581,122,FALSE,17,102
-non_idp_NG034015,non_idp,Sokoto,NG034,Silame,NG034015,Partner Q,9184,26,FALSE,16,96
-non_idp_NG034018,non_idp,Sokoto,NG034,Tambuwal,NG034018,Partner Q,16513,31,FALSE,17,102
-non_idp_NG034019,non_idp,Sokoto,NG034,Tangaza,NG034019,Partner Q,12325,36,FALSE,17,102
-non_idp_NG034020,non_idp,Sokoto,NG034,Tureta,NG034020,Partner Q,19843,100,FALSE,17,102
-non_idp_NG034022,non_idp,Sokoto,NG034,Wurno,NG034022,Partner Q,31976,42,FALSE,17,102
-non_idp_NG036001,non_idp,Yobe,NG036,Bade,NG036001,Partner R,28124,40,FALSE,17,102
-non_idp_NG036002,non_idp,Yobe,NG036,Bursari,NG036002,Partner S,42506,203,FALSE,17,102
-non_idp_NG036003,non_idp,Yobe,NG036,Damaturu,NG036003,Partner S,73471,108,FALSE,17,102
-non_idp_NG036004,non_idp,Yobe,NG036,Fika,NG036004,Partner R,36518,126,FALSE,17,102
-non_idp_NG036005,non_idp,Yobe,NG036,Fune,NG036005,Partner S,62786,227,FALSE,17,102
-non_idp_NG036006,non_idp,Yobe,NG036,Geidam,NG036006,Partner S,42878,181,FALSE,17,102
-non_idp_NG036007,non_idp,Yobe,NG036,Gujba,NG036007,Partner S,30478,160,FALSE,17,102
-non_idp_NG036008,non_idp,Yobe,NG036,Gulani,NG036008,Partner S,10427,53,FALSE,16,96
-non_idp_NG036009,non_idp,Yobe,NG036,Jakusko,NG036009,Partner R,24341,97,FALSE,17,102
-non_idp_NG036010,non_idp,Yobe,NG036,Karasuwa,NG036010,Partner R,23213,87,FALSE,17,102
-non_idp_NG036012,non_idp,Yobe,NG036,Nangere,NG036012,Partner R,32259,69,FALSE,17,102
-non_idp_NG036013,non_idp,Yobe,NG036,Nguru,NG036013,Partner R,33062,47,FALSE,17,102
-non_idp_NG036014,non_idp,Yobe,NG036,Potiskum,NG036014,Partner R,81755,37,FALSE,17,102
-non_idp_NG036015,non_idp,Yobe,NG036,Tarmua,NG036015,Partner S,17192,129,FALSE,17,102
-non_idp_NG036016,non_idp,Yobe,NG036,Yunusari,NG036016,Partner S,15635,79,FALSE,17,102
-non_idp_NG036017,non_idp,Yobe,NG036,Yusufari,NG036017,Partner R,20473,96,FALSE,17,102
-non_idp_NG037001,non_idp,Zamfara,NG037,Anka,NG037001,Partner T,34669,137,FALSE,17,102
-non_idp_NG037002,non_idp,Zamfara,NG037,Bakura,NG037002,Partner T,34872,84,FALSE,17,102
-non_idp_NG037003,non_idp,Zamfara,NG037,Birnin Magaji,NG037003,Partner T,32648,74,FALSE,17,102
-non_idp_NG037004,non_idp,Zamfara,NG037,Bukkuyum,NG037004,Partner T,52241,176,FALSE,17,102
-non_idp_NG037005,non_idp,Zamfara,NG037,Bungudu,NG037005,Partner T,91776,112,FALSE,17,102
-non_idp_NG037006,non_idp,Zamfara,NG037,Gummi,NG037006,Partner T,44362,114,FALSE,17,102
-non_idp_NG037007,non_idp,Zamfara,NG037,Gusau,NG037007,Partner T,157288,103,FALSE,17,102
-non_idp_NG037008,non_idp,Zamfara,NG037,Kaura Namoda,NG037008,Partner T,69777,57,FALSE,17,102
-non_idp_NG037009,non_idp,Zamfara,NG037,Maradun,NG037009,Partner T,43306,141,FALSE,17,102
-non_idp_NG037010,non_idp,Zamfara,NG037,Maru,NG037010,Partner T,68875,254,FALSE,17,102
-non_idp_NG037011,non_idp,Zamfara,NG037,Shinkafi,NG037011,Partner T,28593,53,FALSE,17,102
-non_idp_NG037012,non_idp,Zamfara,NG037,Talata Mafara,NG037012,Partner T,59565,86,FALSE,17,102
-non_idp_NG037014,non_idp,Zamfara,NG037,Zurmi,NG037014,Partner T,47626,101,FALSE,17,102
+idp_NGA.002.001,idp,Adamawa,NGA.002,Demsa,NGA.002.001,Partner A,86,1,FALSE,9,54
+idp_NGA.002.002,idp,Adamawa,NGA.002,Fufore,NGA.002.002,Partner B,167,2,FALSE,11,66
+idp_NGA.002.003,idp,Adamawa,NGA.002,Ganye,NGA.002.003,Partner A,369,2,FALSE,14,84
+idp_NGA.002.004,idp,Adamawa,NGA.002,Gombi,NGA.002.004,Partner B,615,3,FALSE,15,90
+idp_NGA.002.005,idp,Adamawa,NGA.002,Girei,NGA.002.005,Partner B,120,2,FALSE,10,60
+idp_NGA.002.006,idp,Adamawa,NGA.002,Guyuk,NGA.002.006,Partner A,983,3,FALSE,15,90
+idp_NGA.002.007,idp,Adamawa,NGA.002,Hong,NGA.002.007,Partner B,152,2,FALSE,11,66
+idp_NGA.002.013,idp,Adamawa,NGA.002,Michika,NGA.002.013,Partner B,677,4,FALSE,15,90
+idp_NGA.002.014,idp,Adamawa,NGA.002,Mubi North,NGA.002.014,Partner B,336,3,FALSE,13,78
+idp_NGA.002.016,idp,Adamawa,NGA.002,Numan,NGA.002.016,Partner A,741,3,FALSE,15,90
+idp_NGA.002.017,idp,Adamawa,NGA.002,Shelleng,NGA.002.017,Partner A,607,5,FALSE,15,90
+idp_NGA.002.018,idp,Adamawa,NGA.002,Song,NGA.002.018,Partner B,34,2,TRUE,2,12
+idp_NGA.002.020,idp,Adamawa,NGA.002,Yola North,NGA.002.020,Partner B,926,4,FALSE,15,90
+idp_NGA.002.021,idp,Adamawa,NGA.002,Yola South,NGA.002.021,Partner A,1101,6,FALSE,15,90
+idp_NGA.007.004,idp,Benue,NGA.007,Buruku,NGA.007.004,Partner D,73,3,FALSE,8,48
+idp_NGA.007.005,idp,Benue,NGA.007,Gboko,NGA.007.005,Partner D,1109,5,FALSE,15,90
+idp_NGA.007.007,idp,Benue,NGA.007,Gwer East,NGA.007.007,Partner C,133,1,FALSE,10,60
+idp_NGA.007.009,idp,Benue,NGA.007,Katsina-Ala,NGA.007.009,Partner D,1024,2,FALSE,15,90
+idp_NGA.007.010,idp,Benue,NGA.007,Konshisha,NGA.007.010,Partner D,79,2,FALSE,8,48
+idp_NGA.007.011,idp,Benue,NGA.007,Kwande,NGA.007.011,Partner D,180,3,FALSE,11,66
+idp_NGA.007.012,idp,Benue,NGA.007,Logo,NGA.007.012,Partner D,631,2,FALSE,15,90
+idp_NGA.007.013,idp,Benue,NGA.007,Makurdi,NGA.007.013,Partner D,1467,4,FALSE,16,96
+idp_NGA.007.019,idp,Benue,NGA.007,Oturkpo,NGA.007.019,Partner C,445,3,FALSE,14,84
+idp_NGA.007.020,idp,Benue,NGA.007,Tarka,NGA.007.020,Partner D,127,2,FALSE,10,60
+idp_NGA.007.021,idp,Benue,NGA.007,Ukum,NGA.007.021,Partner D,556,3,FALSE,14,84
+idp_NGA.007.022,idp,Benue,NGA.007,Ushongo,NGA.007.022,Partner D,1001,3,FALSE,15,90
+idp_NGA.007.023,idp,Benue,NGA.007,Vandeikya,NGA.007.023,Partner D,1310,5,FALSE,16,96
+idp_NGA.008.002,idp,Borno,NGA.008,Askira/Uba,NGA.008.002,Partner F,1702,3,FALSE,16,96
+idp_NGA.008.003,idp,Borno,NGA.008,Bama,NGA.008.003,Partner F,156,3,FALSE,11,66
+idp_NGA.008.004,idp,Borno,NGA.008,Bayo,NGA.008.004,Partner E,93,2,FALSE,9,54
+idp_NGA.008.005,idp,Borno,NGA.008,Biu,NGA.008.005,Partner E,3075,9,FALSE,16,96
+idp_NGA.008.006,idp,Borno,NGA.008,Chibok,NGA.008.006,Partner E,89,2,FALSE,9,54
+idp_NGA.008.008,idp,Borno,NGA.008,Dikwa,NGA.008.008,Partner F,489,3,FALSE,14,84
+idp_NGA.008.009,idp,Borno,NGA.008,Gubio,NGA.008.009,Partner E,1536,7,FALSE,16,96
+idp_NGA.008.010,idp,Borno,NGA.008,Guzamala,NGA.008.010,Partner F,2457,6,FALSE,16,96
+idp_NGA.008.012,idp,Borno,NGA.008,Hawul,NGA.008.012,Partner E,1639,6,FALSE,16,96
+idp_NGA.008.013,idp,Borno,NGA.008,Jere,NGA.008.013,Partner F,8035,23,FALSE,16,96
+idp_NGA.008.016,idp,Borno,NGA.008,Konduga,NGA.008.016,Partner F,725,4,FALSE,15,90
+idp_NGA.008.017,idp,Borno,NGA.008,Kukawa,NGA.008.017,Partner F,441,4,FALSE,14,84
+idp_NGA.008.018,idp,Borno,NGA.008,Kwaya Kusar,NGA.008.018,Partner E,234,3,FALSE,12,72
+idp_NGA.008.019,idp,Borno,NGA.008,Mafa,NGA.008.019,Partner F,199,1,FALSE,12,72
+idp_NGA.008.020,idp,Borno,NGA.008,Magumeri,NGA.008.020,Partner E,116,2,FALSE,10,60
+idp_NGA.008.021,idp,Borno,NGA.008,Maiduguri,NGA.008.021,Partner F,7328,33,FALSE,16,96
+idp_NGA.008.022,idp,Borno,NGA.008,Marte,NGA.008.022,Partner F,1079,2,FALSE,15,90
+idp_NGA.008.023,idp,Borno,NGA.008,Mobbar,NGA.008.023,Partner E,773,4,FALSE,15,90
+idp_NGA.008.024,idp,Borno,NGA.008,Monguno,NGA.008.024,Partner F,276,4,FALSE,13,78
+idp_NGA.008.026,idp,Borno,NGA.008,Nganzai,NGA.008.026,Partner F,250,2,FALSE,12,72
+idp_NGA.008.027,idp,Borno,NGA.008,Shani,NGA.008.027,Partner E,945,5,FALSE,15,90
+idp_NGA.019.003,idp,Kaduna,NGA.019,Giwa,NGA.019.003,Partner G,839,2,FALSE,15,90
+idp_NGA.019.004,idp,Kaduna,NGA.019,Igabi,NGA.019.004,Partner G,385,4,FALSE,14,84
+idp_NGA.019.005,idp,Kaduna,NGA.019,Ikara,NGA.019.005,Partner H,149,1,FALSE,11,66
+idp_NGA.019.008,idp,Kaduna,NGA.019,Kachia,NGA.019.008,Partner G,282,1,FALSE,13,78
+idp_NGA.019.009,idp,Kaduna,NGA.019,Kaduna North,NGA.019.009,Partner G,1606,2,FALSE,16,96
+idp_NGA.019.012,idp,Kaduna,NGA.019,Kajuru,NGA.019.012,Partner H,27,1,TRUE,1,6
+idp_NGA.019.013,idp,Kaduna,NGA.019,Kaura,NGA.019.013,Partner H,33,2,TRUE,2,12
+idp_NGA.019.016,idp,Kaduna,NGA.019,Kudan,NGA.019.016,Partner G,82,1,FALSE,8,48
+idp_NGA.019.017,idp,Kaduna,NGA.019,Lere,NGA.019.017,Partner H,154,2,FALSE,11,66
+idp_NGA.019.019,idp,Kaduna,NGA.019,Sabon-Gari,NGA.019.019,Partner G,18,1,TRUE,1,6
+idp_NGA.021.001,idp,Katsina,NGA.021,Bakori,NGA.021.001,Partner I,113,1,FALSE,10,60
+idp_NGA.021.003,idp,Katsina,NGA.021,Batsari,NGA.021.003,Partner I,2315,1,FALSE,16,96
+idp_NGA.021.008,idp,Katsina,NGA.021,Dandume,NGA.021.008,Partner I,21,1,TRUE,1,6
+idp_NGA.021.011,idp,Katsina,NGA.021,Dutsi,NGA.021.011,Partner J,136,1,FALSE,10,60
+idp_NGA.021.015,idp,Katsina,NGA.021,Ingawa,NGA.021.015,Partner J,498,2,FALSE,14,84
+idp_NGA.021.017,idp,Katsina,NGA.021,Kafur,NGA.021.017,Partner J,840,3,FALSE,15,90
+idp_NGA.021.019,idp,Katsina,NGA.021,Kankara,NGA.021.019,Partner I,684,2,FALSE,15,90
+idp_NGA.021.021,idp,Katsina,NGA.021,Katsina,NGA.021.021,Partner J,534,2,FALSE,14,84
+idp_NGA.021.025,idp,Katsina,NGA.021,Malumfashi,NGA.021.025,Partner J,31,1,TRUE,1,6
+idp_NGA.021.029,idp,Katsina,NGA.021,Musawa,NGA.021.029,Partner J,86,1,FALSE,9,54
+idp_NGA.021.032,idp,Katsina,NGA.021,Safana,NGA.021.032,Partner I,46,1,FALSE,6,36
+idp_NGA.022.005,idp,Kebbi,NGA.022,Bagudo,NGA.022.005,Partner K,63,1,FALSE,7,42
+idp_NGA.022.006,idp,Kebbi,NGA.022,Birnin Kebbi,NGA.022.006,Partner K,128,2,FALSE,10,60
+idp_NGA.022.007,idp,Kebbi,NGA.022,Bunza,NGA.022.007,Partner K,92,2,FALSE,9,54
+idp_NGA.022.011,idp,Kebbi,NGA.022,Jega,NGA.022.011,Partner K,66,2,FALSE,7,42
+idp_NGA.022.013,idp,Kebbi,NGA.022,Koko/Besse,NGA.022.013,Partner K,591,1,FALSE,15,90
+idp_NGA.022.016,idp,Kebbi,NGA.022,Sakaba,NGA.022.016,Partner L,35,1,TRUE,1,6
+idp_NGA.022.017,idp,Kebbi,NGA.022,Shanga,NGA.022.017,Partner L,284,1,FALSE,13,78
+idp_NGA.022.019,idp,Kebbi,NGA.022,Wasagu/Danko,NGA.022.019,Partner L,238,2,FALSE,12,72
+idp_NGA.022.021,idp,Kebbi,NGA.022,Zuru,NGA.022.021,Partner L,978,3,FALSE,15,90
+idp_NGA.026.001,idp,Nasarawa,NGA.026,Akwanga,NGA.026.001,Partner M,148,1,FALSE,11,66
+idp_NGA.026.002,idp,Nasarawa,NGA.026,Awe,NGA.026.002,Partner M,538,2,FALSE,14,84
+idp_NGA.026.003,idp,Nasarawa,NGA.026,Doma,NGA.026.003,Partner M,194,1,FALSE,12,72
+idp_NGA.026.007,idp,Nasarawa,NGA.026,Kokona,NGA.026.007,Partner M,589,2,FALSE,15,90
+idp_NGA.026.009,idp,Nasarawa,NGA.026,Nasarawa,NGA.026.009,Partner M,106,2,FALSE,9,54
+idp_NGA.026.012,idp,Nasarawa,NGA.026,Toto,NGA.026.012,Partner M,271,2,FALSE,13,78
+idp_NGA.032.001,idp,Plateau,NGA.032,Barikin Ladi,NGA.032.001,Partner N,34,1,TRUE,1,6
+idp_NGA.032.005,idp,Plateau,NGA.032,Jos North,NGA.032.005,Partner N,1036,2,FALSE,15,90
+idp_NGA.032.006,idp,Plateau,NGA.032,Jos South,NGA.032.006,Partner N,255,2,FALSE,13,78
+idp_NGA.032.007,idp,Plateau,NGA.032,Kanam,NGA.032.007,Partner O,1733,7,FALSE,16,96
+idp_NGA.032.008,idp,Plateau,NGA.032,Kanke,NGA.032.008,Partner O,30,1,TRUE,1,6
+idp_NGA.032.010,idp,Plateau,NGA.032,Langtang South,NGA.032.010,Partner O,60,1,FALSE,7,42
+idp_NGA.032.011,idp,Plateau,NGA.032,Mangu,NGA.032.011,Partner O,511,2,FALSE,14,84
+idp_NGA.032.014,idp,Plateau,NGA.032,Qua'an Pan,NGA.032.014,Partner O,107,1,FALSE,9,54
+idp_NGA.032.015,idp,Plateau,NGA.032,Riyom,NGA.032.015,Partner N,1073,2,FALSE,15,90
+idp_NGA.032.017,idp,Plateau,NGA.032,Wase,NGA.032.017,Partner O,936,1,FALSE,15,90
+idp_NGA.034.003,idp,Sokoto,NGA.034,Dange-Shuni,NGA.034.003,Partner Q,664,3,FALSE,15,90
+idp_NGA.034.010,idp,Sokoto,NGA.034,Kebbe,NGA.034.010,Partner P,19,1,TRUE,1,6
+idp_NGA.034.012,idp,Sokoto,NGA.034,Rabah,NGA.034.012,Partner Q,569,3,FALSE,14,84
+idp_NGA.034.014,idp,Sokoto,NGA.034,Shagari,NGA.034.014,Partner P,97,2,FALSE,9,54
+idp_NGA.034.016,idp,Sokoto,NGA.034,Sokoto North,NGA.034.016,Partner Q,39,1,FALSE,5,30
+idp_NGA.034.017,idp,Sokoto,NGA.034,Sokoto South,NGA.034.017,Partner Q,2164,3,FALSE,16,96
+idp_NGA.034.018,idp,Sokoto,NGA.034,Tambuwal,NGA.034.018,Partner P,103,1,FALSE,9,54
+idp_NGA.034.021,idp,Sokoto,NGA.034,Wamako,NGA.034.021,Partner P,648,2,FALSE,15,90
+idp_NGA.036.001,idp,Yobe,NGA.036,Bade,NGA.036.001,Partner R,26,1,TRUE,1,6
+idp_NGA.036.002,idp,Yobe,NGA.036,Bursari,NGA.036.002,Partner S,271,1,FALSE,13,78
+idp_NGA.036.003,idp,Yobe,NGA.036,Damaturu,NGA.036.003,Partner S,1356,11,FALSE,16,96
+idp_NGA.036.004,idp,Yobe,NGA.036,Fika,NGA.036.004,Partner S,551,4,FALSE,14,84
+idp_NGA.036.005,idp,Yobe,NGA.036,Fune,NGA.036.005,Partner S,595,3,FALSE,15,90
+idp_NGA.036.006,idp,Yobe,NGA.036,Geidam,NGA.036.006,Partner S,578,7,FALSE,15,90
+idp_NGA.036.007,idp,Yobe,NGA.036,Gujba,NGA.036.007,Partner S,79,2,FALSE,8,48
+idp_NGA.036.008,idp,Yobe,NGA.036,Gulani,NGA.036.008,Partner S,621,2,FALSE,15,90
+idp_NGA.036.009,idp,Yobe,NGA.036,Jakusko,NGA.036.009,Partner R,791,4,FALSE,15,90
+idp_NGA.036.010,idp,Yobe,NGA.036,Karasuwa,NGA.036.010,Partner R,1101,1,FALSE,15,90
+idp_NGA.036.012,idp,Yobe,NGA.036,Nangere,NGA.036.012,Partner R,1084,4,FALSE,15,90
+idp_NGA.036.014,idp,Yobe,NGA.036,Potiskum,NGA.036.014,Partner R,480,7,FALSE,14,84
+idp_NGA.036.016,idp,Yobe,NGA.036,Yunusari,NGA.036.016,Partner S,61,1,FALSE,7,42
+idp_NGA.036.017,idp,Yobe,NGA.036,Yusufari,NGA.036.017,Partner R,244,3,FALSE,12,72
+idp_NGA.037.001,idp,Zamfara,NGA.037,Anka,NGA.037.001,Partner T,232,2,FALSE,12,72
+idp_NGA.037.002,idp,Zamfara,NGA.037,Bakura,NGA.037.002,Partner T,1560,3,FALSE,16,96
+idp_NGA.037.003,idp,Zamfara,NGA.037,Birnin Magaji,NGA.037.003,Partner T,218,2,FALSE,12,72
+idp_NGA.037.004,idp,Zamfara,NGA.037,Bukkuyum,NGA.037.004,Partner T,760,4,FALSE,15,90
+idp_NGA.037.005,idp,Zamfara,NGA.037,Bungudu,NGA.037.005,Partner T,1057,3,FALSE,15,90
+idp_NGA.037.006,idp,Zamfara,NGA.037,Gummi,NGA.037.006,Partner T,361,1,FALSE,13,78
+idp_NGA.037.007,idp,Zamfara,NGA.037,Gusau,NGA.037.007,Partner T,31,1,TRUE,1,6
+idp_NGA.037.008,idp,Zamfara,NGA.037,Kaura Namoda,NGA.037.008,Partner T,503,4,FALSE,14,84
+idp_NGA.037.009,idp,Zamfara,NGA.037,Maradun,NGA.037.009,Partner T,66,1,FALSE,7,42
+idp_NGA.037.010,idp,Zamfara,NGA.037,Maru,NGA.037.010,Partner T,371,4,FALSE,14,84
+idp_NGA.037.014,idp,Zamfara,NGA.037,Zurmi,NGA.037.014,Partner T,221,2,FALSE,12,72
+non_idp_NGA.002.001,non_idp,Adamawa,NGA.002,Demsa,NGA.002.001,Partner A,15456,57,FALSE,17,102
+non_idp_NGA.002.002,non_idp,Adamawa,NGA.002,Fufore,NGA.002.002,Partner B,27984,138,FALSE,17,102
+non_idp_NGA.002.003,non_idp,Adamawa,NGA.002,Ganye,NGA.002.003,Partner A,25887,73,FALSE,17,102
+non_idp_NGA.002.004,non_idp,Adamawa,NGA.002,Gombi,NGA.002.004,Partner B,32007,43,FALSE,17,102
+non_idp_NGA.002.005,non_idp,Adamawa,NGA.002,Girei,NGA.002.005,Partner B,37012,71,FALSE,17,102
+non_idp_NGA.002.006,non_idp,Adamawa,NGA.002,Guyuk,NGA.002.006,Partner A,43193,39,FALSE,17,102
+non_idp_NGA.002.007,non_idp,Adamawa,NGA.002,Hong,NGA.002.007,Partner B,15610,95,FALSE,17,102
+non_idp_NGA.002.008,non_idp,Adamawa,NGA.002,Jada,NGA.002.008,Partner B,21971,66,FALSE,17,102
+non_idp_NGA.002.012,non_idp,Adamawa,NGA.002,Mayo-Belwa,NGA.002.012,Partner A,26784,114,FALSE,17,102
+non_idp_NGA.002.013,non_idp,Adamawa,NGA.002,Michika,NGA.002.013,Partner B,13329,22,FALSE,17,102
+non_idp_NGA.002.014,non_idp,Adamawa,NGA.002,Mubi North,NGA.002.014,Partner B,12888,17,FALSE,17,102
+non_idp_NGA.002.016,non_idp,Adamawa,NGA.002,Numan,NGA.002.016,Partner A,18763,14,FALSE,17,102
+non_idp_NGA.002.017,non_idp,Adamawa,NGA.002,Shelleng,NGA.002.017,Partner A,69955,69,FALSE,17,102
+non_idp_NGA.002.018,non_idp,Adamawa,NGA.002,Song,NGA.002.018,Partner B,33829,120,FALSE,17,102
+non_idp_NGA.002.019,non_idp,Adamawa,NGA.002,Toungo,NGA.002.019,Partner A,4977,111,FALSE,16,96
+non_idp_NGA.002.020,non_idp,Adamawa,NGA.002,Yola North,NGA.002.020,Partner B,63255,7,FALSE,17,102
+non_idp_NGA.002.021,non_idp,Adamawa,NGA.002,Yola South,NGA.002.021,Partner A,75030,61,FALSE,17,102
+non_idp_NGA.007.001,non_idp,Benue,NGA.007,Ado,NGA.007.001,Partner C,26627,68,FALSE,17,102
+non_idp_NGA.007.002,non_idp,Benue,NGA.007,Agatu,NGA.007.002,Partner C,11317,53,FALSE,16,96
+non_idp_NGA.007.003,non_idp,Benue,NGA.007,Apa,NGA.007.003,Partner C,10832,51,FALSE,16,96
+non_idp_NGA.007.004,non_idp,Benue,NGA.007,Buruku,NGA.007.004,Partner D,62836,83,FALSE,17,102
+non_idp_NGA.007.005,non_idp,Benue,NGA.007,Gboko,NGA.007.005,Partner D,137697,112,FALSE,17,102
+non_idp_NGA.007.006,non_idp,Benue,NGA.007,Guma,NGA.007.006,Partner D,11385,55,FALSE,16,96
+non_idp_NGA.007.007,non_idp,Benue,NGA.007,Gwer East,NGA.007.007,Partner C,44012,112,FALSE,17,102
+non_idp_NGA.007.008,non_idp,Benue,NGA.007,Gwer West,NGA.007.008,Partner C,15662,80,FALSE,17,102
+non_idp_NGA.007.009,non_idp,Benue,NGA.007,Katsina-Ala,NGA.007.009,Partner D,99947,157,FALSE,17,102
+non_idp_NGA.007.010,non_idp,Benue,NGA.007,Konshisha,NGA.007.010,Partner D,67494,98,FALSE,17,102
+non_idp_NGA.007.011,non_idp,Benue,NGA.007,Kwande,NGA.007.011,Partner D,62024,96,FALSE,17,102
+non_idp_NGA.007.012,non_idp,Benue,NGA.007,Logo,NGA.007.012,Partner D,43361,96,FALSE,17,102
+non_idp_NGA.007.013,non_idp,Benue,NGA.007,Makurdi,NGA.007.013,Partner D,59876,23,FALSE,17,102
+non_idp_NGA.007.014,non_idp,Benue,NGA.007,Obi,NGA.007.014,Partner C,15460,34,FALSE,17,102
+non_idp_NGA.007.015,non_idp,Benue,NGA.007,Ogbadibo,NGA.007.015,Partner C,30705,40,FALSE,17,102
+non_idp_NGA.007.016,non_idp,Benue,NGA.007,Ohimini,NGA.007.016,Partner C,10698,37,FALSE,16,96
+non_idp_NGA.007.017,non_idp,Benue,NGA.007,Oju,NGA.007.017,Partner C,31436,74,FALSE,17,102
+non_idp_NGA.007.018,non_idp,Benue,NGA.007,Okpokwu,NGA.007.018,Partner C,23422,58,FALSE,17,102
+non_idp_NGA.007.019,non_idp,Benue,NGA.007,Oturkpo,NGA.007.019,Partner C,49376,81,FALSE,17,102
+non_idp_NGA.007.020,non_idp,Benue,NGA.007,Tarka,NGA.007.020,Partner D,26556,33,FALSE,17,102
+non_idp_NGA.007.021,non_idp,Benue,NGA.007,Ukum,NGA.007.021,Partner D,89084,102,FALSE,17,102
+non_idp_NGA.007.022,non_idp,Benue,NGA.007,Ushongo,NGA.007.022,Partner D,62724,90,FALSE,17,102
+non_idp_NGA.007.023,non_idp,Benue,NGA.007,Vandeikya,NGA.007.023,Partner D,73132,61,FALSE,17,102
+non_idp_NGA.008.002,non_idp,Borno,NGA.008,Askira/Uba,NGA.008.002,Partner F,21465,131,FALSE,17,102
+non_idp_NGA.008.003,non_idp,Borno,NGA.008,Bama,NGA.008.003,Partner F,36868,135,FALSE,17,102
+non_idp_NGA.008.004,non_idp,Borno,NGA.008,Bayo,NGA.008.004,Partner E,18752,60,FALSE,17,102
+non_idp_NGA.008.005,non_idp,Borno,NGA.008,Biu,NGA.008.005,Partner E,44374,137,FALSE,17,102
+non_idp_NGA.008.006,non_idp,Borno,NGA.008,Chibok,NGA.008.006,Partner E,25240,76,FALSE,17,102
+non_idp_NGA.008.007,non_idp,Borno,NGA.008,Damboa,NGA.008.007,Partner E,34089,210,FALSE,17,102
+non_idp_NGA.008.008,non_idp,Borno,NGA.008,Dikwa,NGA.008.008,Partner F,20431,105,FALSE,17,102
+non_idp_NGA.008.009,non_idp,Borno,NGA.008,Gubio,NGA.008.009,Partner E,40269,125,FALSE,17,102
+non_idp_NGA.008.010,non_idp,Borno,NGA.008,Guzamala,NGA.008.010,Partner F,34800,140,FALSE,17,102
+non_idp_NGA.008.012,non_idp,Borno,NGA.008,Hawul,NGA.008.012,Partner E,34596,114,FALSE,17,102
+non_idp_NGA.008.013,non_idp,Borno,NGA.008,Jere,NGA.008.013,Partner F,169450,57,FALSE,17,102
+non_idp_NGA.008.014,non_idp,Borno,NGA.008,Kaga,NGA.008.014,Partner E,16605,109,FALSE,17,102
+non_idp_NGA.008.016,non_idp,Borno,NGA.008,Konduga,NGA.008.016,Partner F,51595,275,FALSE,17,102
+non_idp_NGA.008.017,non_idp,Borno,NGA.008,Kukawa,NGA.008.017,Partner F,28703,146,FALSE,17,102
+non_idp_NGA.008.018,non_idp,Borno,NGA.008,Kwaya Kusar,NGA.008.018,Partner E,19804,50,FALSE,17,102
+non_idp_NGA.008.019,non_idp,Borno,NGA.008,Mafa,NGA.008.019,Partner F,11653,126,FALSE,17,102
+non_idp_NGA.008.020,non_idp,Borno,NGA.008,Magumeri,NGA.008.020,Partner E,37777,130,FALSE,17,102
+non_idp_NGA.008.021,non_idp,Borno,NGA.008,Maiduguri,NGA.008.021,Partner F,287157,14,FALSE,17,102
+non_idp_NGA.008.022,non_idp,Borno,NGA.008,Marte,NGA.008.022,Partner F,20064,106,FALSE,17,102
+non_idp_NGA.008.023,non_idp,Borno,NGA.008,Mobbar,NGA.008.023,Partner E,19954,69,FALSE,17,102
+non_idp_NGA.008.024,non_idp,Borno,NGA.008,Monguno,NGA.008.024,Partner F,30711,87,FALSE,17,102
+non_idp_NGA.008.026,non_idp,Borno,NGA.008,Nganzai,NGA.008.026,Partner F,31354,127,FALSE,17,102
+non_idp_NGA.008.027,non_idp,Borno,NGA.008,Shani,NGA.008.027,Partner E,31268,75,FALSE,17,102
+non_idp_NGA.019.001,non_idp,Kaduna,NGA.019,Birnin-Gwari,NGA.019.001,Partner G,46873,140,FALSE,17,102
+non_idp_NGA.019.002,non_idp,Kaduna,NGA.019,Chikun,NGA.019.002,Partner G,81364,47,FALSE,17,102
+non_idp_NGA.019.003,non_idp,Kaduna,NGA.019,Giwa,NGA.019.003,Partner G,62999,111,FALSE,17,102
+non_idp_NGA.019.004,non_idp,Kaduna,NGA.019,Igabi,NGA.019.004,Partner G,170034,160,FALSE,17,102
+non_idp_NGA.019.005,non_idp,Kaduna,NGA.019,Ikara,NGA.019.005,Partner H,51007,60,FALSE,17,102
+non_idp_NGA.019.007,non_idp,Kaduna,NGA.019,Jema'a,NGA.019.007,Partner H,48912,78,FALSE,17,102
+non_idp_NGA.019.008,non_idp,Kaduna,NGA.019,Kachia,NGA.019.008,Partner G,21665,136,FALSE,17,102
+non_idp_NGA.019.009,non_idp,Kaduna,NGA.019,Kaduna North,NGA.019.009,Partner G,106981,7,FALSE,17,102
+non_idp_NGA.019.011,non_idp,Kaduna,NGA.019,Kagarko,NGA.019.011,Partner G,17721,44,FALSE,17,102
+non_idp_NGA.019.012,non_idp,Kaduna,NGA.019,Kajuru,NGA.019.012,Partner H,38568,139,FALSE,17,102
+non_idp_NGA.019.013,non_idp,Kaduna,NGA.019,Kaura,NGA.019.013,Partner H,29764,36,FALSE,17,102
+non_idp_NGA.019.014,non_idp,Kaduna,NGA.019,Kauru,NGA.019.014,Partner H,52577,177,FALSE,17,102
+non_idp_NGA.019.015,non_idp,Kaduna,NGA.019,Kubau,NGA.019.015,Partner H,63644,115,FALSE,17,102
+non_idp_NGA.019.016,non_idp,Kaduna,NGA.019,Kudan,NGA.019.016,Partner G,25916,26,FALSE,17,102
+non_idp_NGA.019.017,non_idp,Kaduna,NGA.019,Lere,NGA.019.017,Partner H,85540,134,FALSE,17,102
+non_idp_NGA.019.018,non_idp,Kaduna,NGA.019,Markafi,NGA.019.018,Partner H,40960,40,FALSE,17,102
+non_idp_NGA.019.019,non_idp,Kaduna,NGA.019,Sabon-Gari,NGA.019.019,Partner G,81965,21,FALSE,17,102
+non_idp_NGA.019.020,non_idp,Kaduna,NGA.019,Sanga,NGA.019.020,Partner H,34527,89,FALSE,17,102
+non_idp_NGA.019.021,non_idp,Kaduna,NGA.019,Soba,NGA.019.021,Partner H,69898,121,FALSE,17,102
+non_idp_NGA.019.022,non_idp,Kaduna,NGA.019,Zango-Kataf,NGA.019.022,Partner H,57332,118,FALSE,17,102
+non_idp_NGA.019.023,non_idp,Kaduna,NGA.019,Zaria,NGA.019.023,Partner G,110557,32,FALSE,17,102
+non_idp_NGA.021.001,non_idp,Katsina,NGA.021,Bakori,NGA.021.001,Partner I,38124,48,FALSE,17,102
+non_idp_NGA.021.003,non_idp,Katsina,NGA.021,Batsari,NGA.021.003,Partner I,38867,50,FALSE,17,102
+non_idp_NGA.021.008,non_idp,Katsina,NGA.021,Dandume,NGA.021.008,Partner I,40386,34,FALSE,17,102
+non_idp_NGA.021.009,non_idp,Katsina,NGA.021,Danja,NGA.021.009,Partner I,27319,35,FALSE,17,102
+non_idp_NGA.021.011,non_idp,Katsina,NGA.021,Dutsi,NGA.021.011,Partner J,35844,28,FALSE,17,102
+non_idp_NGA.021.012,non_idp,Katsina,NGA.021,Dutsin-Ma,NGA.021.012,Partner I,46059,37,FALSE,17,102
+non_idp_NGA.021.013,non_idp,Katsina,NGA.021,Faskari,NGA.021.013,Partner I,34983,56,FALSE,17,102
+non_idp_NGA.021.014,non_idp,Katsina,NGA.021,Funtua,NGA.021.014,Partner I,52713,34,FALSE,17,102
+non_idp_NGA.021.015,non_idp,Katsina,NGA.021,Ingawa,NGA.021.015,Partner J,30863,38,FALSE,17,102
+non_idp_NGA.021.017,non_idp,Katsina,NGA.021,Kafur,NGA.021.017,Partner J,52601,67,FALSE,17,102
+non_idp_NGA.021.019,non_idp,Katsina,NGA.021,Kankara,NGA.021.019,Partner I,40302,36,FALSE,17,102
+non_idp_NGA.021.020,non_idp,Katsina,NGA.021,Kankia,NGA.021.020,Partner J,13312,28,FALSE,17,102
+non_idp_NGA.021.021,non_idp,Katsina,NGA.021,Katsina,NGA.021.021,Partner J,65758,4,FALSE,17,102
+non_idp_NGA.021.022,non_idp,Katsina,NGA.021,Kurfi,NGA.021.022,Partner I,23417,29,FALSE,17,102
+non_idp_NGA.021.023,non_idp,Katsina,NGA.021,Kusada,NGA.021.023,Partner J,19692,25,FALSE,17,102
+non_idp_NGA.021.025,non_idp,Katsina,NGA.021,Malumfashi,NGA.021.025,Partner J,47250,55,FALSE,17,102
+non_idp_NGA.021.027,non_idp,Katsina,NGA.021,Mashi,NGA.021.027,Partner J,20598,27,FALSE,17,102
+non_idp_NGA.021.028,non_idp,Katsina,NGA.021,Matazu,NGA.021.028,Partner J,30617,36,FALSE,17,102
+non_idp_NGA.021.029,non_idp,Katsina,NGA.021,Musawa,NGA.021.029,Partner J,54024,53,FALSE,17,102
+non_idp_NGA.021.031,non_idp,Katsina,NGA.021,Sabuwa,NGA.021.031,Partner I,42805,46,FALSE,17,102
+non_idp_NGA.021.032,non_idp,Katsina,NGA.021,Safana,NGA.021.032,Partner I,46445,75,FALSE,17,102
+non_idp_NGA.021.033,non_idp,Katsina,NGA.021,Sandamu,NGA.021.033,Partner J,14107,13,FALSE,17,102
+non_idp_NGA.022.003,non_idp,Kebbi,NGA.022,Argungu,NGA.022.003,Partner L,33037,45,FALSE,17,102
+non_idp_NGA.022.004,non_idp,Kebbi,NGA.022,Augie,NGA.022.004,Partner L,16463,57,FALSE,17,102
+non_idp_NGA.022.005,non_idp,Kebbi,NGA.022,Bagudo,NGA.022.005,Partner K,37666,118,FALSE,17,102
+non_idp_NGA.022.006,non_idp,Kebbi,NGA.022,Birnin Kebbi,NGA.022.006,Partner K,75186,30,FALSE,17,102
+non_idp_NGA.022.007,non_idp,Kebbi,NGA.022,Bunza,NGA.022.007,Partner K,35249,56,FALSE,17,102
+non_idp_NGA.022.009,non_idp,Kebbi,NGA.022,Fakai,NGA.022.009,Partner L,36342,132,FALSE,17,102
+non_idp_NGA.022.011,non_idp,Kebbi,NGA.022,Jega,NGA.022.011,Partner K,29868,51,FALSE,17,102
+non_idp_NGA.022.012,non_idp,Kebbi,NGA.022,Kalgo,NGA.022.012,Partner K,19172,42,FALSE,17,102
+non_idp_NGA.022.013,non_idp,Kebbi,NGA.022,Koko/Besse,NGA.022.013,Partner K,39188,80,FALSE,17,102
+non_idp_NGA.022.014,non_idp,Kebbi,NGA.022,Maiyama,NGA.022.014,Partner K,33992,82,FALSE,17,102
+non_idp_NGA.022.015,non_idp,Kebbi,NGA.022,Ngaski,NGA.022.015,Partner L,20814,68,FALSE,17,102
+non_idp_NGA.022.016,non_idp,Kebbi,NGA.022,Sakaba,NGA.022.016,Partner L,19483,49,FALSE,17,102
+non_idp_NGA.022.017,non_idp,Kebbi,NGA.022,Shanga,NGA.022.017,Partner L,38942,133,FALSE,17,102
+non_idp_NGA.022.018,non_idp,Kebbi,NGA.022,Suru,NGA.022.018,Partner K,26220,70,FALSE,17,102
+non_idp_NGA.022.019,non_idp,Kebbi,NGA.022,Wasagu/Danko,NGA.022.019,Partner L,63201,158,FALSE,17,102
+non_idp_NGA.022.021,non_idp,Kebbi,NGA.022,Zuru,NGA.022.021,Partner L,54987,55,FALSE,17,102
+non_idp_NGA.026.001,non_idp,Nasarawa,NGA.026,Akwanga,NGA.026.001,Partner M,35484,57,FALSE,17,102
+non_idp_NGA.026.002,non_idp,Nasarawa,NGA.026,Awe,NGA.026.002,Partner M,26639,127,FALSE,17,102
+non_idp_NGA.026.003,non_idp,Nasarawa,NGA.026,Doma,NGA.026.003,Partner M,22677,105,FALSE,17,102
+non_idp_NGA.026.006,non_idp,Nasarawa,NGA.026,Keffi,NGA.026.006,Partner M,33349,8,FALSE,17,102
+non_idp_NGA.026.007,non_idp,Nasarawa,NGA.026,Kokona,NGA.026.007,Partner M,30713,124,FALSE,17,102
+non_idp_NGA.026.008,non_idp,Nasarawa,NGA.026,Lafia,NGA.026.008,Partner M,62740,78,FALSE,17,102
+non_idp_NGA.026.009,non_idp,Nasarawa,NGA.026,Nasarawa,NGA.026.009,Partner M,48917,186,FALSE,17,102
+non_idp_NGA.026.010,non_idp,Nasarawa,NGA.026,Nasarawa-Eggon,NGA.026.010,Partner M,30671,72,FALSE,17,102
+non_idp_NGA.026.012,non_idp,Nasarawa,NGA.026,Toto,NGA.026.012,Partner M,19703,87,FALSE,17,102
+non_idp_NGA.026.013,non_idp,Nasarawa,NGA.026,Wamba,NGA.026.013,Partner M,15928,63,FALSE,17,102
+non_idp_NGA.032.001,non_idp,Plateau,NGA.032,Barikin Ladi,NGA.032.001,Partner N,64704,64,FALSE,17,102
+non_idp_NGA.032.002,non_idp,Plateau,NGA.032,Bassa,NGA.032.002,Partner N,54182,99,FALSE,17,102
+non_idp_NGA.032.003,non_idp,Plateau,NGA.032,Bokkos,NGA.032.003,Partner N,23047,39,FALSE,17,102
+non_idp_NGA.032.004,non_idp,Plateau,NGA.032,Jos East,NGA.032.004,Partner N,20711,61,FALSE,17,102
+non_idp_NGA.032.005,non_idp,Plateau,NGA.032,Jos North,NGA.032.005,Partner N,77161,20,FALSE,17,102
+non_idp_NGA.032.006,non_idp,Plateau,NGA.032,Jos South,NGA.032.006,Partner N,89384,39,FALSE,17,102
+non_idp_NGA.032.007,non_idp,Plateau,NGA.032,Kanam,NGA.032.007,Partner O,35471,134,FALSE,17,102
+non_idp_NGA.032.008,non_idp,Plateau,NGA.032,Kanke,NGA.032.008,Partner O,12235,35,FALSE,17,102
+non_idp_NGA.032.010,non_idp,Plateau,NGA.032,Langtang South,NGA.032.010,Partner O,18455,57,FALSE,17,102
+non_idp_NGA.032.011,non_idp,Plateau,NGA.032,Mangu,NGA.032.011,Partner O,54539,59,FALSE,17,102
+non_idp_NGA.032.013,non_idp,Plateau,NGA.032,Pankshin,NGA.032.013,Partner O,26467,27,FALSE,17,102
+non_idp_NGA.032.014,non_idp,Plateau,NGA.032,Qua'an Pan,NGA.032.014,Partner O,26173,68,FALSE,17,102
+non_idp_NGA.032.015,non_idp,Plateau,NGA.032,Riyom,NGA.032.015,Partner N,43858,54,FALSE,17,102
+non_idp_NGA.032.017,non_idp,Plateau,NGA.032,Wase,NGA.032.017,Partner O,26209,221,FALSE,17,102
+non_idp_NGA.034.001,non_idp,Sokoto,NGA.034,Binji,NGA.034.001,Partner P,18769,44,FALSE,17,102
+non_idp_NGA.034.002,non_idp,Sokoto,NGA.034,Bodinga,NGA.034.002,Partner P,21473,27,FALSE,17,102
+non_idp_NGA.034.003,non_idp,Sokoto,NGA.034,Dange-Shuni,NGA.034.003,Partner Q,67270,63,FALSE,17,102
+non_idp_NGA.034.005,non_idp,Sokoto,NGA.034,Gwadabawa,NGA.034.005,Partner Q,44655,55,FALSE,17,102
+non_idp_NGA.034.009,non_idp,Sokoto,NGA.034,Isa,NGA.034.009,Partner Q,23940,85,FALSE,17,102
+non_idp_NGA.034.010,non_idp,Sokoto,NGA.034,Kebbe,NGA.034.010,Partner P,27466,123,FALSE,17,102
+non_idp_NGA.034.011,non_idp,Sokoto,NGA.034,Kware,NGA.034.011,Partner Q,49167,41,FALSE,17,102
+non_idp_NGA.034.012,non_idp,Sokoto,NGA.034,Rabah,NGA.034.012,Partner Q,30556,119,FALSE,17,102
+non_idp_NGA.034.014,non_idp,Sokoto,NGA.034,Shagari,NGA.034.014,Partner P,28769,62,FALSE,17,102
+non_idp_NGA.034.015,non_idp,Sokoto,NGA.034,Silame,NGA.034.015,Partner P,16557,47,FALSE,17,102
+non_idp_NGA.034.016,non_idp,Sokoto,NGA.034,Sokoto North,NGA.034.016,Partner Q,53834,7,FALSE,17,102
+non_idp_NGA.034.017,non_idp,Sokoto,NGA.034,Sokoto South,NGA.034.017,Partner Q,73391,7,FALSE,17,102
+non_idp_NGA.034.018,non_idp,Sokoto,NGA.034,Tambuwal,NGA.034.018,Partner P,35537,85,FALSE,17,102
+non_idp_NGA.034.019,non_idp,Sokoto,NGA.034,Tangaza,NGA.034.019,Partner P,23261,76,FALSE,17,102
+non_idp_NGA.034.020,non_idp,Sokoto,NGA.034,Tureta,NGA.034.020,Partner Q,23921,106,FALSE,17,102
+non_idp_NGA.034.021,non_idp,Sokoto,NGA.034,Wamako,NGA.034.021,Partner P,121332,45,FALSE,17,102
+non_idp_NGA.034.022,non_idp,Sokoto,NGA.034,Wurno,NGA.034.022,Partner Q,31980,44,FALSE,17,102
+non_idp_NGA.034.023,non_idp,Sokoto,NGA.034,Yabo,NGA.034.023,Partner P,19851,37,FALSE,17,102
+non_idp_NGA.036.001,non_idp,Yobe,NGA.036,Bade,NGA.036.001,Partner R,29906,62,FALSE,17,102
+non_idp_NGA.036.002,non_idp,Yobe,NGA.036,Bursari,NGA.036.002,Partner S,30677,148,FALSE,17,102
+non_idp_NGA.036.003,non_idp,Yobe,NGA.036,Damaturu,NGA.036.003,Partner S,71946,91,FALSE,17,102
+non_idp_NGA.036.004,non_idp,Yobe,NGA.036,Fika,NGA.036.004,Partner S,36516,128,FALSE,17,102
+non_idp_NGA.036.005,non_idp,Yobe,NGA.036,Fune,NGA.036.005,Partner S,55375,183,FALSE,17,102
+non_idp_NGA.036.006,non_idp,Yobe,NGA.036,Geidam,NGA.036.006,Partner S,46006,195,FALSE,17,102
+non_idp_NGA.036.007,non_idp,Yobe,NGA.036,Gujba,NGA.036.007,Partner S,31982,174,FALSE,17,102
+non_idp_NGA.036.008,non_idp,Yobe,NGA.036,Gulani,NGA.036.008,Partner S,28651,101,FALSE,17,102
+non_idp_NGA.036.009,non_idp,Yobe,NGA.036,Jakusko,NGA.036.009,Partner R,37250,140,FALSE,17,102
+non_idp_NGA.036.010,non_idp,Yobe,NGA.036,Karasuwa,NGA.036.010,Partner R,23218,86,FALSE,17,102
+non_idp_NGA.036.012,non_idp,Yobe,NGA.036,Nangere,NGA.036.012,Partner R,32273,70,FALSE,17,102
+non_idp_NGA.036.013,non_idp,Yobe,NGA.036,Nguru,NGA.036.013,Partner R,33205,43,FALSE,17,102
+non_idp_NGA.036.014,non_idp,Yobe,NGA.036,Potiskum,NGA.036.014,Partner R,81757,39,FALSE,17,102
+non_idp_NGA.036.016,non_idp,Yobe,NGA.036,Yunusari,NGA.036.016,Partner S,13552,70,FALSE,17,102
+non_idp_NGA.036.017,non_idp,Yobe,NGA.036,Yusufari,NGA.036.017,Partner R,20544,97,FALSE,17,102
+non_idp_NGA.037.001,non_idp,Zamfara,NGA.037,Anka,NGA.037.001,Partner T,19772,108,FALSE,17,102
+non_idp_NGA.037.002,non_idp,Zamfara,NGA.037,Bakura,NGA.037.002,Partner T,23509,39,FALSE,17,102
+non_idp_NGA.037.003,non_idp,Zamfara,NGA.037,Birnin Magaji,NGA.037.003,Partner T,13821,42,FALSE,17,102
+non_idp_NGA.037.004,non_idp,Zamfara,NGA.037,Bukkuyum,NGA.037.004,Partner T,52892,171,FALSE,17,102
+non_idp_NGA.037.005,non_idp,Zamfara,NGA.037,Bungudu,NGA.037.005,Partner T,88895,94,FALSE,17,102
+non_idp_NGA.037.006,non_idp,Zamfara,NGA.037,Gummi,NGA.037.006,Partner T,54484,134,FALSE,17,102
+non_idp_NGA.037.007,non_idp,Zamfara,NGA.037,Gusau,NGA.037.007,Partner T,152121,67,FALSE,17,102
+non_idp_NGA.037.008,non_idp,Zamfara,NGA.037,Kaura Namoda,NGA.037.008,Partner T,64908,48,FALSE,17,102
+non_idp_NGA.037.009,non_idp,Zamfara,NGA.037,Maradun,NGA.037.009,Partner T,35131,134,FALSE,17,102
+non_idp_NGA.037.010,non_idp,Zamfara,NGA.037,Maru,NGA.037.010,Partner T,55435,196,FALSE,17,102
+non_idp_NGA.037.011,non_idp,Zamfara,NGA.037,Shinkafi,NGA.037.011,Partner T,28643,52,FALSE,17,102
+non_idp_NGA.037.013,non_idp,Zamfara,NGA.037,Tsafe,NGA.037.013,Partner T,26130,25,FALSE,17,102
+non_idp_NGA.037.014,non_idp,Zamfara,NGA.037,Zurmi,NGA.037.014,Partner T,47361,97,FALSE,17,102

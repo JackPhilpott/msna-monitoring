@@ -1,491 +1,491 @@
 site_id,site_name,category,adm1_name,adm1_pcode,adm2_name,adm2_pcode,households,lon,lat
-S001,Site 001,host_community,Adamawa,NG002,Fufore,NG002002,267,12.3351,8.9836
-S002,Site 002,in_camp,Adamawa,NG002,Fufore,NG002002,94,12.6504,9.4871
-S003,Site 003,host_community,Adamawa,NG002,Fufore,NG002002,47,12.6593,9.3974
-S004,Site 004,host_community,Adamawa,NG002,Fufore,NG002002,34,12.7085,9.5674
-S005,Site 005,in_camp,Adamawa,NG002,Fufore,NG002002,129,12.7436,8.9962
-S006,Site 006,host_community,Adamawa,NG002,Fufore,NG002002,65,12.7904,9.3722
-S007,Site 007,host_community,Adamawa,NG002,Fufore,NG002002,180,12.8818,9.4714
-S008,Site 008,in_camp,Adamawa,NG002,Ganye,NG002003,145,12.0352,8.4521
-S009,Site 009,host_community,Adamawa,NG002,Gombi,NG002004,29,12.3175,10.1314
-S010,Site 010,host_community,Adamawa,NG002,Gombi,NG002004,196,12.5829,10.4303
-S011,Site 011,in_camp,Adamawa,NG002,Gombi,NG002004,450,12.6176,10.2813
-S012,Site 012,in_camp,Adamawa,NG002,Gombi,NG002004,149,12.7266,10.1637
-S013,Site 013,host_community,Adamawa,NG002,Girei,NG002005,15,12.4838,9.3355
-S014,Site 014,host_community,Adamawa,NG002,Girei,NG002005,464,12.543,9.3671
-S015,Site 015,host_community,Adamawa,NG002,Guyuk,NG002006,71,11.8417,9.6905
-S016,Site 016,in_camp,Adamawa,NG002,Guyuk,NG002006,639,11.9323,9.9258
-S017,Site 017,host_community,Adamawa,NG002,Guyuk,NG002006,15,11.9736,9.9005
-S018,Site 018,host_community,Adamawa,NG002,Guyuk,NG002006,519,11.9917,9.8211
-S019,Site 019,host_community,Adamawa,NG002,Hong,NG002007,49,12.8377,10.1715
-S020,Site 020,in_camp,Adamawa,NG002,Hong,NG002007,572,12.9673,10.3709
-S021,Site 021,in_camp,Adamawa,NG002,Jada,NG002008,195,12.0342,8.5641
-S022,Site 022,host_community,Adamawa,NG002,Jada,NG002008,15,12.139,8.7309
-S023,Site 023,in_camp,Adamawa,NG002,Jada,NG002008,198,12.4053,8.5398
-S024,Site 024,in_camp,Adamawa,NG002,Jada,NG002008,109,12.4063,8.61
-S025,Site 025,host_community,Adamawa,NG002,Jada,NG002008,126,12.4781,8.7173
-S026,Site 026,host_community,Adamawa,NG002,Maiha,NG002011,244,13.2216,9.6327
-S027,Site 027,host_community,Adamawa,NG002,Maiha,NG002011,118,13.2366,9.9163
-S028,Site 028,host_community,Adamawa,NG002,Maiha,NG002011,222,13.2587,9.732
-S029,Site 029,host_community,Adamawa,NG002,Mayo-Belwa,NG002012,62,11.8887,8.9883
-S030,Site 030,in_camp,Adamawa,NG002,Mayo-Belwa,NG002012,156,11.913,8.8587
-S031,Site 031,host_community,Adamawa,NG002,Mayo-Belwa,NG002012,15,11.9401,8.7186
-S032,Site 032,in_camp,Adamawa,NG002,Mayo-Belwa,NG002012,374,12.135,8.9237
-S033,Site 033,in_camp,Adamawa,NG002,Michika,NG002013,116,13.3541,10.5845
-S034,Site 034,host_community,Adamawa,NG002,Michika,NG002013,425,13.359,10.4973
-S035,Site 035,in_camp,Adamawa,NG002,Mubi North,NG002014,372,13.2354,10.3039
-S036,Site 036,in_camp,Adamawa,NG002,Mubi North,NG002014,353,13.2382,10.3047
-S037,Site 037,in_camp,Adamawa,NG002,Mubi North,NG002014,130,13.2439,10.2757
-S038,Site 038,in_camp,Adamawa,NG002,Mubi North,NG002014,175,13.2566,10.3132
-S039,Site 039,in_camp,Adamawa,NG002,Mubi North,NG002014,67,13.2987,10.3126
-S040,Site 040,in_camp,Adamawa,NG002,Mubi North,NG002014,309,13.3568,10.268
-S041,Site 041,host_community,Adamawa,NG002,Mubi North,NG002014,268,13.3975,10.3744
-S042,Site 042,host_community,Adamawa,NG002,Mubi North,NG002014,75,13.4,10.3842
-S043,Site 043,host_community,Adamawa,NG002,Mubi South,NG002015,107,13.3745,10.1711
-S044,Site 044,host_community,Adamawa,NG002,Mubi South,NG002015,105,13.3834,10.1312
-S045,Site 045,host_community,Adamawa,NG002,Shelleng,NG002017,19,11.9854,9.9193
-S046,Site 046,in_camp,Adamawa,NG002,Shelleng,NG002017,74,11.992,9.6356
-S047,Site 047,host_community,Adamawa,NG002,Shelleng,NG002017,89,12.018,10.0356
-S048,Site 048,host_community,Adamawa,NG002,Shelleng,NG002017,387,12.1082,9.6874
-S049,Site 049,host_community,Adamawa,NG002,Shelleng,NG002017,15,12.1192,9.6784
-S050,Site 050,in_camp,Adamawa,NG002,Shelleng,NG002017,276,12.1456,9.7241
-S051,Site 051,host_community,Adamawa,NG002,Song,NG002018,39,12.1963,9.8299
-S052,Site 052,host_community,Adamawa,NG002,Song,NG002018,82,12.6294,9.7933
-S053,Site 053,host_community,Adamawa,NG002,Toungo,NG002019,167,12.2486,8.2214
-S054,Site 054,host_community,Adamawa,NG002,Yola North,NG002020,105,12.4239,9.2635
-S055,Site 055,host_community,Adamawa,NG002,Yola North,NG002020,52,12.4314,9.2417
-S056,Site 056,host_community,Adamawa,NG002,Yola South,NG002021,88,12.2576,9.2988
-S057,Site 057,host_community,Adamawa,NG002,Yola South,NG002021,136,12.2763,9.2994
-S058,Site 058,in_camp,Adamawa,NG002,Yola South,NG002021,106,12.3881,9.2799
-S059,Site 059,host_community,Adamawa,NG002,Yola South,NG002021,15,12.3941,9.3016
-S060,Site 060,in_camp,Adamawa,NG002,Yola South,NG002021,821,12.5043,9.1069
-S061,Site 061,in_camp,Benue,NG007,Buruku,NG007004,148,8.9649,7.5361
-S062,Site 062,in_camp,Benue,NG007,Buruku,NG007004,364,9.0568,7.5255
-S063,Site 063,host_community,Benue,NG007,Buruku,NG007004,55,9.0861,7.5592
-S064,Site 064,in_camp,Benue,NG007,Buruku,NG007004,44,9.2456,7.2274
-S065,Site 065,host_community,Benue,NG007,Gboko,NG007005,317,8.6859,7.2797
-S066,Site 066,in_camp,Benue,NG007,Gboko,NG007005,98,8.7603,7.6243
-S067,Site 067,host_community,Benue,NG007,Gboko,NG007005,195,8.8688,7.2585
-S068,Site 068,in_camp,Benue,NG007,Gboko,NG007005,321,8.972,7.427
-S069,Site 069,in_camp,Benue,NG007,Gboko,NG007005,1083,9.0079,7.323
-S070,Site 070,host_community,Benue,NG007,Guma,NG007006,104,8.8502,7.9692
-S071,Site 071,in_camp,Benue,NG007,Gwer East,NG007007,242,8.3491,7.2885
-S072,Site 072,host_community,Benue,NG007,Katsina-Ala,NG007009,15,9.2819,7.2026
-S073,Site 073,host_community,Benue,NG007,Katsina-Ala,NG007009,30,9.2994,7.1467
-S074,Site 074,in_camp,Benue,NG007,Katsina-Ala,NG007009,486,9.5605,7.3125
-S075,Site 075,host_community,Benue,NG007,Kwande,NG007011,43,9.3955,6.7409
-S076,Site 076,host_community,Benue,NG007,Logo,NG007012,15,9.0787,7.7952
-S077,Site 077,host_community,Benue,NG007,Makurdi,NG007013,546,8.5061,7.7563
-S078,Site 078,in_camp,Benue,NG007,Makurdi,NG007013,55,8.5142,7.6968
-S079,Site 079,in_camp,Benue,NG007,Makurdi,NG007013,883,8.5316,7.7622
-S080,Site 080,host_community,Benue,NG007,Makurdi,NG007013,556,8.5385,7.6304
-S081,Site 081,in_camp,Benue,NG007,Makurdi,NG007013,52,8.5455,7.711
-S082,Site 082,host_community,Benue,NG007,Makurdi,NG007013,105,8.5621,7.7205
-S083,Site 083,host_community,Benue,NG007,Makurdi,NG007013,44,8.5628,7.6669
-S084,Site 084,host_community,Benue,NG007,Obi,NG007014,26,8.2205,7.0886
-S085,Site 085,in_camp,Benue,NG007,Obi,NG007014,111,8.2592,7.016
-S086,Site 086,host_community,Benue,NG007,Obi,NG007014,50,8.2862,6.9447
-S087,Site 087,host_community,Benue,NG007,Ogbadibo,NG007015,201,7.6827,7.0134
-S088,Site 088,in_camp,Benue,NG007,Ohimini,NG007016,32,8.0072,7.29
-S089,Site 089,host_community,Benue,NG007,Oju,NG007017,35,8.5054,6.8178
-S090,Site 090,in_camp,Benue,NG007,Oturkpo,NG007019,661,8.1046,7.1017
-S091,Site 091,host_community,Benue,NG007,Tarka,NG007020,363,8.9273,7.5993
-S092,Site 092,in_camp,Benue,NG007,Ukum,NG007021,290,9.5892,7.4934
-S093,Site 093,host_community,Benue,NG007,Ukum,NG007021,685,9.7097,7.576
-S094,Site 094,in_camp,Benue,NG007,Ushongo,NG007022,689,9.2189,6.9883
-S095,Site 095,in_camp,Benue,NG007,Ushongo,NG007022,531,9.3408,6.9802
-S096,Site 096,host_community,Benue,NG007,Ushongo,NG007022,122,9.3573,6.9701
-S097,Site 097,host_community,Benue,NG007,Vandeikya,NG007023,58,8.983,7.0214
-S098,Site 098,in_camp,Benue,NG007,Vandeikya,NG007023,55,9.0416,6.7412
-S099,Site 099,host_community,Benue,NG007,Vandeikya,NG007023,230,9.1119,6.7184
-S100,Site 100,in_camp,Benue,NG007,Vandeikya,NG007023,584,9.1291,6.8886
-S101,Site 101,host_community,Borno,NG008,Abadam,NG008001,237,13.1528,13.1146
-S102,Site 102,in_camp,Borno,NG008,Abadam,NG008001,41,13.161,13.4931
-S103,Site 103,in_camp,Borno,NG008,Askira/Uba,NG008002,2096,12.6886,10.693
-S104,Site 104,in_camp,Borno,NG008,Askira/Uba,NG008002,486,13.0886,10.4983
-S105,Site 105,host_community,Borno,NG008,Askira/Uba,NG008002,119,13.1083,10.5415
-S106,Site 106,in_camp,Borno,NG008,Askira/Uba,NG008002,186,13.2628,10.6464
-S107,Site 107,in_camp,Borno,NG008,Bama,NG008003,4990,14.0938,11.6556
-S108,Site 108,in_camp,Borno,NG008,Bama,NG008003,631,14.1503,11.6332
-S109,Site 109,host_community,Borno,NG008,Bayo,NG008004,186,11.609,10.2291
-S110,Site 110,in_camp,Borno,NG008,Biu,NG008005,15,12.0137,10.7684
-S111,Site 111,in_camp,Borno,NG008,Biu,NG008005,121,12.0296,10.692
-S112,Site 112,host_community,Borno,NG008,Biu,NG008005,1189,12.1147,10.7513
-S113,Site 113,host_community,Borno,NG008,Biu,NG008005,87,12.3622,10.6613
-S114,Site 114,host_community,Borno,NG008,Chibok,NG008006,154,12.8573,10.8577
-S115,Site 115,in_camp,Borno,NG008,Damboa,NG008007,222,12.6593,11.057
-S116,Site 116,in_camp,Borno,NG008,Damboa,NG008007,316,12.6894,11.0352
-S117,Site 117,host_community,Borno,NG008,Damboa,NG008007,832,12.723,11.1467
-S118,Site 118,host_community,Borno,NG008,Damboa,NG008007,470,12.7695,11.1614
-S119,Site 119,host_community,Borno,NG008,Damboa,NG008007,146,12.774,11.1482
-S120,Site 120,in_camp,Borno,NG008,Dikwa,NG008008,227,13.8798,12.0471
-S121,Site 121,in_camp,Borno,NG008,Dikwa,NG008008,412,14.0665,12.0426
-S122,Site 122,host_community,Borno,NG008,Gubio,NG008009,115,12.5765,12.6706
-S123,Site 123,host_community,Borno,NG008,Gubio,NG008009,90,12.6344,12.4846
-S124,Site 124,host_community,Borno,NG008,Gubio,NG008009,66,12.652,12.515
-S125,Site 125,in_camp,Borno,NG008,Gubio,NG008009,35,12.8516,12.715
-S126,Site 126,in_camp,Borno,NG008,Guzamala,NG008010,97,13.1916,12.8172
-S127,Site 127,host_community,Borno,NG008,Guzamala,NG008010,246,13.2328,12.7821
-S128,Site 128,host_community,Borno,NG008,Guzamala,NG008010,340,13.2353,12.8366
-S129,Site 129,host_community,Borno,NG008,Guzamala,NG008010,39,13.253,12.8365
-S130,Site 130,host_community,Borno,NG008,Guzamala,NG008010,100,13.2591,12.6283
-S131,Site 131,host_community,Borno,NG008,Gwoza,NG008011,78,13.7079,11.0951
-S132,Site 132,host_community,Borno,NG008,Gwoza,NG008011,384,13.7672,11.1643
-S133,Site 133,in_camp,Borno,NG008,Gwoza,NG008011,101,13.8624,11.1474
-S134,Site 134,host_community,Borno,NG008,Hawul,NG008012,358,12.0562,10.3268
-S135,Site 135,in_camp,Borno,NG008,Hawul,NG008012,82,12.1903,10.3563
-S136,Site 136,host_community,Borno,NG008,Hawul,NG008012,23,12.27,10.5361
-S137,Site 137,host_community,Borno,NG008,Hawul,NG008012,25,12.2745,10.526
-S138,Site 138,host_community,Borno,NG008,Hawul,NG008012,114,12.2941,10.4627
-S139,Site 139,in_camp,Borno,NG008,Jere,NG008013,74,13.0603,11.8052
-S140,Site 140,host_community,Borno,NG008,Jere,NG008013,25,13.0709,11.8163
-S141,Site 141,host_community,Borno,NG008,Jere,NG008013,15,13.0791,11.9469
-S142,Site 142,in_camp,Borno,NG008,Jere,NG008013,330,13.0785,11.8197
-S143,Site 143,host_community,Borno,NG008,Jere,NG008013,65,13.0915,11.8256
-S144,Site 144,host_community,Borno,NG008,Jere,NG008013,27,13.0974,11.7488
-S145,Site 145,in_camp,Borno,NG008,Jere,NG008013,1208,13.1124,11.9415
-S146,Site 146,in_camp,Borno,NG008,Jere,NG008013,542,13.1267,11.7492
-S147,Site 147,host_community,Borno,NG008,Jere,NG008013,104,13.1402,11.7558
-S148,Site 148,host_community,Borno,NG008,Jere,NG008013,189,13.1597,11.7948
-S149,Site 149,in_camp,Borno,NG008,Jere,NG008013,779,13.1671,11.7998
-S150,Site 150,host_community,Borno,NG008,Jere,NG008013,239,13.1755,11.8648
-S151,Site 151,host_community,Borno,NG008,Jere,NG008013,429,13.1822,11.8728
-S152,Site 152,host_community,Borno,NG008,Jere,NG008013,156,13.1831,11.8307
-S153,Site 153,host_community,Borno,NG008,Jere,NG008013,33,13.2024,11.8095
-S154,Site 154,host_community,Borno,NG008,Jere,NG008013,56,13.2027,11.7949
-S155,Site 155,in_camp,Borno,NG008,Jere,NG008013,527,13.2054,11.8029
-S156,Site 156,host_community,Borno,NG008,Jere,NG008013,205,13.2067,11.8462
-S157,Site 157,host_community,Borno,NG008,Jere,NG008013,111,13.2073,11.7993
-S158,Site 158,host_community,Borno,NG008,Jere,NG008013,300,13.2159,11.8701
-S159,Site 159,in_camp,Borno,NG008,Jere,NG008013,887,13.2196,11.8006
-S160,Site 160,host_community,Borno,NG008,Jere,NG008013,231,13.2252,11.8318
-S161,Site 161,in_camp,Borno,NG008,Jere,NG008013,88,13.2289,11.9484
-S162,Site 162,host_community,Borno,NG008,Jere,NG008013,35,13.2788,11.8502
-S163,Site 163,host_community,Borno,NG008,Kaga,NG008014,84,12.324,11.7062
-S164,Site 164,in_camp,Borno,NG008,Kala/Balge,NG008015,846,14.4415,12.3011
-S165,Site 165,host_community,Borno,NG008,Kala/Balge,NG008015,84,14.4872,12.0555
-S166,Site 166,host_community,Borno,NG008,Konduga,NG008016,1631,12.5981,11.9166
-S167,Site 167,host_community,Borno,NG008,Konduga,NG008016,22,12.9579,11.8272
-S168,Site 168,in_camp,Borno,NG008,Konduga,NG008016,175,13.0344,11.8589
-S169,Site 169,in_camp,Borno,NG008,Konduga,NG008016,62,13.0533,11.8273
-S170,Site 170,host_community,Borno,NG008,Konduga,NG008016,411,13.0546,11.8878
-S171,Site 171,host_community,Borno,NG008,Konduga,NG008016,76,13.0598,11.9004
-S172,Site 172,host_community,Borno,NG008,Konduga,NG008016,39,13.0634,11.8748
-S173,Site 173,host_community,Borno,NG008,Kukawa,NG008017,40,13.5559,12.7267
-S174,Site 174,in_camp,Borno,NG008,Kukawa,NG008017,704,13.5625,12.965
-S175,Site 175,in_camp,Borno,NG008,Kukawa,NG008017,413,13.6917,13.0833
-S176,Site 176,host_community,Borno,NG008,Kukawa,NG008017,590,13.7613,13.0609
-S177,Site 177,host_community,Borno,NG008,Kukawa,NG008017,72,13.8546,13.0789
-S178,Site 178,host_community,Borno,NG008,Kwaya Kusar,NG008018,40,11.8104,10.3176
-S179,Site 179,host_community,Borno,NG008,Kwaya Kusar,NG008018,53,11.832,10.4878
-S180,Site 180,in_camp,Borno,NG008,Kwaya Kusar,NG008018,43,11.8688,10.489
-S181,Site 181,in_camp,Borno,NG008,Kwaya Kusar,NG008018,29,11.9615,10.5715
-S182,Site 182,host_community,Borno,NG008,Kwaya Kusar,NG008018,47,11.9646,10.5649
-S183,Site 183,host_community,Borno,NG008,Mafa,NG008019,62,13.8658,12.1467
-S184,Site 184,host_community,Borno,NG008,Magumeri,NG008020,31,12.3998,12.1139
-S185,Site 185,in_camp,Borno,NG008,Magumeri,NG008020,515,12.446,12.2698
-S186,Site 186,host_community,Borno,NG008,Magumeri,NG008020,340,12.6785,12.029
-S187,Site 187,in_camp,Borno,NG008,Magumeri,NG008020,244,13.0993,12.2268
-S188,Site 188,in_camp,Borno,NG008,Maiduguri,NG008021,17,13.0913,11.8991
-S189,Site 189,host_community,Borno,NG008,Maiduguri,NG008021,927,13.0926,11.8545
-S190,Site 190,host_community,Borno,NG008,Maiduguri,NG008021,31,13.095,11.871
-S191,Site 191,host_community,Borno,NG008,Maiduguri,NG008021,56,13.0995,11.9012
-S192,Site 192,host_community,Borno,NG008,Maiduguri,NG008021,46,13.1047,11.8155
-S193,Site 193,host_community,Borno,NG008,Maiduguri,NG008021,248,13.1104,11.842
-S194,Site 194,in_camp,Borno,NG008,Maiduguri,NG008021,489,13.1103,11.8225
-S195,Site 195,in_camp,Borno,NG008,Maiduguri,NG008021,199,13.1115,11.8386
-S196,Site 196,host_community,Borno,NG008,Maiduguri,NG008021,68,13.1152,11.8955
-S197,Site 197,in_camp,Borno,NG008,Maiduguri,NG008021,639,13.1181,11.7741
-S198,Site 198,host_community,Borno,NG008,Maiduguri,NG008021,44,13.1198,11.7959
-S199,Site 199,host_community,Borno,NG008,Maiduguri,NG008021,145,13.1208,11.822
-S200,Site 200,host_community,Borno,NG008,Maiduguri,NG008021,893,13.1248,11.9005
-S201,Site 201,host_community,Borno,NG008,Maiduguri,NG008021,102,13.1272,11.908
-S202,Site 202,host_community,Borno,NG008,Maiduguri,NG008021,55,13.1257,11.7999
-S203,Site 203,host_community,Borno,NG008,Maiduguri,NG008021,71,13.1269,11.8766
-S204,Site 204,in_camp,Borno,NG008,Maiduguri,NG008021,159,13.1269,11.8558
-S205,Site 205,host_community,Borno,NG008,Maiduguri,NG008021,48,13.1266,11.8158
-S206,Site 206,host_community,Borno,NG008,Maiduguri,NG008021,204,13.1286,11.8518
-S207,Site 207,in_camp,Borno,NG008,Maiduguri,NG008021,130,13.1298,11.843
-S208,Site 208,host_community,Borno,NG008,Maiduguri,NG008021,346,13.1297,11.8245
-S209,Site 209,host_community,Borno,NG008,Maiduguri,NG008021,257,13.1348,11.8828
-S210,Site 210,host_community,Borno,NG008,Maiduguri,NG008021,645,13.1396,11.8522
-S211,Site 211,host_community,Borno,NG008,Maiduguri,NG008021,553,13.1407,11.8248
-S212,Site 212,in_camp,Borno,NG008,Maiduguri,NG008021,15,13.1434,11.8452
-S213,Site 213,host_community,Borno,NG008,Maiduguri,NG008021,35,13.1445,11.8198
-S214,Site 214,host_community,Borno,NG008,Maiduguri,NG008021,430,13.1478,11.8265
-S215,Site 215,host_community,Borno,NG008,Maiduguri,NG008021,78,13.1487,11.8307
-S216,Site 216,host_community,Borno,NG008,Maiduguri,NG008021,73,13.1493,11.8264
-S217,Site 217,host_community,Borno,NG008,Maiduguri,NG008021,163,13.1495,11.8298
-S218,Site 218,host_community,Borno,NG008,Maiduguri,NG008021,357,13.1504,11.8406
-S219,Site 219,host_community,Borno,NG008,Maiduguri,NG008021,68,13.1504,11.8366
-S220,Site 220,host_community,Borno,NG008,Maiduguri,NG008021,35,13.1571,11.8672
-S221,Site 221,in_camp,Borno,NG008,Maiduguri,NG008021,168,13.1573,11.8422
-S222,Site 222,host_community,Borno,NG008,Maiduguri,NG008021,23,13.1611,11.8662
-S223,Site 223,host_community,Borno,NG008,Maiduguri,NG008021,15,13.1615,11.8214
-S224,Site 224,in_camp,Borno,NG008,Maiduguri,NG008021,91,13.1631,11.8665
-S225,Site 225,host_community,Borno,NG008,Maiduguri,NG008021,74,13.1706,11.8169
-S226,Site 226,host_community,Borno,NG008,Maiduguri,NG008021,351,13.1764,11.8124
-S227,Site 227,host_community,Borno,NG008,Maiduguri,NG008021,167,13.1796,11.8209
-S228,Site 228,host_community,Borno,NG008,Marte,NG008022,363,13.7262,12.2857
-S229,Site 229,in_camp,Borno,NG008,Marte,NG008022,143,13.9104,12.153
-S230,Site 230,host_community,Borno,NG008,Marte,NG008022,30,13.9383,12.2971
-S231,Site 231,in_camp,Borno,NG008,Mobbar,NG008023,81,12.494,13.0114
-S232,Site 232,host_community,Borno,NG008,Mobbar,NG008023,58,12.5136,13.1136
-S233,Site 233,host_community,Borno,NG008,Mobbar,NG008023,155,12.5184,13.1155
-S234,Site 234,in_camp,Borno,NG008,Mobbar,NG008023,64,12.5393,12.7942
-S235,Site 235,host_community,Borno,NG008,Mobbar,NG008023,30,12.5541,13.0309
-S236,Site 236,host_community,Borno,NG008,Mobbar,NG008023,23,12.5919,13.2692
-S237,Site 237,host_community,Borno,NG008,Mobbar,NG008023,174,12.678,13.1222
-S238,Site 238,in_camp,Borno,NG008,Mobbar,NG008023,1583,12.6902,12.9111
-S239,Site 239,in_camp,Borno,NG008,Mobbar,NG008023,189,12.8298,13.2538
-S240,Site 240,host_community,Borno,NG008,Monguno,NG008024,86,13.6163,12.6961
-S241,Site 241,in_camp,Borno,NG008,Monguno,NG008024,29,13.6215,12.67
-S242,Site 242,host_community,Borno,NG008,Monguno,NG008024,31,13.6276,12.7041
-S243,Site 243,in_camp,Borno,NG008,Ngala,NG008025,344,14.1676,12.3883
-S244,Site 244,host_community,Borno,NG008,Ngala,NG008025,280,14.1869,12.1989
-S245,Site 245,in_camp,Borno,NG008,Ngala,NG008025,529,14.211,12.3754
-S246,Site 246,host_community,Borno,NG008,Shani,NG008027,15,11.8109,10.1314
-S247,Site 247,host_community,Borno,NG008,Shani,NG008027,40,12.0006,10.0958
-S248,Site 248,in_camp,Borno,NG008,Shani,NG008027,89,12.0413,10.186
-S249,Site 249,host_community,Borno,NG008,Shani,NG008027,124,12.0677,10.2523
-S250,Site 250,host_community,Borno,NG008,Shani,NG008027,17,12.1439,10.237
-S251,Site 251,in_camp,Kaduna,NG019,Birnin-Gwari,NG019001,271,6.7814,11.0139
-S252,Site 252,host_community,Kaduna,NG019,Birnin-Gwari,NG019001,15,7.0535,11.0583
-S253,Site 253,host_community,Kaduna,NG019,Chikun,NG019002,101,7.4012,10.3875
-S254,Site 254,host_community,Kaduna,NG019,Chikun,NG019002,18,7.539,10.4444
-S255,Site 255,host_community,Kaduna,NG019,Giwa,NG019003,45,7.4293,11.2394
-S256,Site 256,in_camp,Kaduna,NG019,Giwa,NG019003,916,7.6131,11.2726
-S257,Site 257,in_camp,Kaduna,NG019,Igabi,NG019004,135,7.3242,10.6672
-S258,Site 258,host_community,Kaduna,NG019,Igabi,NG019004,15,7.3718,10.5117
-S259,Site 259,in_camp,Kaduna,NG019,Igabi,NG019004,150,7.5151,10.5629
-S260,Site 260,host_community,Kaduna,NG019,Jema'a,NG019007,336,8.2624,9.3742
-S261,Site 261,host_community,Kaduna,NG019,Jema'a,NG019007,68,8.3729,9.3786
-S262,Site 262,host_community,Kaduna,NG019,Kaduna South,NG019010,169,7.3958,10.5213
-S263,Site 263,host_community,Kaduna,NG019,Kaduna South,NG019010,22,7.41,10.4498
-S264,Site 264,in_camp,Kaduna,NG019,Kagarko,NG019011,282,7.4682,9.5397
-S265,Site 265,host_community,Kaduna,NG019,Kagarko,NG019011,1342,7.7602,9.3397
-S266,Site 266,host_community,Kaduna,NG019,Kagarko,NG019011,32,7.8163,9.4491
-S267,Site 267,host_community,Kaduna,NG019,Kajuru,NG019012,27,8.0374,10.2686
-S268,Site 268,host_community,Kaduna,NG019,Kubau,NG019015,116,8.5625,10.8402
-S269,Site 269,host_community,Kaduna,NG019,Lere,NG019017,45,8.6705,10.4588
-S270,Site 270,host_community,Kaduna,NG019,Sanga,NG019020,859,8.2209,9.1828
-S271,Site 271,in_camp,Kaduna,NG019,Soba,NG019021,303,7.8838,10.7922
-S272,Site 272,host_community,Kaduna,NG019,Soba,NG019021,23,7.9629,11.1638
-S273,Site 273,host_community,Kaduna,NG019,Zango-Kataf,NG019022,15,8.1021,10.0101
-S274,Site 274,host_community,Kaduna,NG019,Zango-Kataf,NG019022,18,8.3605,9.7739
-S275,Site 275,host_community,Kaduna,NG019,Zaria,NG019023,18,7.7408,11.0708
-S276,Site 276,host_community,Katsina,NG021,Bakori,NG021001,206,7.3346,11.8167
-S277,Site 277,in_camp,Katsina,NG021,Bakori,NG021001,347,7.3487,11.793
-S278,Site 278,host_community,Katsina,NG021,Bakori,NG021001,330,7.3637,11.724
-S279,Site 279,host_community,Katsina,NG021,Baure,NG021004,113,8.7533,12.8216
-S280,Site 280,host_community,Katsina,NG021,Danja,NG021009,22,7.532,11.4134
-S281,Site 281,in_camp,Katsina,NG021,Daura,NG021010,427,8.2998,13.0298
-S282,Site 282,host_community,Katsina,NG021,Daura,NG021010,42,8.3305,13.006
-S283,Site 283,host_community,Katsina,NG021,Daura,NG021010,34,8.3393,13.0261
-S284,Site 284,host_community,Katsina,NG021,Daura,NG021010,244,8.3488,13.011
-S285,Site 285,host_community,Katsina,NG021,Dutsin-Ma,NG021012,250,7.4814,12.3144
-S286,Site 286,host_community,Katsina,NG021,Ingawa,NG021015,159,8.0517,12.6933
-S287,Site 287,in_camp,Katsina,NG021,Ingawa,NG021015,272,8.1337,12.7356
-S288,Site 288,in_camp,Katsina,NG021,Jibia,NG021016,52,7.6216,13.1323
-S289,Site 289,in_camp,Katsina,NG021,Kafur,NG021017,253,7.6243,11.6582
-S290,Site 290,in_camp,Katsina,NG021,Kafur,NG021017,150,7.7305,11.6489
-S291,Site 291,host_community,Katsina,NG021,Kaita,NG021018,73,7.7629,13.206
-S292,Site 292,in_camp,Katsina,NG021,Kankara,NG021019,187,7.1652,12.0129
-S293,Site 293,in_camp,Katsina,NG021,Kankara,NG021019,96,7.378,12.0978
-S294,Site 294,in_camp,Katsina,NG021,Kankara,NG021019,124,7.4956,11.8473
-S295,Site 295,host_community,Katsina,NG021,Kankia,NG021020,578,7.8163,12.55
-S296,Site 296,host_community,Katsina,NG021,Katsina,NG021021,66,7.5826,12.9904
-S297,Site 297,in_camp,Katsina,NG021,Katsina,NG021021,331,7.6146,13.0338
-S298,Site 298,host_community,Katsina,NG021,Katsina,NG021021,239,7.6428,12.9961
-S299,Site 299,host_community,Katsina,NG021,Kurfi,NG021022,220,7.5223,12.6346
-S300,Site 300,host_community,Katsina,NG021,Malumfashi,NG021025,39,7.6263,11.7651
-S301,Site 301,host_community,Katsina,NG021,Malumfashi,NG021025,1270,7.8072,11.9434
-S302,Site 302,in_camp,Katsina,NG021,Mani,NG021026,84,7.877,12.8766
-S303,Site 303,host_community,Katsina,NG021,Mashi,NG021027,26,7.9661,13.2993
-S304,Site 304,host_community,Katsina,NG021,Matazu,NG021028,403,7.6083,12.2092
-S305,Site 305,host_community,Katsina,NG021,Matazu,NG021028,319,7.7413,12.272
-S306,Site 306,host_community,Katsina,NG021,Rimi,NG021030,65,7.734,12.9268
-S307,Site 307,host_community,Katsina,NG021,Sabuwa,NG021031,413,7.1905,11.2113
-S308,Site 308,in_camp,Katsina,NG021,Safana,NG021032,17,7.2941,12.334
-S309,Site 309,host_community,Katsina,NG021,Safana,NG021032,86,7.3495,12.6331
-S310,Site 310,host_community,Katsina,NG021,Zango,NG021034,574,8.4616,13.0353
-S311,Site 311,in_camp,Kebbi,NG022,Arewa-Dandi,NG022002,88,4.0344,12.7312
-S312,Site 312,host_community,Kebbi,NG022,Arewa-Dandi,NG022002,72,4.0663,12.908
-S313,Site 313,host_community,Kebbi,NG022,Argungu,NG022003,74,4.3647,12.722
-S314,Site 314,in_camp,Kebbi,NG022,Bagudo,NG022005,1769,4.1997,11.4276
-S315,Site 315,host_community,Kebbi,NG022,Birnin Kebbi,NG022006,182,4.1848,12.4472
-S316,Site 316,in_camp,Kebbi,NG022,Birnin Kebbi,NG022006,54,4.264,12.4144
-S317,Site 317,in_camp,Kebbi,NG022,Dandi,NG022008,595,3.7671,11.687
-S318,Site 318,in_camp,Kebbi,NG022,Gwandu,NG022010,524,4.5686,12.4647
-S319,Site 319,host_community,Kebbi,NG022,Suru,NG022018,178,4.114,11.9962
-S320,Site 320,host_community,Kebbi,NG022,Wasagu/Danko,NG022019,58,5.4978,11.363
-S321,Site 321,host_community,Kebbi,NG022,Wasagu/Danko,NG022019,579,5.7555,11.3544
-S322,Site 322,host_community,Kebbi,NG022,Yauri,NG022020,155,4.7482,10.8293
-S323,Site 323,in_camp,Kebbi,NG022,Yauri,NG022020,216,4.784,10.847
-S324,Site 324,in_camp,Kebbi,NG022,Zuru,NG022021,115,5.2144,11.3134
-S325,Site 325,host_community,Kebbi,NG022,Zuru,NG022021,284,5.414,11.474
-S326,Site 326,host_community,Nasarawa,NG026,Awe,NG026002,62,9.1531,8.3682
-S327,Site 327,host_community,Nasarawa,NG026,Awe,NG026002,95,9.1616,8.263
-S328,Site 328,in_camp,Nasarawa,NG026,Karu,NG026004,1048,7.6016,9.0327
-S329,Site 329,host_community,Nasarawa,NG026,Karu,NG026004,150,7.6029,8.9036
-S330,Site 330,in_camp,Nasarawa,NG026,Karu,NG026004,124,7.645,8.9768
-S331,Site 331,in_camp,Nasarawa,NG026,Karu,NG026004,94,7.6758,9.0303
-S332,Site 332,host_community,Nasarawa,NG026,Karu,NG026004,18,7.6833,8.9469
-S333,Site 333,host_community,Nasarawa,NG026,Karu,NG026004,195,7.6866,9.0384
-S334,Site 334,in_camp,Nasarawa,NG026,Karu,NG026004,3155,7.7227,9.2815
-S335,Site 335,in_camp,Nasarawa,NG026,Karu,NG026004,1403,7.7855,8.8138
-S336,Site 336,host_community,Nasarawa,NG026,Kokona,NG026007,87,7.891,8.9387
-S337,Site 337,host_community,Nasarawa,NG026,Kokona,NG026007,47,7.9826,8.8375
-S338,Site 338,in_camp,Nasarawa,NG026,Lafia,NG026008,1266,8.5108,8.5224
-S339,Site 339,in_camp,Nasarawa,NG026,Lafia,NG026008,105,8.5225,8.492
-S340,Site 340,in_camp,Nasarawa,NG026,Nasarawa,NG026009,155,7.4932,8.0562
-S341,Site 341,in_camp,Nasarawa,NG026,Nasarawa,NG026009,115,7.6921,8.4918
-S342,Site 342,host_community,Nasarawa,NG026,Nasarawa-Eggon,NG026010,15,8.425,8.682
-S343,Site 343,in_camp,Nasarawa,NG026,Toto,NG026012,56,7.2526,8.2624
-S344,Site 344,in_camp,Nasarawa,NG026,Toto,NG026012,243,7.4017,8.5003
-S345,Site 345,in_camp,Nasarawa,NG026,Toto,NG026012,333,7.4704,8.5952
-S346,Site 346,host_community,Plateau,NG032,Barikin Ladi,NG032001,21,8.9733,9.6089
-S347,Site 347,host_community,Plateau,NG032,Bassa,NG032002,15,8.7641,10.229
-S348,Site 348,in_camp,Plateau,NG032,Bokkos,NG032003,54,8.8223,9.2083
-S349,Site 349,host_community,Plateau,NG032,Jos East,NG032004,358,9.1276,9.7768
-S350,Site 350,host_community,Plateau,NG032,Jos North,NG032005,227,8.894,9.9343
-S351,Site 351,host_community,Plateau,NG032,Jos North,NG032005,56,8.9153,9.9411
-S352,Site 352,in_camp,Plateau,NG032,Jos South,NG032006,347,8.8359,9.8474
-S353,Site 353,in_camp,Plateau,NG032,Jos South,NG032006,69,8.8591,9.7067
-S354,Site 354,host_community,Plateau,NG032,Kanam,NG032007,178,9.9254,9.5377
-S355,Site 355,host_community,Plateau,NG032,Kanam,NG032007,99,9.9407,9.405
-S356,Site 356,host_community,Plateau,NG032,Kanke,NG032008,457,9.5515,9.3691
-S357,Site 357,in_camp,Plateau,NG032,Langtang North,NG032009,439,9.7863,9.1651
-S358,Site 358,host_community,Plateau,NG032,Langtang North,NG032009,106,9.7902,9.1547
-S359,Site 359,host_community,Plateau,NG032,Langtang South,NG032010,136,9.7628,8.5523
-S360,Site 360,host_community,Plateau,NG032,Mangu,NG032011,56,9.1723,9.4529
-S361,Site 361,host_community,Plateau,NG032,Pankshin,NG032013,625,9.3407,9.5211
-S362,Site 362,in_camp,Plateau,NG032,Pankshin,NG032013,127,9.3957,9.3405
-S363,Site 363,host_community,Plateau,NG032,Pankshin,NG032013,84,9.4199,9.2913
-S364,Site 364,in_camp,Plateau,NG032,Pankshin,NG032013,291,9.4885,9.1147
-S365,Site 365,host_community,Plateau,NG032,Shendam,NG032016,15,9.434,8.4946
-S366,Site 366,host_community,Plateau,NG032,Shendam,NG032016,87,9.4381,8.4915
-S367,Site 367,host_community,Plateau,NG032,Shendam,NG032016,221,9.5263,8.6223
-S368,Site 368,host_community,Plateau,NG032,Wase,NG032017,112,9.9485,9.1174
-S369,Site 369,host_community,Plateau,NG032,Wase,NG032017,384,10.0685,8.8262
-S370,Site 370,host_community,Plateau,NG032,Wase,NG032017,56,10.2315,9.3104
-S371,Site 371,in_camp,Sokoto,NG034,Binji,NG034001,165,4.793,13.1189
-S372,Site 372,host_community,Sokoto,NG034,Bodinga,NG034002,142,5.2614,12.7652
-S373,Site 373,host_community,Sokoto,NG034,Dange-Shuni,NG034003,32,5.2748,13.0069
-S374,Site 374,host_community,Sokoto,NG034,Gada,NG034004,133,5.6343,13.735900000000001
-S375,Site 375,in_camp,Sokoto,NG034,Gada,NG034004,91,5.638,13.7559
-S376,Site 376,host_community,Sokoto,NG034,Gwadabawa,NG034005,15,5.2629,13.3675
-S377,Site 377,in_camp,Sokoto,NG034,Illela,NG034008,543,5.293,13.6798
-S378,Site 378,in_camp,Sokoto,NG034,Kebbe,NG034010,527,4.4767,11.6789
-S379,Site 379,host_community,Sokoto,NG034,Kebbe,NG034010,209,4.6726,12.0217
-S380,Site 380,in_camp,Sokoto,NG034,Kebbe,NG034010,42,4.8239,12.1197
-S381,Site 381,host_community,Sokoto,NG034,Kebbe,NG034010,67,4.914,12.1445
-S382,Site 382,in_camp,Sokoto,NG034,Kware,NG034011,47,5.2523,13.2057
-S383,Site 383,host_community,Sokoto,NG034,Kware,NG034011,1133,5.3031,13.2193
-S384,Site 384,host_community,Sokoto,NG034,Shagari,NG034014,69,4.9354,12.4971
-S385,Site 385,host_community,Sokoto,NG034,Shagari,NG034014,147,5.1881,12.6595
-S386,Site 386,host_community,Sokoto,NG034,Silame,NG034015,43,4.9545,13.0153
-S387,Site 387,host_community,Sokoto,NG034,Sokoto South,NG034017,116,5.2306,13.0331
-S388,Site 388,host_community,Sokoto,NG034,Sokoto South,NG034017,1063,5.2329,13.0431
-S389,Site 389,in_camp,Sokoto,NG034,Sokoto South,NG034017,68,5.2571,13.0555
-S390,Site 390,host_community,Sokoto,NG034,Tambuwal,NG034018,15,4.9979,12.4083
-S391,Site 391,host_community,Sokoto,NG034,Tangaza,NG034019,1388,4.866,13.4977
-S392,Site 392,in_camp,Sokoto,NG034,Tangaza,NG034019,309,5.1191,13.7071
-S393,Site 393,host_community,Sokoto,NG034,Wamako,NG034021,180,5.1848,13.0498
-S394,Site 394,host_community,Sokoto,NG034,Wurno,NG034022,68,5.459,13.3141
-S395,Site 395,in_camp,Sokoto,NG034,Yabo,NG034023,21,5.0258,12.778
-S396,Site 396,host_community,Yobe,NG036,Bade,NG036001,94,11.0265,12.8822
-S397,Site 397,host_community,Yobe,NG036,Bade,NG036001,140,11.049,12.8826
-S398,Site 398,host_community,Yobe,NG036,Bade,NG036001,167,11.0736,12.5529
-S399,Site 399,host_community,Yobe,NG036,Bursari,NG036002,604,11.4874,12.4985
-S400,Site 400,in_camp,Yobe,NG036,Bursari,NG036002,18,11.5974,12.7443
-S401,Site 401,in_camp,Yobe,NG036,Damaturu,NG036003,1226,11.73,11.9342
-S402,Site 402,in_camp,Yobe,NG036,Damaturu,NG036003,62,11.9231,11.7108
-S403,Site 403,in_camp,Yobe,NG036,Damaturu,NG036003,1171,11.9643,11.7778
-S404,Site 404,host_community,Yobe,NG036,Damaturu,NG036003,165,11.9773,11.7527
-S405,Site 405,host_community,Yobe,NG036,Damaturu,NG036003,89,11.9988,11.7189
-S406,Site 406,host_community,Yobe,NG036,Fika,NG036004,24,10.9501,11.3406
-S407,Site 407,host_community,Yobe,NG036,Fika,NG036004,90,11.1857,11.5756
-S408,Site 408,host_community,Yobe,NG036,Fika,NG036004,387,11.2332,11.2819
-S409,Site 409,in_camp,Yobe,NG036,Fika,NG036004,109,11.4772,11.1356
-S410,Site 410,host_community,Yobe,NG036,Fune,NG036005,24,11.1225,12.0589
-S411,Site 411,in_camp,Yobe,NG036,Fune,NG036005,48,11.2246,12.3356
-S412,Site 412,host_community,Yobe,NG036,Fune,NG036005,31,11.3144,11.6663
-S413,Site 413,in_camp,Yobe,NG036,Fune,NG036005,164,11.3287,12.2662
-S414,Site 414,host_community,Yobe,NG036,Fune,NG036005,29,11.33,11.6855
-S415,Site 415,host_community,Yobe,NG036,Geidam,NG036006,195,11.9102,12.9045
-S416,Site 416,host_community,Yobe,NG036,Geidam,NG036006,309,11.933,12.8873
-S417,Site 417,host_community,Yobe,NG036,Geidam,NG036006,418,11.9485,12.8815
-S418,Site 418,host_community,Yobe,NG036,Geidam,NG036006,191,11.9689,12.5476
-S419,Site 419,in_camp,Yobe,NG036,Geidam,NG036006,120,12.3296,12.9021
-S420,Site 420,host_community,Yobe,NG036,Gujba,NG036007,27,11.9091,11.4663
-S421,Site 421,host_community,Yobe,NG036,Gujba,NG036007,19,11.9355,11.127
-S422,Site 422,host_community,Yobe,NG036,Gujba,NG036007,192,12.0328,11.0917
-S423,Site 423,host_community,Yobe,NG036,Gujba,NG036007,15,12.3115,11.5881
-S424,Site 424,in_camp,Yobe,NG036,Gulani,NG036008,84,11.6541,10.9454
-S425,Site 425,host_community,Yobe,NG036,Jakusko,NG036009,228,10.7261,12.5725
-S426,Site 426,in_camp,Yobe,NG036,Jakusko,NG036009,93,10.7854,12.3874
-S427,Site 427,in_camp,Yobe,NG036,Jakusko,NG036009,862,10.8059,12.3263
-S428,Site 428,host_community,Yobe,NG036,Jakusko,NG036009,45,10.8362,12.3507
-S429,Site 429,in_camp,Yobe,NG036,Jakusko,NG036009,31,10.8471,12.2599
-S430,Site 430,in_camp,Yobe,NG036,Jakusko,NG036009,104,10.8677,12.2121
-S431,Site 431,in_camp,Yobe,NG036,Karasuwa,NG036010,145,10.5408,13.0002
-S432,Site 432,host_community,Yobe,NG036,Karasuwa,NG036010,141,10.5772,12.8299
-S433,Site 433,host_community,Yobe,NG036,Karasuwa,NG036010,77,10.9985,12.8757
-S434,Site 434,in_camp,Yobe,NG036,Machina,NG036011,142,9.7898,12.8308
-S435,Site 435,host_community,Yobe,NG036,Machina,NG036011,29,10.1051,13.126
-S436,Site 436,host_community,Yobe,NG036,Nangere,NG036012,34,10.8538,11.8496
-S437,Site 437,host_community,Yobe,NG036,Nangere,NG036012,74,10.9,11.9218
-S438,Site 438,host_community,Yobe,NG036,Nangere,NG036012,179,10.9194,11.7626
-S439,Site 439,in_camp,Yobe,NG036,Nangere,NG036012,205,10.9409,11.6485
-S440,Site 440,host_community,Yobe,NG036,Nangere,NG036012,365,10.9548,11.7568
-S441,Site 441,host_community,Yobe,NG036,Nguru,NG036013,23,10.4603,12.8529
-S442,Site 442,host_community,Yobe,NG036,Potiskum,NG036014,15,11.0606,11.7172
-S443,Site 443,host_community,Yobe,NG036,Potiskum,NG036014,375,11.072,11.7308
-S444,Site 444,host_community,Yobe,NG036,Potiskum,NG036014,20,11.095,11.7335
-S445,Site 445,host_community,Yobe,NG036,Tarmua,NG036015,53,11.726,12.1295
-S446,Site 446,host_community,Yobe,NG036,Tarmua,NG036015,22,11.7736,12.1658
-S447,Site 447,in_camp,Yobe,NG036,Yunusari,NG036016,71,11.6758,13.0217
-S448,Site 448,host_community,Yobe,NG036,Yunusari,NG036016,453,11.7337,12.9187
-S449,Site 449,host_community,Yobe,NG036,Yunusari,NG036016,136,11.7859,12.9761
-S450,Site 450,host_community,Yobe,NG036,Yunusari,NG036016,209,11.8149,13.1274
-S451,Site 451,in_camp,Yobe,NG036,Yunusari,NG036016,113,11.9997,13.0362
-S452,Site 452,host_community,Yobe,NG036,Yusufari,NG036017,39,10.9519,13.1847
-S453,Site 453,in_camp,Yobe,NG036,Yusufari,NG036017,88,11.0015,12.9775
-S454,Site 454,in_camp,Yobe,NG036,Yusufari,NG036017,541,11.2026,13.0706
-S455,Site 455,host_community,Yobe,NG036,Yusufari,NG036017,118,11.2802,13.0938
-S456,Site 456,host_community,Zamfara,NG037,Anka,NG037001,71,5.7873,12.2679
-S457,Site 457,host_community,Zamfara,NG037,Anka,NG037001,167,5.8931,11.9127
-S458,Site 458,host_community,Zamfara,NG037,Bakura,NG037002,119,6.0011,12.5719
-S459,Site 459,host_community,Zamfara,NG037,Bakura,NG037002,104,6.0638,12.7028
-S460,Site 460,host_community,Zamfara,NG037,Birnin Magaji,NG037003,56,6.862,12.5701
-S461,Site 461,in_camp,Zamfara,NG037,Bukkuyum,NG037004,111,5.3557,11.9832
-S462,Site 462,host_community,Zamfara,NG037,Bukkuyum,NG037004,60,5.5129,12.0709
-S463,Site 463,host_community,Zamfara,NG037,Bukkuyum,NG037004,15,5.5659,11.7842
-S464,Site 464,host_community,Zamfara,NG037,Bungudu,NG037005,134,6.4694,11.6833
-S465,Site 465,host_community,Zamfara,NG037,Bungudu,NG037005,17,6.5922,12.2806
-S466,Site 466,host_community,Zamfara,NG037,Bungudu,NG037005,17,6.7421,12.3107
-S467,Site 467,host_community,Zamfara,NG037,Bungudu,NG037005,468,6.7449,12.1982
-S468,Site 468,host_community,Zamfara,NG037,Bungudu,NG037005,303,6.813,12.2465
-S469,Site 469,in_camp,Zamfara,NG037,Gummi,NG037006,112,5.0761,12.2668
-S470,Site 470,host_community,Zamfara,NG037,Gusau,NG037007,21,6.6359,11.6831
-S471,Site 471,host_community,Zamfara,NG037,Gusau,NG037007,105,6.6573,12.1942
-S472,Site 472,host_community,Zamfara,NG037,Gusau,NG037007,64,6.6702,12.1965
-S473,Site 473,in_camp,Zamfara,NG037,Gusau,NG037007,25,6.6811,12.1739
-S474,Site 474,host_community,Zamfara,NG037,Gusau,NG037007,53,6.7075,12.1515
-S475,Site 475,in_camp,Zamfara,NG037,Gusau,NG037007,317,6.7391,12.1406
-S476,Site 476,in_camp,Zamfara,NG037,Kaura Namoda,NG037008,185,6.5439,12.5717
-S477,Site 477,host_community,Zamfara,NG037,Kaura Namoda,NG037008,15,6.5544,12.575
-S478,Site 478,host_community,Zamfara,NG037,Kaura Namoda,NG037008,58,6.6082,12.4524
-S479,Site 479,in_camp,Zamfara,NG037,Kaura Namoda,NG037008,146,6.6101,12.582
-S480,Site 480,host_community,Zamfara,NG037,Kaura Namoda,NG037008,33,6.6381,12.6059
-S481,Site 481,in_camp,Zamfara,NG037,Maru,NG037010,137,6.37,11.7685
-S482,Site 482,host_community,Zamfara,NG037,Maru,NG037010,275,6.4321,11.5463
-S483,Site 483,host_community,Zamfara,NG037,Shinkafi,NG037011,81,6.4148,13.1226
-S484,Site 484,in_camp,Zamfara,NG037,Talata Mafara,NG037012,1204,6.0651,12.596
-S485,Site 485,in_camp,Zamfara,NG037,Talata Mafara,NG037012,381,6.0818,12.5599
-S486,Site 486,in_camp,Zamfara,NG037,Talata Mafara,NG037012,367,6.0826,12.5845
-S487,Site 487,host_community,Zamfara,NG037,Tsafe,NG037013,213,6.8385,11.7538
-S488,Site 488,host_community,Zamfara,NG037,Tsafe,NG037013,895,6.943,11.9354
-S489,Site 489,in_camp,Zamfara,NG037,Zurmi,NG037014,93,6.782,12.7814
-S490,Site 490,in_camp,Zamfara,NG037,Zurmi,NG037014,70,6.8285,12.6861
+S001,Site 001,host_community,Adamawa,NGA.002,Demsa,NGA.002.001,86,12.2566,9.6266
+S002,Site 002,in_camp,Adamawa,NGA.002,Fufore,NGA.002.002,62,12.2221,9.1508
+S003,Site 003,host_community,Adamawa,NGA.002,Fufore,NGA.002.002,105,12.2901,9.0207
+S004,Site 004,host_community,Adamawa,NGA.002,Fufore,NGA.002.002,15,12.6411,8.9802
+S005,Site 005,host_community,Adamawa,NGA.002,Fufore,NGA.002.002,15,12.8016,9.001
+S006,Site 006,in_camp,Adamawa,NGA.002,Fufore,NGA.002.002,85,12.9022,9.2342
+S007,Site 007,in_camp,Adamawa,NGA.002,Ganye,NGA.002.003,18,11.9404,8.5235
+S008,Site 008,host_community,Adamawa,NGA.002,Ganye,NGA.002.003,351,12.0595,8.4621
+S009,Site 009,host_community,Adamawa,NGA.002,Ganye,NGA.002.003,126,12.1138,8.4878
+S010,Site 010,host_community,Adamawa,NGA.002,Gombi,NGA.002.004,222,12.2518,10.1309
+S011,Site 011,host_community,Adamawa,NGA.002,Gombi,NGA.002.004,244,12.3243,10.2366
+S012,Site 012,in_camp,Adamawa,NGA.002,Gombi,NGA.002.004,149,12.3968,10.2369
+S013,Site 013,host_community,Adamawa,NGA.002,Gombi,NGA.002.004,136,12.4871,10.0951
+S014,Site 014,in_camp,Adamawa,NGA.002,Gombi,NGA.002.004,67,12.7417,10.1497
+S015,Site 015,host_community,Adamawa,NGA.002,Girei,NGA.002.005,40,12.5038,9.3267
+S016,Site 016,host_community,Adamawa,NGA.002,Girei,NGA.002.005,80,12.5972,9.4847
+S017,Site 017,host_community,Adamawa,NGA.002,Guyuk,NGA.002.006,194,11.9355,9.9294
+S018,Site 018,host_community,Adamawa,NGA.002,Guyuk,NGA.002.006,15,11.9492,9.7245
+S019,Site 019,in_camp,Adamawa,NGA.002,Guyuk,NGA.002.006,774,11.9624,9.9016
+S020,Site 020,in_camp,Adamawa,NGA.002,Hong,NGA.002.007,116,12.7567,10.4294
+S021,Site 021,host_community,Adamawa,NGA.002,Hong,NGA.002.007,36,12.8708,10.4892
+S022,Site 022,host_community,Adamawa,NGA.002,Jada,NGA.002.008,71,12.6022,8.6455
+S023,Site 023,host_community,Adamawa,NGA.002,Madagali,NGA.002.010,62,13.3779,10.896
+S024,Site 024,host_community,Adamawa,NGA.002,Madagali,NGA.002.010,196,13.5692,10.8879
+S025,Site 025,host_community,Adamawa,NGA.002,Maiha,NGA.002.011,82,13.2462,9.7643
+S026,Site 026,host_community,Adamawa,NGA.002,Maiha,NGA.002.011,118,13.2517,10.0672
+S027,Site 027,in_camp,Adamawa,NGA.002,Maiha,NGA.002.011,303,13.2621,10.0647
+S028,Site 028,in_camp,Adamawa,NGA.002,Michika,NGA.002.013,129,13.3354,10.5235
+S029,Site 029,in_camp,Adamawa,NGA.002,Michika,NGA.002.013,191,13.3555,10.6665
+S030,Site 030,host_community,Adamawa,NGA.002,Michika,NGA.002.013,206,13.3603,10.5548
+S031,Site 031,host_community,Adamawa,NGA.002,Michika,NGA.002.013,151,13.3722,10.6222
+S032,Site 032,host_community,Adamawa,NGA.002,Michika,NGA.002.013,109,13.3948,10.6476
+S033,Site 033,host_community,Adamawa,NGA.002,Mubi North,NGA.002.014,180,13.231,10.3067
+S034,Site 034,in_camp,Adamawa,NGA.002,Mubi North,NGA.002.014,137,13.2732,10.2935
+S035,Site 035,host_community,Adamawa,NGA.002,Mubi North,NGA.002.014,19,13.2859,10.2943
+S036,Site 036,host_community,Adamawa,NGA.002,Mubi South,NGA.002.015,29,13.2341,10.2644
+S037,Site 037,host_community,Adamawa,NGA.002,Mubi South,NGA.002.015,52,13.2523,10.2675
+S038,Site 038,in_camp,Adamawa,NGA.002,Mubi South,NGA.002.015,89,13.2927,10.1719
+S039,Site 039,in_camp,Adamawa,NGA.002,Mubi South,NGA.002.015,94,13.3714,10.2054
+S040,Site 040,host_community,Adamawa,NGA.002,Numan,NGA.002.016,464,12.0282,9.4491
+S041,Site 041,host_community,Adamawa,NGA.002,Numan,NGA.002.016,107,12.0382,9.4597
+S042,Site 042,host_community,Adamawa,NGA.002,Numan,NGA.002.016,170,12.0391,9.4479
+S043,Site 043,in_camp,Adamawa,NGA.002,Shelleng,NGA.002.017,16,12.013,9.8679
+S044,Site 044,host_community,Adamawa,NGA.002,Shelleng,NGA.002.017,89,12.0255,9.8776
+S045,Site 045,in_camp,Adamawa,NGA.002,Shelleng,NGA.002.017,195,12.0279,9.8751
+S046,Site 046,host_community,Adamawa,NGA.002,Shelleng,NGA.002.017,39,12.0301,9.8569
+S047,Site 047,host_community,Adamawa,NGA.002,Shelleng,NGA.002.017,268,12.172,9.8918
+S048,Site 048,host_community,Adamawa,NGA.002,Song,NGA.002.018,15,12.3583,9.8174
+S049,Site 049,host_community,Adamawa,NGA.002,Song,NGA.002.018,19,12.3935,9.7145
+S050,Site 050,host_community,Adamawa,NGA.002,Song,NGA.002.018,387,12.7798,10.0966
+S051,Site 051,in_camp,Adamawa,NGA.002,Yola North,NGA.002.020,572,12.4065,9.2813
+S052,Site 052,in_camp,Adamawa,NGA.002,Yola North,NGA.002.020,129,12.4176,9.2871
+S053,Site 053,host_community,Adamawa,NGA.002,Yola North,NGA.002.020,65,12.4215,9.2807
+S054,Site 054,in_camp,Adamawa,NGA.002,Yola North,NGA.002.020,160,12.4381,9.289
+S055,Site 055,host_community,Adamawa,NGA.002,Yola South,NGA.002.021,26,12.178,9.2549
+S056,Site 056,in_camp,Adamawa,NGA.002,Yola South,NGA.002.021,450,12.2974,9.3094
+S057,Site 057,host_community,Adamawa,NGA.002,Yola South,NGA.002.021,96,12.3096,9.2646
+S058,Site 058,host_community,Adamawa,NGA.002,Yola South,NGA.002.021,204,12.3879,9.3055
+S059,Site 059,host_community,Adamawa,NGA.002,Yola South,NGA.002.021,58,12.3983,9.2698
+S060,Site 060,host_community,Adamawa,NGA.002,Yola South,NGA.002.021,267,12.4988,9.2241
+S061,Site 061,in_camp,Benue,NGA.007,Buruku,NGA.007.004,19,9.2522,7.4249
+S062,Site 062,host_community,Benue,NGA.007,Buruku,NGA.007.004,24,9.258,7.1892
+S063,Site 063,host_community,Benue,NGA.007,Buruku,NGA.007.004,30,9.2618,7.3852
+S064,Site 064,in_camp,Benue,NGA.007,Gboko,NGA.007.005,321,8.9433,7.3145
+S065,Site 065,host_community,Benue,NGA.007,Gboko,NGA.007.005,58,8.9486,7.4712
+S066,Site 066,host_community,Benue,NGA.007,Gboko,NGA.007.005,54,8.985,7.289
+S067,Site 067,host_community,Benue,NGA.007,Gboko,NGA.007.005,81,9.0058,7.3316
+S068,Site 068,host_community,Benue,NGA.007,Gboko,NGA.007.005,595,9.0099,7.3218
+S069,Site 069,in_camp,Benue,NGA.007,Guma,NGA.007.006,1013,8.5449,7.9868
+S070,Site 070,host_community,Benue,NGA.007,Gwer East,NGA.007.007,133,8.3652,7.3574
+S071,Site 071,in_camp,Benue,NGA.007,Katsina-Ala,NGA.007.009,995,9.5736,7.2545
+S072,Site 072,host_community,Benue,NGA.007,Katsina-Ala,NGA.007.009,29,9.7277,7.4767
+S073,Site 073,host_community,Benue,NGA.007,Konshisha,NGA.007.010,35,8.5116,7.2215
+S074,Site 074,host_community,Benue,NGA.007,Konshisha,NGA.007.010,44,8.5651,7.0906
+S075,Site 075,in_camp,Benue,NGA.007,Kwande,NGA.007.011,111,9.2245,6.8857
+S076,Site 076,host_community,Benue,NGA.007,Kwande,NGA.007.011,26,9.2484,6.766
+S077,Site 077,host_community,Benue,NGA.007,Kwande,NGA.007.011,43,9.3874,6.6629
+S078,Site 078,host_community,Benue,NGA.007,Logo,NGA.007.012,54,9.2319,7.8108
+S079,Site 079,in_camp,Benue,NGA.007,Logo,NGA.007.012,577,9.2445,7.7218
+S080,Site 080,host_community,Benue,NGA.007,Makurdi,NGA.007.013,485,8.5023,7.6867
+S081,Site 081,in_camp,Benue,NGA.007,Makurdi,NGA.007.013,486,8.5059,7.7188
+S082,Site 082,host_community,Benue,NGA.007,Makurdi,NGA.007.013,685,8.52,7.6826
+S083,Site 083,in_camp,Benue,NGA.007,Makurdi,NGA.007.013,192,8.5568,7.6908
+S084,Site 084,in_camp,Benue,NGA.007,Makurdi,NGA.007.013,105,8.6089,7.686
+S085,Site 085,in_camp,Benue,NGA.007,Oturkpo,NGA.007.019,32,7.9984,7.3658
+S086,Site 086,host_community,Benue,NGA.007,Oturkpo,NGA.007.019,363,8.118,7.2442
+S087,Site 087,host_community,Benue,NGA.007,Oturkpo,NGA.007.019,50,8.2703,7.1526
+S088,Site 088,in_camp,Benue,NGA.007,Tarka,NGA.007.020,26,8.8185,7.5346
+S089,Site 089,in_camp,Benue,NGA.007,Tarka,NGA.007.020,101,8.8242,7.6806
+S090,Site 090,host_community,Benue,NGA.007,Ukum,NGA.007.021,159,9.594,7.6127
+S091,Site 091,in_camp,Benue,NGA.007,Ukum,NGA.007.021,367,9.8012,7.483
+S092,Site 092,host_community,Benue,NGA.007,Ukum,NGA.007.021,30,9.8867,7.6524
+S093,Site 093,in_camp,Benue,NGA.007,Ushongo,NGA.007.022,190,8.9696,7.225
+S094,Site 094,in_camp,Benue,NGA.007,Ushongo,NGA.007.022,689,9.1986,6.9718
+S095,Site 095,host_community,Benue,NGA.007,Ushongo,NGA.007.022,122,9.3767,6.9243
+S096,Site 096,in_camp,Benue,NGA.007,Vandeikya,NGA.007.023,661,8.9944,6.8803
+S097,Site 097,host_community,Benue,NGA.007,Vandeikya,NGA.007.023,30,9.0277,7.0236
+S098,Site 098,in_camp,Benue,NGA.007,Vandeikya,NGA.007.023,364,9.0325,6.9868
+S099,Site 099,host_community,Benue,NGA.007,Vandeikya,NGA.007.023,230,9.0783,6.8176
+S100,Site 100,host_community,Benue,NGA.007,Vandeikya,NGA.007.023,25,9.089,6.7984
+S101,Site 101,host_community,Borno,NGA.008,Abadam,NGA.008.001,27,13.344,13.6865
+S102,Site 102,in_camp,Borno,NGA.008,Askira/Uba,NGA.008.002,142,13.1153,10.533
+S103,Site 103,in_camp,Borno,NGA.008,Askira/Uba,NGA.008.002,1176,13.119,10.5401
+S104,Site 104,host_community,Borno,NGA.008,Askira/Uba,NGA.008.002,384,13.2785,10.6679
+S105,Site 105,host_community,Borno,NGA.008,Bama,NGA.008.003,73,13.7097,11.4946
+S106,Site 106,host_community,Borno,NGA.008,Bama,NGA.008.003,68,13.7184,11.5218
+S107,Site 107,host_community,Borno,NGA.008,Bama,NGA.008.003,15,13.7613,11.4533
+S108,Site 108,host_community,Borno,NGA.008,Bama,NGA.008.003,298,13.9196,11.4563
+S109,Site 109,host_community,Borno,NGA.008,Bama,NGA.008.003,66,14.1451,11.3618
+S110,Site 110,host_community,Borno,NGA.008,Bama,NGA.008.003,92,14.2071,11.4461
+S111,Site 111,host_community,Borno,NGA.008,Bayo,NGA.008.004,31,11.608,10.3422
+S112,Site 112,host_community,Borno,NGA.008,Bayo,NGA.008.004,62,11.7757,10.5866
+S113,Site 113,host_community,Borno,NGA.008,Biu,NGA.008.005,1631,11.9524,10.7135
+S114,Site 114,host_community,Borno,NGA.008,Biu,NGA.008.005,111,12.029,10.6578
+S115,Site 115,host_community,Borno,NGA.008,Biu,NGA.008.005,340,12.1234,10.6208
+S116,Site 116,host_community,Borno,NGA.008,Biu,NGA.008.005,248,12.1395,10.699
+S117,Site 117,host_community,Borno,NGA.008,Biu,NGA.008.005,15,12.1842,10.6121
+S118,Site 118,host_community,Borno,NGA.008,Biu,NGA.008.005,430,12.1929,10.6316
+S119,Site 119,in_camp,Borno,NGA.008,Biu,NGA.008.005,72,12.195,10.6174
+S120,Site 120,host_community,Borno,NGA.008,Biu,NGA.008.005,53,12.195,10.6082
+S121,Site 121,in_camp,Borno,NGA.008,Biu,NGA.008.005,175,12.198,10.6032
+S122,Site 122,host_community,Borno,NGA.008,Chibok,NGA.008.006,44,12.8541,10.8777
+S123,Site 123,host_community,Borno,NGA.008,Chibok,NGA.008.006,45,12.8575,10.8984
+S124,Site 124,in_camp,Borno,NGA.008,Dikwa,NGA.008.008,134,13.8634,11.7438
+S125,Site 125,host_community,Borno,NGA.008,Dikwa,NGA.008.008,174,14.0655,12.0052
+S126,Site 126,host_community,Borno,NGA.008,Dikwa,NGA.008.008,181,14.1824,11.9803
+S127,Site 127,in_camp,Borno,NGA.008,Gubio,NGA.008.009,35,12.5062,12.595
+S128,Site 128,in_camp,Borno,NGA.008,Gubio,NGA.008.009,46,12.6084,12.6399
+S129,Site 129,host_community,Borno,NGA.008,Gubio,NGA.008.009,76,12.6592,12.7784
+S130,Site 130,host_community,Borno,NGA.008,Gubio,NGA.008.009,71,12.6714,12.694
+S131,Site 131,host_community,Borno,NGA.008,Gubio,NGA.008.009,1189,12.6917,12.7496
+S132,Site 132,host_community,Borno,NGA.008,Gubio,NGA.008.009,102,12.7645,12.4919
+S133,Site 133,host_community,Borno,NGA.008,Gubio,NGA.008.009,17,12.8294,12.9895
+S134,Site 134,in_camp,Borno,NGA.008,Guzamala,NGA.008.010,841,12.9784,12.8848
+S135,Site 135,in_camp,Borno,NGA.008,Guzamala,NGA.008.010,448,13.151,12.8472
+S136,Site 136,host_community,Borno,NGA.008,Guzamala,NGA.008.010,16,13.2246,12.8599
+S137,Site 137,host_community,Borno,NGA.008,Guzamala,NGA.008.010,56,13.2283,12.8976
+S138,Site 138,host_community,Borno,NGA.008,Guzamala,NGA.008.010,869,13.2521,12.7991
+S139,Site 139,in_camp,Borno,NGA.008,Guzamala,NGA.008.010,227,13.4677,12.6169
+S140,Site 140,host_community,Borno,NGA.008,Gwoza,NGA.008.011,156,13.354,11.0947
+S141,Site 141,in_camp,Borno,NGA.008,Gwoza,NGA.008.011,511,13.6933,11.0617
+S142,Site 142,in_camp,Borno,NGA.008,Gwoza,NGA.008.011,190,13.7481,11.0329
+S143,Site 143,in_camp,Borno,NGA.008,Gwoza,NGA.008.011,88,13.7663,11.1269
+S144,Site 144,host_community,Borno,NGA.008,Gwoza,NGA.008.011,15,13.8768,11.2441
+S145,Site 145,in_camp,Borno,NGA.008,Hawul,NGA.008.012,158,12.0504,10.3114
+S146,Site 146,host_community,Borno,NGA.008,Hawul,NGA.008.012,189,12.0599,10.5472
+S147,Site 147,in_camp,Borno,NGA.008,Hawul,NGA.008.012,413,12.0691,10.3905
+S148,Site 148,host_community,Borno,NGA.008,Hawul,NGA.008.012,172,12.1089,10.2915
+S149,Site 149,host_community,Borno,NGA.008,Hawul,NGA.008.012,239,12.179,10.4346
+S150,Site 150,in_camp,Borno,NGA.008,Hawul,NGA.008.012,468,12.3438,10.5184
+S151,Site 151,in_camp,Borno,NGA.008,Jere,NGA.008.013,640,13.0729,11.8128
+S152,Site 152,host_community,Borno,NGA.008,Jere,NGA.008.013,1150,13.0772,11.823
+S153,Site 153,host_community,Borno,NGA.008,Jere,NGA.008.013,357,13.0816,11.8326
+S154,Site 154,host_community,Borno,NGA.008,Jere,NGA.008.013,663,13.0859,11.8015
+S155,Site 155,host_community,Borno,NGA.008,Jere,NGA.008.013,15,13.0882,11.8319
+S156,Site 156,in_camp,Borno,NGA.008,Jere,NGA.008.013,72,13.0949,11.7402
+S157,Site 157,host_community,Borno,NGA.008,Jere,NGA.008.013,300,13.1454,11.8994
+S158,Site 158,in_camp,Borno,NGA.008,Jere,NGA.008.013,619,13.1673,11.877
+S159,Site 159,host_community,Borno,NGA.008,Jere,NGA.008.013,65,13.1682,11.8022
+S160,Site 160,host_community,Borno,NGA.008,Jere,NGA.008.013,15,13.1716,11.8716
+S161,Site 161,in_camp,Borno,NGA.008,Jere,NGA.008.013,779,13.1728,11.8669
+S162,Site 162,host_community,Borno,NGA.008,Jere,NGA.008.013,23,13.1775,11.8038
+S163,Site 163,host_community,Borno,NGA.008,Jere,NGA.008.013,15,13.1808,11.7876
+S164,Site 164,in_camp,Borno,NGA.008,Jere,NGA.008.013,639,13.1878,11.8091
+S165,Site 165,host_community,Borno,NGA.008,Jere,NGA.008.013,30,13.1887,11.8529
+S166,Site 166,host_community,Borno,NGA.008,Jere,NGA.008.013,35,13.1954,11.7922
+S167,Site 167,host_community,Borno,NGA.008,Jere,NGA.008.013,347,13.2025,11.7764
+S168,Site 168,host_community,Borno,NGA.008,Jere,NGA.008.013,346,13.2184,11.8504
+S169,Site 169,host_community,Borno,NGA.008,Jere,NGA.008.013,231,13.2216,11.8418
+S170,Site 170,host_community,Borno,NGA.008,Jere,NGA.008.013,487,13.2225,11.8506
+S171,Site 171,host_community,Borno,NGA.008,Jere,NGA.008.013,136,13.2274,11.8472
+S172,Site 172,in_camp,Borno,NGA.008,Jere,NGA.008.013,1009,13.2436,11.8603
+S173,Site 173,in_camp,Borno,NGA.008,Jere,NGA.008.013,62,13.2837,11.9045
+S174,Site 174,host_community,Borno,NGA.008,Kala/Balge,NGA.008.015,90,14.4189,12.1177
+S175,Site 175,in_camp,Borno,NGA.008,Konduga,NGA.008.016,486,12.7048,11.9266
+S176,Site 176,in_camp,Borno,NGA.008,Konduga,NGA.008.016,86,12.7365,11.7664
+S177,Site 177,in_camp,Borno,NGA.008,Konduga,NGA.008.016,72,12.7767,11.8547
+S178,Site 178,in_camp,Borno,NGA.008,Konduga,NGA.008.016,81,13.0626,11.8374
+S179,Site 179,host_community,Borno,NGA.008,Kukawa,NGA.008.017,30,13.5084,12.9215
+S180,Site 180,host_community,Borno,NGA.008,Kukawa,NGA.008.017,114,13.7139,12.8974
+S181,Site 181,host_community,Borno,NGA.008,Kukawa,NGA.008.017,163,13.7228,13.0298
+S182,Site 182,host_community,Borno,NGA.008,Kukawa,NGA.008.017,134,13.8287,13.082
+S183,Site 183,in_camp,Borno,NGA.008,Kwaya Kusar,NGA.008.018,43,11.7747,10.48
+S184,Site 184,host_community,Borno,NGA.008,Kwaya Kusar,NGA.008.018,67,11.8485,10.4914
+S185,Site 185,host_community,Borno,NGA.008,Kwaya Kusar,NGA.008.018,124,11.8748,10.3774
+S186,Site 186,in_camp,Borno,NGA.008,Mafa,NGA.008.019,199,13.6947,12.0908
+S187,Site 187,in_camp,Borno,NGA.008,Magumeri,NGA.008.020,91,12.4218,12.2221
+S188,Site 188,host_community,Borno,NGA.008,Magumeri,NGA.008.020,71,12.4407,11.985900000000001
+S189,Site 189,host_community,Borno,NGA.008,Magumeri,NGA.008.020,2739,12.7028,12.209
+S190,Site 190,in_camp,Borno,NGA.008,Magumeri,NGA.008.020,60,12.8918,12.061
+S191,Site 191,host_community,Borno,NGA.008,Magumeri,NGA.008.020,56,12.9828,12.1977
+S192,Site 192,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,87,13.0903,11.7987
+S193,Site 193,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,41,13.0934,11.8054
+S194,Site 194,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,72,13.0968,11.8927
+S195,Site 195,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,55,13.097,11.795
+S196,Site 196,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,79,13.0987,11.8657
+S197,Site 197,in_camp,Borno,NGA.008,Maiduguri,NGA.008.021,281,13.0999,11.8086
+S198,Site 198,in_camp,Borno,NGA.008,Maiduguri,NGA.008.021,40,13.1007,11.8274
+S199,Site 199,in_camp,Borno,NGA.008,Maiduguri,NGA.008.021,88,13.1018,11.8074
+S200,Site 200,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,363,13.1031,11.8482
+S201,Site 201,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,115,13.104,11.8715
+S202,Site 202,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,100,13.1059,11.8762
+S203,Site 203,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,283,13.112,11.8518
+S204,Site 204,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,56,13.1148,11.8562
+S205,Site 205,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,35,13.1205,11.7935
+S206,Site 206,in_camp,Borno,NGA.008,Maiduguri,NGA.008.021,1689,13.1239,11.865
+S207,Site 207,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,237,13.1264,11.873
+S208,Site 208,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,23,13.1261,11.8391
+S209,Site 209,in_camp,Borno,NGA.008,Maiduguri,NGA.008.021,282,13.1269,11.8565
+S210,Site 210,in_camp,Borno,NGA.008,Maiduguri,NGA.008.021,105,13.1277,11.8144
+S211,Site 211,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,16,13.129,11.8056
+S212,Site 212,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,358,13.1331,11.8599
+S213,Site 213,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,175,13.1333,11.8491
+S214,Site 214,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,40,13.135,11.8167
+S215,Site 215,in_camp,Borno,NGA.008,Maiduguri,NGA.008.021,42,13.1349,11.7985
+S216,Site 216,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,122,13.1423,11.792
+S217,Site 217,in_camp,Borno,NGA.008,Maiduguri,NGA.008.021,43,13.1425,11.8078
+S218,Site 218,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,68,13.1434,11.8233
+S219,Site 219,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,189,13.1461,11.8027
+S220,Site 220,in_camp,Borno,NGA.008,Maiduguri,NGA.008.021,846,13.1495,11.8032
+S221,Site 221,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,893,13.1526,11.8532
+S222,Site 222,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,86,13.1527,11.8514
+S223,Site 223,host_community,Borno,NGA.008,Maiduguri,NGA.008.021,80,13.1535,11.8766
+S224,Site 224,in_camp,Borno,NGA.008,Maiduguri,NGA.008.021,339,13.1774,11.8123
+S225,Site 225,host_community,Borno,NGA.008,Marte,NGA.008.022,31,13.618,12.2871
+S226,Site 226,host_community,Borno,NGA.008,Marte,NGA.008.022,1048,13.9278,12.1194
+S227,Site 227,in_camp,Borno,NGA.008,Mobbar,NGA.008.023,205,12.4199,12.97
+S228,Site 228,host_community,Borno,NGA.008,Mobbar,NGA.008.023,386,12.4775,12.8555
+S229,Site 229,host_community,Borno,NGA.008,Mobbar,NGA.008.023,22,12.5176,13.078
+S230,Site 230,in_camp,Borno,NGA.008,Mobbar,NGA.008.023,97,12.54,12.7794
+S231,Site 231,host_community,Borno,NGA.008,Mobbar,NGA.008.023,84,12.5753,12.9708
+S232,Site 232,in_camp,Borno,NGA.008,Mobbar,NGA.008.023,304,12.5747,12.9092
+S233,Site 233,in_camp,Borno,NGA.008,Mobbar,NGA.008.023,264,12.5879,13.012
+S234,Site 234,in_camp,Borno,NGA.008,Mobbar,NGA.008.023,63,12.6581,13.2224
+S235,Site 235,host_community,Borno,NGA.008,Mobbar,NGA.008.023,174,12.6625,13.2579
+S236,Site 236,host_community,Borno,NGA.008,Mobbar,NGA.008.023,205,12.6676,12.8592
+S237,Site 237,in_camp,Borno,NGA.008,Mobbar,NGA.008.023,85,12.6807,12.9678
+S238,Site 238,host_community,Borno,NGA.008,Monguno,NGA.008.024,78,13.614,12.6756
+S239,Site 239,host_community,Borno,NGA.008,Monguno,NGA.008.024,25,13.6283,12.6573
+S240,Site 240,in_camp,Borno,NGA.008,Monguno,NGA.008.024,89,13.632,12.658
+S241,Site 241,host_community,Borno,NGA.008,Monguno,NGA.008.024,84,13.7371,12.6391
+S242,Site 242,in_camp,Borno,NGA.008,Ngala,NGA.008.025,856,14.1586,12.0182
+S243,Site 243,host_community,Borno,NGA.008,Ngala,NGA.008.025,289,14.1946,12.3554
+S244,Site 244,host_community,Borno,NGA.008,Nganzai,NGA.008.026,104,13.1556,12.7589
+S245,Site 245,host_community,Borno,NGA.008,Nganzai,NGA.008.026,146,13.2375,12.5951
+S246,Site 246,host_community,Borno,NGA.008,Shani,NGA.008.027,31,11.8341,10.2111
+S247,Site 247,host_community,Borno,NGA.008,Shani,NGA.008.027,39,11.8925,10.1082
+S248,Site 248,host_community,Borno,NGA.008,Shani,NGA.008.027,411,11.9705,10.0616
+S249,Site 249,host_community,Borno,NGA.008,Shani,NGA.008.027,35,11.9787,10.1816
+S250,Site 250,host_community,Borno,NGA.008,Shani,NGA.008.027,429,12.0335,10.1489
+S251,Site 251,in_camp,Kaduna,NGA.019,Chikun,NGA.019.002,271,6.8063,10.7026
+S252,Site 252,host_community,Kaduna,NGA.019,Chikun,NGA.019.002,82,7.3697,10.3124
+S253,Site 253,host_community,Kaduna,NGA.019,Chikun,NGA.019.002,101,7.4008,10.4261
+S254,Site 254,host_community,Kaduna,NGA.019,Giwa,NGA.019.003,336,7.4366,11.2638
+S255,Site 255,host_community,Kaduna,NGA.019,Giwa,NGA.019.003,503,7.6276,11.1112
+S256,Site 256,in_camp,Kaduna,NGA.019,Igabi,NGA.019.004,92,7.3451,10.5267
+S257,Site 257,host_community,Kaduna,NGA.019,Igabi,NGA.019.004,26,7.408,10.6797
+S258,Site 258,host_community,Kaduna,NGA.019,Igabi,NGA.019.004,166,7.5372,10.8251
+S259,Site 259,in_camp,Kaduna,NGA.019,Igabi,NGA.019.004,135,7.5703,10.8985
+S260,Site 260,in_camp,Kaduna,NGA.019,Igabi,NGA.019.004,58,7.8098,10.6746
+S261,Site 261,in_camp,Kaduna,NGA.019,Ikara,NGA.019.005,149,8.2097,11.2832
+S262,Site 262,in_camp,Kaduna,NGA.019,Kachia,NGA.019.008,282,7.4433,9.6579
+S263,Site 263,host_community,Kaduna,NGA.019,Kachia,NGA.019.008,23,7.9669,9.8733
+S264,Site 264,in_camp,Kaduna,NGA.019,Kaduna North,NGA.019.009,41,7.4263,10.5259
+S265,Site 265,in_camp,Kaduna,NGA.019,Kaduna North,NGA.019.009,1565,7.4635,10.5312
+S266,Site 266,host_community,Kaduna,NGA.019,Kaduna South,NGA.019.010,68,7.4158,10.4831
+S267,Site 267,host_community,Kaduna,NGA.019,Kaduna South,NGA.019.010,169,7.4185,10.5238
+S268,Site 268,host_community,Kaduna,NGA.019,Kagarko,NGA.019.011,1342,7.7667,9.6205
+S269,Site 269,host_community,Kaduna,NGA.019,Kajuru,NGA.019.012,27,8.0307,10.1424
+S270,Site 270,host_community,Kaduna,NGA.019,Kaura,NGA.019.013,15,8.3467,9.584
+S271,Site 271,host_community,Kaduna,NGA.019,Kaura,NGA.019.013,18,8.3605,9.5774
+S272,Site 272,in_camp,Kaduna,NGA.019,Kudan,NGA.019.016,82,7.7442,11.2972
+S273,Site 273,in_camp,Kaduna,NGA.019,Lere,NGA.019.017,82,8.627,10.4381
+S274,Site 274,host_community,Kaduna,NGA.019,Lere,NGA.019.017,72,8.6652,10.4807
+S275,Site 275,host_community,Kaduna,NGA.019,Sabon-Gari,NGA.019.019,18,7.7347,11.1154
+S276,Site 276,host_community,Katsina,NGA.021,Bakori,NGA.021.001,113,7.3591,11.5434
+S277,Site 277,host_community,Katsina,NGA.021,Batagarawa,NGA.021.002,73,7.6238,12.9103
+S278,Site 278,host_community,Katsina,NGA.021,Batagarawa,NGA.021.002,413,7.6551,12.8935
+S279,Site 279,in_camp,Katsina,NGA.021,Batsari,NGA.021.003,2315,7.3043,12.9141
+S280,Site 280,host_community,Katsina,NGA.021,Baure,NGA.021.004,83,8.751,12.7954
+S281,Site 281,host_community,Katsina,NGA.021,Bindawa,NGA.021.005,65,7.884,12.7868
+S282,Site 282,host_community,Katsina,NGA.021,Bindawa,NGA.021.005,22,7.9199,12.7988
+S283,Site 283,in_camp,Katsina,NGA.021,Bindawa,NGA.021.005,124,7.9519,12.7981
+S284,Site 284,in_camp,Katsina,NGA.021,Dan Musa,NGA.021.007,76,7.3658,12.2511
+S285,Site 285,host_community,Katsina,NGA.021,Dan Musa,NGA.021.007,139,7.4933,12.2013
+S286,Site 286,host_community,Katsina,NGA.021,Dandume,NGA.021.008,21,7.1613,11.3813
+S287,Site 287,host_community,Katsina,NGA.021,Dutsi,NGA.021.011,136,8.1423,12.9521
+S288,Site 288,host_community,Katsina,NGA.021,Ingawa,NGA.021.015,268,8.064,12.5846
+S289,Site 289,host_community,Katsina,NGA.021,Ingawa,NGA.021.015,230,8.1009,12.6143
+S290,Site 290,in_camp,Katsina,NGA.021,Kafur,NGA.021.017,289,7.625,11.676
+S291,Site 291,host_community,Katsina,NGA.021,Kafur,NGA.021.017,150,7.6595,11.5672
+S292,Site 292,in_camp,Katsina,NGA.021,Kafur,NGA.021.017,401,7.8615,11.6812
+S293,Site 293,host_community,Katsina,NGA.021,Kankara,NGA.021.019,633,7.5262,11.9137
+S294,Site 294,host_community,Katsina,NGA.021,Kankara,NGA.021.019,51,7.5522,11.852
+S295,Site 295,in_camp,Katsina,NGA.021,Katsina,NGA.021.021,347,7.6026,12.9698
+S296,Site 296,in_camp,Katsina,NGA.021,Katsina,NGA.021.021,177,7.6159,13.016
+S297,Site 297,in_camp,Katsina,NGA.021,Katsina,NGA.021.021,187,7.6383,13.0215
+S298,Site 298,in_camp,Katsina,NGA.021,Mai'adua,NGA.021.024,435,8.1234,13.1888
+S299,Site 299,in_camp,Katsina,NGA.021,Mai'adua,NGA.021.024,77,8.1761,13.0667
+S300,Site 300,host_community,Katsina,NGA.021,Mai'adua,NGA.021.024,39,8.3435,13.0672
+S301,Site 301,host_community,Katsina,NGA.021,Mai'adua,NGA.021.024,319,8.3464,13.0619
+S302,Site 302,host_community,Katsina,NGA.021,Malumfashi,NGA.021.025,31,7.5757,11.7709
+S303,Site 303,in_camp,Katsina,NGA.021,Mani,NGA.021.026,52,8.0437,12.9236
+S304,Site 304,host_community,Katsina,NGA.021,Musawa,NGA.021.029,86,7.8277,12.0756
+S305,Site 305,host_community,Katsina,NGA.021,Safana,NGA.021.032,46,7.3722,12.6226
+S306,Site 306,host_community,Katsina,NGA.021,Sandamu,NGA.021.033,578,8.33,12.977
+S307,Site 307,host_community,Katsina,NGA.021,Sandamu,NGA.021.033,26,8.3621,12.9728
+S308,Site 308,host_community,Katsina,NGA.021,Zango,NGA.021.034,67,8.4724,13.0582
+S309,Site 309,host_community,Katsina,NGA.021,Zango,NGA.021.034,244,8.5597,12.944
+S310,Site 310,host_community,Katsina,NGA.021,Zango,NGA.021.034,229,8.6269,12.9177
+S311,Site 311,host_community,Kebbi,NGA.022,Bagudo,NGA.022.005,63,3.9485,11.1236
+S312,Site 312,host_community,Kebbi,NGA.022,Birnin Kebbi,NGA.022.006,16,4.2021,12.421
+S313,Site 313,host_community,Kebbi,NGA.022,Birnin Kebbi,NGA.022.006,112,4.2068,12.4784
+S314,Site 314,host_community,Kebbi,NGA.022,Bunza,NGA.022.007,25,3.9903,12.0447
+S315,Site 315,host_community,Kebbi,NGA.022,Bunza,NGA.022.007,67,3.9966,12.206
+S316,Site 316,host_community,Kebbi,NGA.022,Jega,NGA.022.011,49,4.2978,12.2702
+S317,Site 317,host_community,Kebbi,NGA.022,Jega,NGA.022.011,17,4.2994,12.2753
+S318,Site 318,host_community,Kebbi,NGA.022,Koko/Besse,NGA.022.013,591,4.5457,11.418
+S319,Site 319,in_camp,Kebbi,NGA.022,Sakaba,NGA.022.016,35,5.4627,11.0467
+S320,Site 320,host_community,Kebbi,NGA.022,Shanga,NGA.022.017,284,4.8295,11.0869
+S321,Site 321,host_community,Kebbi,NGA.022,Wasagu/Danko,NGA.022.019,116,5.4564,11.3924
+S322,Site 322,host_community,Kebbi,NGA.022,Wasagu/Danko,NGA.022.019,122,5.8219,11.3662
+S323,Site 323,in_camp,Kebbi,NGA.022,Zuru,NGA.022.021,331,5.17,11.5429
+S324,Site 324,in_camp,Kebbi,NGA.022,Zuru,NGA.022.021,25,5.3184,11.4424
+S325,Site 325,in_camp,Kebbi,NGA.022,Zuru,NGA.022.021,622,5.3881,11.5055
+S326,Site 326,in_camp,Nasarawa,NGA.026,Akwanga,NGA.026.001,148,8.411,8.9007
+S327,Site 327,in_camp,Nasarawa,NGA.026,Awe,NGA.026.002,483,9.173,8.1248
+S328,Site 328,in_camp,Nasarawa,NGA.026,Awe,NGA.026.002,55,9.2907,8.3637
+S329,Site 329,in_camp,Nasarawa,NGA.026,Doma,NGA.026.003,194,8.1055,8.0251
+S330,Site 330,host_community,Nasarawa,NGA.026,Karu,NGA.026.004,202,7.6262,8.981
+S331,Site 331,host_community,Nasarawa,NGA.026,Karu,NGA.026.004,314,7.6363,9.0579
+S332,Site 332,host_community,Nasarawa,NGA.026,Karu,NGA.026.004,136,7.6594,8.9874
+S333,Site 333,host_community,Nasarawa,NGA.026,Karu,NGA.026.004,254,7.6669,8.9663
+S334,Site 334,host_community,Nasarawa,NGA.026,Karu,NGA.026.004,17,7.7438,8.845
+S335,Site 335,host_community,Nasarawa,NGA.026,Karu,NGA.026.004,131,7.786,9.194
+S336,Site 336,in_camp,Nasarawa,NGA.026,Karu,NGA.026.004,1094,7.8631,9.1955
+S337,Site 337,in_camp,Nasarawa,NGA.026,Keana,NGA.026.005,481,8.9148,8.1347
+S338,Site 338,host_community,Nasarawa,NGA.026,Kokona,NGA.026.007,564,7.9373,8.5322
+S339,Site 339,host_community,Nasarawa,NGA.026,Kokona,NGA.026.007,25,8.0147,8.674
+S340,Site 340,in_camp,Nasarawa,NGA.026,Lafia,NGA.026.008,586,8.5652,8.493
+S341,Site 341,in_camp,Nasarawa,NGA.026,Lafia,NGA.026.008,60,8.9874,8.9065
+S342,Site 342,host_community,Nasarawa,NGA.026,Nasarawa,NGA.026.009,85,7.7554,8.4053
+S343,Site 343,host_community,Nasarawa,NGA.026,Nasarawa,NGA.026.009,21,7.7629,8.3154
+S344,Site 344,in_camp,Nasarawa,NGA.026,Toto,NGA.026.012,190,7.0857,8.3425
+S345,Site 345,host_community,Nasarawa,NGA.026,Toto,NGA.026.012,81,7.4883,8.6046
+S346,Site 346,host_community,Plateau,NGA.032,Barikin Ladi,NGA.032.001,34,8.8964,9.5486
+S347,Site 347,host_community,Plateau,NGA.032,Bokkos,NGA.032.003,27,8.9794,9.3517
+S348,Site 348,host_community,Plateau,NGA.032,Bokkos,NGA.032.003,62,9.0706,9.2368
+S349,Site 349,in_camp,Plateau,NGA.032,Jos North,NGA.032.005,949,8.8525,9.9334
+S350,Site 350,host_community,Plateau,NGA.032,Jos North,NGA.032.005,87,8.9582,9.8742
+S351,Site 351,host_community,Plateau,NGA.032,Jos South,NGA.032.006,17,8.8968,9.7185
+S352,Site 352,in_camp,Plateau,NGA.032,Jos South,NGA.032.006,238,8.9006,9.8537
+S353,Site 353,host_community,Plateau,NGA.032,Kanam,NGA.032.007,642,9.9119,9.333
+S354,Site 354,host_community,Plateau,NGA.032,Kanam,NGA.032.007,44,9.916,9.5658
+S355,Site 355,in_camp,Plateau,NGA.032,Kanam,NGA.032.007,44,9.9356,9.3902
+S356,Site 356,host_community,Plateau,NGA.032,Kanam,NGA.032.007,105,9.9695,9.2775
+S357,Site 357,host_community,Plateau,NGA.032,Kanam,NGA.032.007,101,9.9954,9.3323
+S358,Site 358,in_camp,Plateau,NGA.032,Kanam,NGA.032.007,497,10.0399,9.3922
+S359,Site 359,host_community,Plateau,NGA.032,Kanam,NGA.032.007,300,10.0906,9.3789
+S360,Site 360,host_community,Plateau,NGA.032,Kanke,NGA.032.008,30,9.519,9.475
+S361,Site 361,host_community,Plateau,NGA.032,Langtang South,NGA.032.010,60,9.9398,8.597
+S362,Site 362,in_camp,Plateau,NGA.032,Mangu,NGA.032.011,421,9.1659,9.4873
+S363,Site 363,in_camp,Plateau,NGA.032,Mangu,NGA.032.011,90,9.1727,9.4259
+S364,Site 364,host_community,Plateau,NGA.032,Mikang,NGA.032.012,88,9.6044,9.0354
+S365,Site 365,host_community,Plateau,NGA.032,Pankshin,NGA.032.013,83,9.3249,9.3551
+S366,Site 366,host_community,Plateau,NGA.032,Qua'an Pan,NGA.032.014,107,9.0896,8.5829
+S367,Site 367,host_community,Plateau,NGA.032,Riyom,NGA.032.015,843,8.6083,9.5182
+S368,Site 368,in_camp,Plateau,NGA.032,Riyom,NGA.032.015,230,8.7287,9.4332
+S369,Site 369,host_community,Plateau,NGA.032,Shendam,NGA.032.016,145,9.4284,8.6627
+S370,Site 370,in_camp,Plateau,NGA.032,Wase,NGA.032.017,936,10.038,8.7548
+S371,Site 371,in_camp,Sokoto,NGA.034,Bodinga,NGA.034.002,40,5.1401,12.8608
+S372,Site 372,in_camp,Sokoto,NGA.034,Dange-Shuni,NGA.034.003,377,5.2372,12.9659
+S373,Site 373,host_community,Sokoto,NGA.034,Dange-Shuni,NGA.034.003,80,5.251,12.9751
+S374,Site 374,host_community,Sokoto,NGA.034,Dange-Shuni,NGA.034.003,207,5.3004,12.922
+S375,Site 375,in_camp,Sokoto,NGA.034,Gada,NGA.034.004,98,5.5137,13.7685
+S376,Site 376,host_community,Sokoto,NGA.034,Gada,NGA.034.004,613,5.7364,13.6898
+S377,Site 377,in_camp,Sokoto,NGA.034,Gada,NGA.034.004,307,5.7809,13.5528
+S378,Site 378,host_community,Sokoto,NGA.034,Goronyo,NGA.034.006,829,5.5731,13.3769
+S379,Site 379,host_community,Sokoto,NGA.034,Isa,NGA.034.009,544,6.652,13.158
+S380,Site 380,host_community,Sokoto,NGA.034,Kebbe,NGA.034.010,19,4.8717,12.125
+S381,Site 381,in_camp,Sokoto,NGA.034,Rabah,NGA.034.012,473,5.3893,13.1048
+S382,Site 382,in_camp,Sokoto,NGA.034,Rabah,NGA.034.012,46,5.6661,12.9889
+S383,Site 383,in_camp,Sokoto,NGA.034,Rabah,NGA.034.012,50,5.6804,12.8893
+S384,Site 384,host_community,Sokoto,NGA.034,Sabon Birni,NGA.034.013,46,6.254,13.3911
+S385,Site 385,host_community,Sokoto,NGA.034,Shagari,NGA.034.014,76,4.9789,12.6
+S386,Site 386,host_community,Sokoto,NGA.034,Shagari,NGA.034.014,21,4.986,12.6419
+S387,Site 387,in_camp,Sokoto,NGA.034,Sokoto North,NGA.034.016,39,5.2563,13.0893
+S388,Site 388,in_camp,Sokoto,NGA.034,Sokoto South,NGA.034.017,170,5.2548,13.0286
+S389,Site 389,in_camp,Sokoto,NGA.034,Sokoto South,NGA.034.017,1701,5.2664,13.0298
+S390,Site 390,in_camp,Sokoto,NGA.034,Sokoto South,NGA.034.017,293,5.2763,13.0366
+S391,Site 391,in_camp,Sokoto,NGA.034,Tambuwal,NGA.034.018,72,4.637,12.3645
+S392,Site 392,host_community,Sokoto,NGA.034,Tambuwal,NGA.034.018,103,4.8109,12.2927
+S393,Site 393,in_camp,Sokoto,NGA.034,Wamako,NGA.034.021,537,5.0753,13.0335
+S394,Site 394,host_community,Sokoto,NGA.034,Wamako,NGA.034.021,111,5.1079,13.0199
+S395,Site 395,host_community,Sokoto,NGA.034,Yabo,NGA.034.023,1860,5.0665,12.7243
+S396,Site 396,host_community,Yobe,NGA.036,Bade,NGA.036.001,26,10.9406,12.8389
+S397,Site 397,host_community,Yobe,NGA.036,Bursari,NGA.036.002,271,11.5427,12.9539
+S398,Site 398,host_community,Yobe,NGA.036,Damaturu,NGA.036.003,179,11.8928,11.5983
+S399,Site 399,host_community,Yobe,NGA.036,Damaturu,NGA.036.003,57,11.928,11.7006
+S400,Site 400,in_camp,Yobe,NGA.036,Damaturu,NGA.036.003,84,11.9303,11.7581
+S401,Site 401,host_community,Yobe,NGA.036,Damaturu,NGA.036.003,15,11.9305,11.7604
+S402,Site 402,in_camp,Yobe,NGA.036,Damaturu,NGA.036.003,52,11.9533,11.711
+S403,Site 403,in_camp,Yobe,NGA.036,Damaturu,NGA.036.003,356,11.9613,11.7438
+S404,Site 404,in_camp,Yobe,NGA.036,Damaturu,NGA.036.003,71,11.9659,11.7019
+S405,Site 405,host_community,Yobe,NGA.036,Damaturu,NGA.036.003,94,11.9789,11.7586
+S406,Site 406,host_community,Yobe,NGA.036,Damaturu,NGA.036.003,61,11.9822,11.7653
+S407,Site 407,in_camp,Yobe,NGA.036,Damaturu,NGA.036.003,196,11.986,11.7495
+S408,Site 408,host_community,Yobe,NGA.036,Damaturu,NGA.036.003,191,12.0095,11.7581
+S409,Site 409,host_community,Yobe,NGA.036,Fika,NGA.036.004,74,11.1415,11.5618
+S410,Site 410,host_community,Yobe,NGA.036,Fika,NGA.036.004,15,11.1965,11.2775
+S411,Site 411,in_camp,Yobe,NGA.036,Fika,NGA.036.004,439,11.3046,11.2895
+S412,Site 412,host_community,Yobe,NGA.036,Fika,NGA.036.004,23,11.4928,11.2322
+S413,Site 413,host_community,Yobe,NGA.036,Fune,NGA.036.005,15,11.3349,11.7212
+S414,Site 414,host_community,Yobe,NGA.036,Fune,NGA.036.005,228,11.3787,12.2367
+S415,Site 415,host_community,Yobe,NGA.036,Fune,NGA.036.005,375,11.4789,11.4317
+S416,Site 416,in_camp,Yobe,NGA.036,Fune,NGA.036.005,205,11.5819,11.8131
+S417,Site 417,in_camp,Yobe,NGA.036,Geidam,NGA.036.006,62,11.7733,12.5686
+S418,Site 418,host_community,Yobe,NGA.036,Geidam,NGA.036.006,90,11.9162,12.8011
+S419,Site 419,in_camp,Yobe,NGA.036,Geidam,NGA.036.006,60,11.9252,12.8834
+S420,Site 420,in_camp,Yobe,NGA.036,Geidam,NGA.036.006,214,11.9419,12.8813
+S421,Site 421,host_community,Yobe,NGA.036,Geidam,NGA.036.006,24,11.9572,12.603
+S422,Site 422,host_community,Yobe,NGA.036,Geidam,NGA.036.006,34,12.2886,12.8849
+S423,Site 423,host_community,Yobe,NGA.036,Geidam,NGA.036.006,94,12.3479,12.8083
+S424,Site 424,host_community,Yobe,NGA.036,Gujba,NGA.036.007,62,12.0274,11.1866
+S425,Site 425,in_camp,Yobe,NGA.036,Gujba,NGA.036.007,17,12.3455,11.5423
+S426,Site 426,in_camp,Yobe,NGA.036,Gulani,NGA.036.008,256,11.7099,11.0103
+S427,Site 427,host_community,Yobe,NGA.036,Gulani,NGA.036.008,365,11.8218,11.0015
+S428,Site 428,in_camp,Yobe,NGA.036,Jakusko,NGA.036.009,217,10.9006,12.7843
+S429,Site 429,host_community,Yobe,NGA.036,Jakusko,NGA.036.009,136,10.935,12.5995
+S430,Site 430,host_community,Yobe,NGA.036,Jakusko,NGA.036.009,257,10.9951,12.818
+S431,Site 431,host_community,Yobe,NGA.036,Jakusko,NGA.036.009,181,11.1954,12.4624
+S432,Site 432,in_camp,Yobe,NGA.036,Karasuwa,NGA.036.010,1101,10.8113,12.9142
+S433,Site 433,in_camp,Yobe,NGA.036,Nangere,NGA.036.012,93,10.962,11.7284
+S434,Site 434,in_camp,Yobe,NGA.036,Nangere,NGA.036.012,676,10.9787,11.6233
+S435,Site 435,in_camp,Yobe,NGA.036,Nangere,NGA.036.012,88,11.0809,11.8627
+S436,Site 436,host_community,Yobe,NGA.036,Nangere,NGA.036.012,227,11.1759,11.8119
+S437,Site 437,host_community,Yobe,NGA.036,Potiskum,NGA.036.014,20,11.0555,11.7154
+S438,Site 438,host_community,Yobe,NGA.036,Potiskum,NGA.036.014,71,11.0942,11.6827
+S439,Site 439,host_community,Yobe,NGA.036,Potiskum,NGA.036.014,19,11.0981,11.7061
+S440,Site 440,host_community,Yobe,NGA.036,Potiskum,NGA.036.014,78,11.1226,11.6841
+S441,Site 441,host_community,Yobe,NGA.036,Potiskum,NGA.036.014,80,11.1273,11.6892
+S442,Site 442,in_camp,Yobe,NGA.036,Potiskum,NGA.036.014,71,11.1942,11.7002
+S443,Site 443,host_community,Yobe,NGA.036,Potiskum,NGA.036.014,141,11.1982,11.6844
+S444,Site 444,in_camp,Yobe,NGA.036,Tarmua,NGA.036.015,109,11.7181,12.1925
+S445,Site 445,host_community,Yobe,NGA.036,Tarmua,NGA.036.015,90,11.7174,11.9843
+S446,Site 446,host_community,Yobe,NGA.036,Tarmua,NGA.036.015,307,11.7264,12.3162
+S447,Site 447,host_community,Yobe,NGA.036,Tarmua,NGA.036.015,31,11.7781,12.1342
+S448,Site 448,in_camp,Yobe,NGA.036,Yunusari,NGA.036.016,61,11.5238,13.1199
+S449,Site 449,host_community,Yobe,NGA.036,Yunusari,NGA.036.016,297,11.8385,13.2286
+S450,Site 450,host_community,Yobe,NGA.036,Yunusari,NGA.036.016,32,11.9692,13.0285
+S451,Site 451,host_community,Yobe,NGA.036,Yusufari,NGA.036.017,24,10.6495,13.1155
+S452,Site 452,host_community,Yobe,NGA.036,Yusufari,NGA.036.017,473,10.8199,13.2041
+S453,Site 453,in_camp,Yobe,NGA.036,Yusufari,NGA.036.017,761,11.0192,13.281
+S454,Site 454,host_community,Yobe,NGA.036,Yusufari,NGA.036.017,167,11.1536,13.0778
+S455,Site 455,host_community,Yobe,NGA.036,Yusufari,NGA.036.017,53,11.1886,13.0813
+S456,Site 456,in_camp,Zamfara,NGA.037,Anka,NGA.037.001,189,6.0019,11.8623
+S457,Site 457,host_community,Zamfara,NGA.037,Anka,NGA.037.001,43,6.151,11.7993
+S458,Site 458,host_community,Zamfara,NGA.037,Bakura,NGA.037.002,273,5.7653,12.3062
+S459,Site 459,in_camp,Zamfara,NGA.037,Bakura,NGA.037.002,150,5.8427,12.7775
+S460,Site 460,in_camp,Zamfara,NGA.037,Bakura,NGA.037.002,66,5.9096,12.6874
+S461,Site 461,host_community,Zamfara,NGA.037,Bakura,NGA.037.002,1344,5.9833,12.735
+S462,Site 462,host_community,Zamfara,NGA.037,Birnin Magaji,NGA.037.003,51,6.6685,12.5482
+S463,Site 463,in_camp,Zamfara,NGA.037,Birnin Magaji,NGA.037.003,167,6.834,12.6349
+S464,Site 464,host_community,Zamfara,NGA.037,Bukkuyum,NGA.037.004,396,5.4458,11.8208
+S465,Site 465,host_community,Zamfara,NGA.037,Bukkuyum,NGA.037.004,189,5.5051,12.085
+S466,Site 466,host_community,Zamfara,NGA.037,Bukkuyum,NGA.037.004,91,5.5903,11.7386
+S467,Site 467,host_community,Zamfara,NGA.037,Bukkuyum,NGA.037.004,84,5.699,11.8788
+S468,Site 468,in_camp,Zamfara,NGA.037,Bungudu,NGA.037.005,837,6.6044,12.2917
+S469,Site 469,host_community,Zamfara,NGA.037,Bungudu,NGA.037.005,195,6.7137,12.252
+S470,Site 470,host_community,Zamfara,NGA.037,Bungudu,NGA.037.005,25,6.7506,12.2292
+S471,Site 471,host_community,Zamfara,NGA.037,Gummi,NGA.037.006,361,5.0116,12.1038
+S472,Site 472,host_community,Zamfara,NGA.037,Gusau,NGA.037.007,111,6.6083,11.7203
+S473,Site 473,in_camp,Zamfara,NGA.037,Gusau,NGA.037.007,31,6.6879,12.158
+S474,Site 474,host_community,Zamfara,NGA.037,Gusau,NGA.037.007,6680,6.7019,11.6021
+S475,Site 475,in_camp,Zamfara,NGA.037,Kaura Namoda,NGA.037.008,298,6.5856,12.4448
+S476,Site 476,in_camp,Zamfara,NGA.037,Kaura Namoda,NGA.037.008,143,6.5896,12.6066
+S477,Site 477,host_community,Zamfara,NGA.037,Kaura Namoda,NGA.037.008,47,6.5954,12.5922
+S478,Site 478,host_community,Zamfara,NGA.037,Kaura Namoda,NGA.037.008,15,6.6318,12.6526
+S479,Site 479,host_community,Zamfara,NGA.037,Maradun,NGA.037.009,55,6.1641,12.4887
+S480,Site 480,host_community,Zamfara,NGA.037,Maradun,NGA.037.009,66,6.499,12.7255
+S481,Site 481,in_camp,Zamfara,NGA.037,Maru,NGA.037.010,54,6.2641,11.962
+S482,Site 482,host_community,Zamfara,NGA.037,Maru,NGA.037.010,32,6.295,11.4994
+S483,Site 483,in_camp,Zamfara,NGA.037,Maru,NGA.037.010,266,6.3513,12.0181
+S484,Site 484,host_community,Zamfara,NGA.037,Maru,NGA.037.010,19,6.4256,12.3543
+S485,Site 485,host_community,Zamfara,NGA.037,Maru,NGA.037.010,84,6.454,11.582
+S486,Site 486,host_community,Zamfara,NGA.037,Talata Mafara,NGA.037.012,26,6.0448,12.5268
+S487,Site 487,in_camp,Zamfara,NGA.037,Talata Mafara,NGA.037.012,35,6.068,12.5434
+S488,Site 488,host_community,Zamfara,NGA.037,Talata Mafara,NGA.037.012,867,6.0788,12.5528
+S489,Site 489,host_community,Zamfara,NGA.037,Zurmi,NGA.037.014,77,6.5746,12.7744
+S490,Site 490,host_community,Zamfara,NGA.037,Zurmi,NGA.037.014,144,6.7278,12.752

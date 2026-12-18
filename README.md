@@ -25,10 +25,10 @@ analysis. Its dashboard is the one used on the real survey, ported onto the synt
 
 | Step | Result in the demo run |
 | :- | :- |
-| Fieldwork | 27,087 submissions from 4,269 clusters over 42 days, by 404 enumerators in teams of two from 20 partners, peaking at 1,063 a day |
-| Cleaning | 14 checks: 1,842 interviews removed, 340 values corrected, 1,821 interviews flagged for follow-up |
-| Planted errors | All 3,093 caught, each with the expected action (remove, change or flag) |
-| Validity gate | 10 checks pass; 1 warning (4 of 300 strata below 80% of target) |
+| Fieldwork | 27,837 submissions from 4,377 clusters over 42 days, by 422 enumerators in teams of two from 20 partners, peaking at 1,097 a day |
+| Cleaning | 14 checks: 1,883 interviews removed, 348 values corrected, 1,943 interviews flagged for follow-up |
+| Planted errors | All 3,169 caught, each with the expected action (remove, change or flag) |
+| Validity gate | 10 checks pass; 1 warning (2 of 307 strata below 80% of target) |
 | Partner digests | One data-quality workbook per partner |
 | Dashboard | Ten pages, with filters for region, state, LGA, ward, population group, partner and date, and a switch between the original and revised targets |
 
@@ -87,9 +87,9 @@ deletion-log approach as the open-source
 [`cleaningtools`](https://github.com/impact-initiatives/cleaningtools) R package. The clean data then
 gets the standard food-security composites.
 
-**How well cleaning works.** Because the errors are planted, every check can be scored. All 3,093
+**How well cleaning works.** Because the errors are planted, every check can be scored. All 3,169
 are caught, each with the expected action. A perfect catch rate is expected when the checks and the
-errors are designed together, and real data is messier. The more telling number is the 302 flags on
+errors are designed together, and real data is messier. The more telling number is the 386 flags on
 records with no planted error. Those are genuine households with an unusual profile (acceptable food
 consumption but severe hunger), which is exactly what a follow-up flag is for.
 
@@ -150,7 +150,8 @@ Rscript -e "shiny::runApp('dashboard_app')"
 
 The pipeline takes about two minutes. Step 0 copies the sample from a sibling `msna-sampling`
 checkout if there is one, and otherwise downloads it from GitHub. Step 5 does the same with the
-COD-AB boundaries (a 10 MB download). The seed is fixed, so every run gives byte-identical outputs.
+COD-AB boundaries: a 6.3 MB download from `msna-sampling`'s GitHub release, checked against its
+SHA-256. The seed is fixed, so every run gives byte-identical outputs.
 All settings are in `config.yml`, including the collection period, the team workload, the error
 rates and the cleaning thresholds.
 
@@ -197,10 +198,12 @@ uses open boundary and population data and is otherwise synthetic. Partners are 
 label "Synthetic data – not real findings".
 
 The dashboard's maps use the state and LGA boundaries from
-[COD-AB Nigeria](https://data.humdata.org/dataset/cod-ab-nga) (OCHA, via HDX, licence CC BY-IGO),
-simplified for the web. Wards are synthetic: each LGA is split into made-up wards, because IDP
-camps are often named after the ward they are in. Ward accessibility follows the synthetic access
-reports from `msna-sampling`, and is not real security information.
+[COD-AB Nigeria](https://data.humdata.org/dataset/cod-ab-nga) (OCHA / HDX, published by HDX on
+18 Dec 2026, licence CC BY-IGO), simplified for the web. The boundaries and names shown and the
+designations used do not imply official endorsement or acceptance by the United Nations. Wards
+are synthetic: each LGA is split into made-up wards, because IDP camps are often named after the
+ward they are in. Ward accessibility follows the synthetic access reports from `msna-sampling`, and
+is not real security information.
 
 Before every commit, the repo is checked against a private deny-list of names, contacts, internal
 paths and site names. It is also scanned for secrets with gitleaks, checked so that no file matches

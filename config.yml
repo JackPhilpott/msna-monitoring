@@ -19,9 +19,12 @@ sampling:
 
 open_data:
   boundaries:
-    # HDX COD-AB Nigeria (OSGOF, Ehealth, UNCS), licence CC BY-IGO. Step 5 reuses msna-sampling's
-    # download if there is a sibling checkout, otherwise downloads the zip (10 MB).
-    url: https://data.humdata.org/dataset/81ac1d38-f603-4a98-804d-325c658599a3/resource/01c65fd9-bd0c-4608-aa1e-2e86bbccf3e5/download/nga_admin_boundaries.shp.zip
+    # Nigeria COD-AB (OCHA / HDX; OSGOF, Ehealth, UNCS), licence CC BY-IGO, published by HDX on
+    # 18 Dec 2026. Step 5 reuses msna-sampling's download if there is a sibling checkout. Otherwise
+    # it downloads the zip (6.3 MB) from msna-sampling's GitHub release, an exact copy of the HDX
+    # file (HDX deletes old files when it republishes), and stops if its SHA-256 differs.
+    url: https://github.com/JackPhilpott/msna-sampling/releases/download/cod-ab-nga-2026-12-18/nga_admin_boundaries.shp.zip
+    sha256: 918875c3ebc302093cc01c5e060693373cdd8d3e49d4f3fa9e0221b1eeecb5d3
     local_dir: ../msna-sampling/data/raw/boundaries
     zip: data/raw/nga_admin_boundaries.shp.zip
     dir: data/raw/boundaries
